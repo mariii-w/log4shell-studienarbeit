@@ -1,15 +1,15 @@
-[0] Config.pm:328> INFO - This is Biber 2.21
-[0] Config.pm:331> INFO - Logfile is 'studienarbeit-struktur.blg'
-[133] biber-MSWIN64:342> INFO - === 
-[193] Biber.pm:421> INFO - Reading 'studienarbeit-struktur.bcf'
-[332] Biber.pm:1002> INFO - Found 1 citekeys in bib section 0
-[346] Biber.pm:4487> INFO - Processing section 0
-[357] Biber.pm:4678> INFO - Looking for bibtex file 'mybib.bib' for section 0
-[411] bibtex.pm:1713> INFO - LaTeX decoding ...
-[417] bibtex.pm:1519> INFO - Found BibTeX data source 'mybib.bib'
-[460] UCollate.pm:68> INFO - Overriding locale 'de-DE' defaults 'normalization = NFD' with 'normalization = prenormalized'
-[460] UCollate.pm:68> INFO - Overriding locale 'de-DE' defaults 'variable = shifted' with 'variable = non-ignorable'
-[460] Biber.pm:4307> INFO - Sorting list 'anyt/global//global/global/global' of type 'entry' with template 'anyt' and locale 'de-DE'
-[461] Biber.pm:4313> INFO - No sort tailoring available for locale 'de-DE'
-[467] bbl.pm:676> INFO - Writing 'studienarbeit-struktur.bbl' with encoding 'UTF-8'
-[468] bbl.pm:779> INFO - Output to studienarbeit-struktur.bbl
+[0] Config.pm:308> INFO - This is Biber 2.20
+[0] Config.pm:311> INFO - Logfile is 'studienarbeit-struktur.blg'
+[37] biber-darwin:340> INFO - === Tue Nov 18, 2025, 19:40:40
+[46] Biber.pm:420> INFO - Reading 'studienarbeit-struktur.bcf'
+[86] Biber.pm:994> INFO - Found 1 citekeys in bib section 0
+[93] Biber.pm:4463> INFO - Processing section 0
+[98] Biber.pm:4654> INFO - Looking for bibtex file 'mybib.bib' for section 0
+[99] bibtex.pm:1713> INFO - LaTeX decoding ...
+[101] bibtex.pm:1519> INFO - Found BibTeX data source 'mybib.bib'
+[121] UCollate.pm:68> INFO - Overriding locale 'de-DE' defaults 'variable = shifted' with 'variable = non-ignorable'
+[121] UCollate.pm:68> INFO - Overriding locale 'de-DE' defaults 'normalization = NFD' with 'normalization = prenormalized'
+[121] Biber.pm:4283> INFO - Sorting list 'anyt/global//global/global/global' of type 'entry' with template 'anyt' and locale 'de-DE'
+[121] Biber.pm:4289> INFO - No sort tailoring available for locale 'de-DE'
+[125] bbl.pm:676> INFO - Writing 'studienarbeit-struktur.bbl' with encoding 'UTF-8'
+[125] bbl.pm:779> INFO - Output to studienarbeit-struktur.bbl
