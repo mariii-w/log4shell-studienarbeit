@@ -1,0 +1,41 @@
+\chapter{Einleitung}
+\label{sec:introduction}
+
+\section{Kontext des Themas}
+Die Apache-Log4j-Bibliothek ist ein weltweit am häufigsten eingesetztes Logging-Framework im Java-JVM-Ökosystem. Die Verwendung der Technologie erstreckt sich auf Unternehmenssoftware, Cloud-Dienste, IoT-Geräte, Entwicklungswerkzeuge sowie eine Vielzahl von Open-Source-Projekten. Aufgrund ihrer Integration in verbreitete Frameworks wie Apache Struts, Spring Boot oder Elasticsearch war Log4j über viele Jahre ein zentraler Bestandteil moderner Java-Anwendungen. Eine Analyse aus dem Jahr 2022 zeigt, dass nahezu die Hälfte aller aktiven Open-Source-Projekte direkt oder indirekt von Log4j abhängig war \cite{veracode-2022-log4j-stats}.
+
+Im Dezember 2021 wurde eine kritische Sicherheitslücke in Log4j bekannt, die als Log4Shell (CVE-2021-44228) bezeichnet wird. Unter bestimmten Bedingungen ermöglicht sie eine Remote Code Execution über missbräuchliche JNDI-Lookups in Lognachrichten. Die Veröffentlichung resultierte in einer globalen Implementierung von Sicherheitsmaßnahmen, da die verwundbare Funktionalität standardmäßig aktiviert war und die Schwachstelle in einer Vielzahl von Softwareprodukten vorhanden war \cite{lunasec-2021-log4shell}.
+
+\section{Motivation und Relevanz}
+Log4Shell wird gemeinhin als eine der signifikantesten Sicherheitslücke der letzten Dekaden betrachtet. Der CVSS-Score von 10,0 verdeutlicht die hohe Ausnutzbarkeit, die enorme Angriffsfläche und die potenziell vollständige Kompromittierung betroffener Systeme. Weltweit waren Millionen von Anwendungen betroffen, darunter große Cloud-Anbieter, Unternehmensnetzwerke und kritische Infrastrukturen. Sicherheitsbehörden wie das BSI und die CISA stuften Log4Shell als akute Bedrohung ein und veröffentlichten umgehend Handlungsempfehlungen \cite{cisa-2021-log4shell}.
+
+Für Forschung und Praxis ist ein fundiertes Verständnis dieser Schwachstelle essenziell. Die vorliegende Analyse demonstriert, wie Inkonsistenzen in zentralen Bibliotheken systemische Risiken im gesamten Software-Ökosystem generieren können. Die vorliegende Arbeit beleuchtet sowohl die technischen Hintergründe der Schwachstellen als auch die praktische Reproduzierbarkeit der Ausnutzung \cite{veracode-2022-log4j-stats}.
+
+\begin{figure}[htb]
+\centering
+\includegraphics[width=0.95\linewidth]{figures/Log4j-Timeline-1.png}
+\caption{Timeline zentraler Ereignisse rund um die Log4j-Schwachstellen 
+(nach Unit42, 2021) \cite{unit42-log4j-timeline}.}
+\label{fig:log4shell-timeline}
+\end{figure}
+
+\section{Überblick über die behandelten Schwachstellen}
+
+Der Fokus der vorliegenden Arbeit liegt auf drei miteinander verbundenen Schwachstellen der Log4j-2-Bibliothek, die im Dezember 2021 öffentlich gemacht wurden. Die primäre Schwachstelle CVE-2021-44228 bildet die Grundlage, während die beiden nachfolgenden Schwachstellen (CVE-2021-45046 und CVE-2021-45105) Fehler in den initialen Sicherheitsupdates adressieren. Die vorliegende Arbeit hat zum Ziel, die technischen Hintergründe der Schwachstellen zu erläutern und anhand eines praktischen Laborszenarios zu demonstrieren, wie deren Ausnutzung reproduziert werden kann \cite{lunasec-2021-log4shell}.
+
+\begin{table}[htb]
+\centering
+\begin{tabular}{lll}
+\toprule
+\textbf{CVE} & \textbf{Kurzbeschreibung} & \textbf{CVSS} \\
+\midrule
+CVE-2021-44228 & Remote Code Execution über JNDI-Lookup & 10.0 \\
+CVE-2021-45046 & Bypass des ersten Fixes; DoS, teilweise RCE & 9.0 \\
+CVE-2021-45105 & DoS durch unkontrollierte Rekursion & 7.5 \\
+\bottomrule
+\end{tabular}
+\caption{Überblick über die in dieser Arbeit behandelten Log4j-Schwachstellen.}
+\label{tab:cve-overview}
+\end{table}
+
+Diese Arbeit erläutert die technischen Hintergründe der Schwachstellen und zeigt anhand eines praktischen Laborszenarios, wie deren Ausnutzung reproduziert werden kann. Ziel ist es, sowohl theoretische Grundlagen als auch praktische Fähigkeiten im Umgang mit sicherheitskritischen Bibliotheken zu vermitteln.

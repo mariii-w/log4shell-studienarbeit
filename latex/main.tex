@@ -46,43 +46,23 @@ aaaaa Sie hier eine kurze Zusammenfassung der Studienarbeit. Pellentesque dapibu
 %% Acronyms
 \section*{Abkürzungsverzeichnis}
 \addcontentsline{toc}{chapter}{Abkürzungsverzeichnis}
-\begin{acronym}[XSS]
+\begin{acronym}[CVSS]
+  \acro{JVM}{Java Virtual Machine}
+  \acro{CVSS}{Common Vulnerability Scoring System}
+  \acro{CVE}{Common Vulnerabilities and Exposures}
+  \acro{RCE}{Remote Code Execution}
+  \acro{DoS}{Denial of Service}
+  \acro{JNDI}{Java Naming and Directory Interface}
+  \acro{LDAP}{Lightweight Directory Access Protocol}
   \acro{XSS}{Cross-Site Scripting}
+  \acro{BSI}{Bundesamt für Sicherheit in der Informationstechnik}
+  \acro{CISA}{Cybersecurity and Infrastructure Security Agency}
 \end{acronym}
 
 \mainmatter % Arabic numerals for chapters
 
 %% Chapters
-\chapter{Einleitung}
-\label{sec:introduction}
-Führen Sie in der Einleitung den/die Leser/in ihrer Arbeit zu dem Thema hin.
-
-\begin{itemize}
-  \item Wo wird die anfällige Software benutzt?
-  \item Wie verbreitet ist die Software? Gibt es dazu Statistiken die man zitieren könnte?
-  \item Um welche Schwachstellen geht es? (CVE-2021-44228, CVE-2021-45046, CVE-2021-45105)
-  \item Was hat der/die Leser/in davon diese Arbeit zu lesen?
-\end{itemize}
-
-\begin{figure}[htb]
-  \centering
-  \caption{Screenshot von Radare2 in dem man die Ausgabe des Disassemblers sieht.\label{fig:r2}}
-\end{figure}
-
-\begin{table}[htb]
-  \centering
-  \begin{tabular}{ll}
-    \toprule
-    Foo & Bar \\
-    \midrule
-    1 & 2\\
-    \bottomrule
-  \end{tabular}
-  \caption{Tabelle mit ein paar Zahlen.\label{tab:zahlen}}
-\end{table}
-
-% ... rest of chapters unchanged ...
-
+\input{sections/einleitung.tex}
 
 \chapter{Hintergrund}
 \label{sec:background}

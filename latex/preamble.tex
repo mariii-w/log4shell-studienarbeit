@@ -5,21 +5,25 @@
 \usepackage{memhfixc}
 \usepackage[ngerman]{babel}
 \usepackage[hidelinks]{hyperref}
-\usepackage[absolute,overlay]{textpos} % overlay allows positioning anywhere
-\usepackage{amssymb} % more mathematical symbols
+\usepackage[absolute,overlay]{textpos}
+\usepackage{amssymb}
 \usepackage{tikz}
 \usepackage{xcolor}
 \usepackage{acronym}
 \usepackage{listings}
 \usepackage[normalem]{ulem}
-\usepackage{booktabs} % For nicer tables
+\usepackage{booktabs}
+
+%% Bibliography (IMPORTANT)
 \usepackage[
     backend=biber,
-    style=alphabetic,
-    citestyle=alphabetic
+    style=numeric,
+    citestyle=numeric,
+    sorting=none
 ]{biblatex}
 
-\addbibresource{mybib.bib} %Imports bibliography file
+% Path to your bibliography file
+\addbibresource{bibliography/references.bib}
 
 %% TikZ Libraries
 \usetikzlibrary{
@@ -54,7 +58,7 @@
 %% Fonts for listings
 \newcommand{\UMono}{\ttfamily\footnotesize}
 
-%% Margin
+%% Page layout
 \setlrmarginsandblock{2.5cm}{4cm}{*}
 \setulmarginsandblock{2.5cm}{2.5cm}{*}
 \checkandfixthelayout

@@ -1,15 +1,17 @@
 [0] Config.pm:328> INFO - This is Biber 2.21
 [0] Config.pm:331> INFO - Logfile is 'build/main.blg'
-[122] biber-MSWIN64:342> INFO - === 
-[169] Biber.pm:421> INFO - Reading 'build/main.bcf'
-[292] Biber.pm:1002> INFO - Found 1 citekeys in bib section 0
-[308] Biber.pm:4487> INFO - Processing section 0
-[319] Biber.pm:4678> INFO - Looking for bibtex file 'bibliography/references.bib' for section 0
-[380] bibtex.pm:1713> INFO - LaTeX decoding ...
-[386] bibtex.pm:1519> INFO - Found BibTeX data source 'bibliography/references.bib'
-[429] UCollate.pm:68> INFO - Overriding locale 'de-DE' defaults 'variable = shifted' with 'variable = non-ignorable'
-[429] UCollate.pm:68> INFO - Overriding locale 'de-DE' defaults 'normalization = NFD' with 'normalization = prenormalized'
-[429] Biber.pm:4307> INFO - Sorting list 'anyt/global//global/global/global' of type 'entry' with template 'anyt' and locale 'de-DE'
-[429] Biber.pm:4313> INFO - No sort tailoring available for locale 'de-DE'
-[436] bbl.pm:676> INFO - Writing 'build/main.bbl' with encoding 'UTF-8'
-[436] bbl.pm:779> INFO - Output to build/main.bbl
+[109] biber-MSWIN64:342> INFO - === 
+[146] Biber.pm:421> INFO - Reading 'build/main.bcf'
+[261] Biber.pm:1002> INFO - Found 5 citekeys in bib section 0
+[275] Biber.pm:4487> INFO - Processing section 0
+[286] Biber.pm:4678> INFO - Looking for bibtex file 'bibliography/references.bib' for section 0
+[331] bibtex.pm:1713> INFO - LaTeX decoding ...
+[338] bibtex.pm:1519> INFO - Found BibTeX data source 'bibliography/references.bib'
+[386] UCollate.pm:68> INFO - Overriding locale 'de-DE' defaults 'normalization = NFD' with 'normalization = prenormalized'
+[386] UCollate.pm:68> INFO - Overriding locale 'de-DE' defaults 'variable = shifted' with 'variable = non-ignorable'
+[386] Biber.pm:4307> INFO - Sorting list 'none/global//global/global/global' of type 'entry' with template 'none' and locale 'de-DE'
+[386] Biber.pm:4313> INFO - No sort tailoring available for locale 'de-DE'
+[394] bbl.pm:676> INFO - Writing 'build/main.bbl' with encoding 'UTF-8'
+[396] bbl.pm:779> INFO - Output to build/main.bbl
+[397] Biber.pm:132> WARN - I didn't find a database entry for 'durumeric:2013:inproceedings' (section 0)
+[397] Biber.pm:134> INFO - WARNINGS: 1
