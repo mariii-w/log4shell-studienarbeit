@@ -1,0 +1,6 @@
+touch sections/.gitkeep
+touch figures/.gitkeep
+touch listings/.gitkeep
+touch bibliography/.gitkeep
+touch tables/.gitkeep
+touch build/.gitkeep
