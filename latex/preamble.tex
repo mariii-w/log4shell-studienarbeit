@@ -1,0 +1,85 @@
+%% Packages
+\usepackage{graphicx}
+\usepackage{grffile}
+\usepackage{lmodern} % PDFLaTeX-compatible fonts
+\usepackage{memhfixc}
+\usepackage[ngerman]{babel}
+\usepackage[hidelinks]{hyperref}
+\usepackage[absolute,overlay]{textpos} % overlay allows positioning anywhere
+\usepackage{amssymb} % more mathematical symbols
+\usepackage{tikz}
+\usepackage{xcolor}
+\usepackage{acronym}
+\usepackage{listings}
+\usepackage[normalem]{ulem}
+\usepackage{booktabs} % For nicer tables
+\usepackage[
+    backend=biber,
+    style=alphabetic,
+    citestyle=alphabetic
+]{biblatex}
+
+\addbibresource{mybib.bib} %Imports bibliography file
+
+%% TikZ Libraries
+\usetikzlibrary{
+    arrows,
+    decorations.pathmorphing,
+    decorations.pathreplacing,
+    backgrounds,
+    positioning,
+    fit,
+    petri,
+    mindmap,
+    trees,
+    shapes,
+    shadows
+}
+
+%% Colors
+\definecolor{grey}{cmyk}{0.33,0.04,0,0.72}
+\definecolor{TolDarkPurple}{HTML}{332288}
+\definecolor{TolDarkBlue}{HTML}{6699CC}
+\definecolor{TolLightBlue}{HTML}{88CCEE}
+\definecolor{TolLightGreen}{HTML}{44AA99}
+\definecolor{TolDarkGreen}{HTML}{117733}
+\definecolor{TolDarkBrown}{HTML}{999933}
+\definecolor{TolLightBrown}{HTML}{DDCC77}
+\definecolor{TolDarkRed}{HTML}{661100}
+\definecolor{TolLightRed}{HTML}{CC6677}
+\definecolor{TolLightPink}{HTML}{AA4466}
+\definecolor{TolDarkPink}{HTML}{882255}
+\definecolor{TolLightPurple}{HTML}{AA4499}
+
+%% Fonts for listings
+\newcommand{\UMono}{\ttfamily\footnotesize}
+
+%% Margin
+\setlrmarginsandblock{2.5cm}{4cm}{*}
+\setulmarginsandblock{2.5cm}{2.5cm}{*}
+\checkandfixthelayout
+\parindent 0pt
+
+\renewcommand{\lstlistlistingname}{Auflistungsverzeichnis}
+
+%% Listings setup
+\lstset{
+  basicstyle       = \UMono,
+  keywordstyle     = \bfseries\color{TolDarkBlue},
+  stringstyle      = \color{TolDarkGreen},
+  commentstyle     = \color{grey},
+  emph             = {square},
+  emphstyle        = \color{TolDarkBlue}\texttt,
+  emph             = {[2]root,base},
+  emphstyle        = {[2]\color{TolDarkGreen}\texttt},
+  showstringspaces = false,
+  flexiblecolumns  = false,
+  tabsize          = 2,
+  frameround       = ftff,
+  frame            = single,
+  numberblanklines = false,
+  stepnumber       = 1,
+  numbersep        = 10pt,
+  xleftmargin      = 15pt,
+  captionpos       = b
+}
