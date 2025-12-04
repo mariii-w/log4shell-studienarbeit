@@ -1,0 +1,12 @@
+\chapter{Hintergrund}
+\label{sec:background}
+
+\section{Apache Log4j}
+Apache Log4j ist eines der meistverwendeten Logging-Frameworks im Java-Ökosystem. Es wird in Unternehmenssoftware, Webanwendungen, Cloud-Diensten, Embedded-Systemen und unzähligen Open-Source-Projekten eingesetzt. Die relevanten Versionen für die Schwachstelle sind Log4j 2.x, insbesondere 2.0 bis 2.14.1, in denen JNDI-Lookups ohne ausreichende Sicherheitskontrollen implementiert wurden. Die Popularität von Log4j und seine Integration in Frameworks wie Apache Struts, Spring Boot, Elasticsearch oder Hadoop führten dazu, dass die Schwachstelle eine enorme Angriffsfläche bot – oft sogar in Systemen, deren Betreiber gar nicht wussten, dass Log4j im Hintergrund genutzt wurde.
+
+\section{Logging in Java}
+Logging ist eine fundamentale Komponente praktisch jeder Anwendung. In Java existieren dafür verschiedene APIs und Frameworks wie java.util.logging, Log4j, Logback oder die Abstraktionsschicht SLF4J. Ziel ist es, Laufzeitinformationen strukturiert zu erfassen, Fehler zu dokumentieren und Debugging zu erleichtern. Best Practices verlangen, dass Logger niemals unvalidierte Benutzereingaben interpretieren oder weiterverarbeiten. Genau hier wich Log4j von den Grundprinzipien ab: Die Implementierung erlaubte dynamische Ausdrücke und Lookups in Lognachrichten – eine Funktion, die für Flexibilität gedacht war, aber letztlich den Kern der späteren Schwachstelle bildete.
+\section{JNDI \& LDAP}
+Das Java Naming and Directory Interface (JNDI) ist eine API, die es Java-Anwendungen ermöglicht, Ressourcen wie Datenbanken, Messaging-Dienste oder Directory-Server dynamisch nach Namen aufzulösen. Ein populäres Protokoll dafür ist LDAP. Grundsätzlich ist JNDI mächtig, aber sicherheitskritisch: Wenn Anwendungen unkontrollierte JNDI-Lookups zulassen, können Angreifer Server dazu bringen, Klassen von externen LDAP-/HTTP-Servern zu laden und auszuführen.
+
+In Log4j wurde JNDI ursprünglich eingeführt, um Konfigurationen flexibler zu gestalten. Die Lookup-Funktion wurde jedoch so implementiert, dass Angreifer Lookups direkt über manipulierte Lognachrichten triggern konnten – was schließlich zur Ausnutzung der Schwachstelle führte. Die Kombination aus dynamischem Lookup, fehlender Filterung und automatischem Laden von entfernten Objekten machte JNDI in Log4j zu einem idealen Einfallstor für Remote Code Execution.

@@ -5,13 +5,13 @@
 \input{preamble.tex}
 
 %% Metadata (title, author, date)
-\title{Studienarbeit über die Schwachstelle CVE-XXXX-XXXX}
-\author{Kathi Bouman (198483) und Bob Baumeister (389439) \\ Hochschule für Angewandte Wissenschaften Hof}
-\date{IT-Sicherheit \\ Sommersemester 2019}
+\author{Marija Voloder (198483) und Rathin Rachhadiya (389439) \\ Hochschule für Angewandte Wissenschaften Hof}
+\date{IT-Sicherheit \\ Wintersemester 2025/2026}
+\title{Studienarbeit über die Schwachstelle CVE-2021-44228}
 
 \hypersetup{
- pdfauthor={Alice Foo und Bob Baumeister},
- pdftitle={Studienarbeit über die Schwachstelle CVE-XXXX-XXXX},
+ pdfauthor={Marija Voloder und Rathin Rachhadiya},
+ pdftitle={Studienarbeit über die Schwachstelle CVE-2021-44228},
  pdflang={de}
 }
 
@@ -25,8 +25,11 @@
 \begin{center}
 \textbf{Zusammenfassung}
 \end{center}
-aaaaa Sie hier eine kurze Zusammenfassung der Studienarbeit. Pellentesque dapibus suscipit ligula. Donec posuere augue in quam. Etiam vel tortor sodales tellus ultricies commodo. Suspendisse potenti. Aenean in sem ac leo mollis blandit. Donec neque quam, dignissim in, mollis nec, sagittis eu, wisi. Phasellus lacus. Etiam laoreet quam sed arcu. Phasellus at dui in ligula mollis ultricies. Integer placerat tristique nisl. Praesent augue. Fusce commodo. Vestibulum convallis, lorem a tempus semper, dui dui euismod elit, vitae placerat urna tortor vitae lacus.
+Die Schwachstelle CVE-2021-44228 (Log4Shell) zählt zu den folgenschwersten Sicherheitslücken der letzten Jahre. Sie betrifft das Java-Logging-Framework Apache Log4j 2 und ermöglicht unter bestimmten Bedingungen eine Remote Code Execution (RCE) allein durch manipulierte Log-Eingaben. Ursache ist die unsichere Implementierung von JNDI-Lookups, die es Angreifern erlaubt, Code von extern kontrollierten Servern nachzuladen. Die enorme Verbreitung von Log4j führte dazu, dass Millionen von Systemen weltweit angreifbar waren, darunter Cloud-Dienste, Enterprise-Software und kritische Infrastrukturen.
 
+Auf die erste Schwachstelle folgten weitere Probleme, die durch unvollständige oder fehlerhafte Fixes entstanden. CVE-2021-45046 zeigte, dass die ursprünglichen Patches nicht alle Angriffsvektoren abdeckten und weiterhin eine Ausnutzung über bestimmte Log-Pattern oder Thread-Kontexte möglich war, teilweise erneut mit RCE-Potenzial. Kurz darauf wurde CVE-2021-45105 bekannt, eine weitere Schwachstelle, die durch rekursive Lookups in Log-Pattern ausgelöst wurde und zu Denial-of-Service (DoS) durch StackOverflowError führte.
+
+Diese Arbeit analysiert die technische Funktionsweise der Schwachstellen, ihre Ursachen, die real beobachteten Angriffe sowie die Patch-Historie und Gegenmaßnahmen. Darüber hinaus wird untersucht, warum mehrere Folge-CVEs notwendig wurden und welche strukturellen Probleme in Log4j zu dieser Kaskade von Sicherheitslücken führten.
 \frontmatter % Roman numerals for TOC/lists
 
 \cleardoublepage
@@ -63,18 +66,7 @@ aaaaa Sie hier eine kurze Zusammenfassung der Studienarbeit. Pellentesque dapibu
 
 %% Chapters
 \input{sections/einleitung.tex}
-
-\chapter{Hintergrund}
-\label{sec:background}
-
-\section{Apache Log4j}
-Hier beschreiben Sie Log4j als Logging-Framework, Versionen und Verbreitung.
-
-\section{Logging in Java}
-Grundlagen von Logging, APIs und Best Practices in Java.
-
-\section{JNDI \& LDAP}
-Erklärung von JNDI und LDAP, wie sie in Log4j genutzt werden und warum sie angreifbar sind.
+\input{sections/hintergrund.tex}
 
 \chapter{CVE-2021-44228 – Log4Shell}
 \label{sec:44228}
