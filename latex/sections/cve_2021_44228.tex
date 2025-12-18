@@ -1,0 +1,92 @@
+\chapter{CVE-2021-44228 – Log4Shell}
+\label{sec:44228}
+
+\section{Beschreibung der Schwachstelle}
+
+Die Schwachstelle CVE-2021-44228, bekannt unter dem Namen Log4Shell, betrifft das Java-Logging-Framework Apache Log4j in der Version 2.x und ermöglicht unter bestimmten Bedingungen eine Remote Code Execution (RCE). Besonders kritisch ist dabei, dass bereits das Protokollieren speziell präparierter Zeichenketten ausreichen kann, um die Schwachstelle auszulösen, ohne dass eine Authentifizierung erforderlich ist \cite{nvd-cve-2021-44228}.
+
+\begin{figure}[h]
+\centering
+\includegraphics[width=0.35\textwidth]{figures/Log4Shell_logo.png}
+\caption{Logo der Schwachstelle Log4Shell (CVE-2021-44228)}
+\label{fig:log4shell-logo}
+\end{figure}
+
+Log4j wird in einer Vielzahl serverseitiger Anwendungen eingesetzt und verarbeitet häufig direkt oder indirekt Benutzereingaben. Angreifer können manipulierte Payloads über unterschiedliche Eingabekanäle wie HTTP-Header, URL-Parameter oder Formularfelder einschleusen, die anschließend vom Logging-Framework verarbeitet werden. Durch die integrierte Auswertung bestimmter Platzhalter innerhalb von Log-Nachrichten kann dies zu unerwarteten externen Netzwerkverbindungen führen \cite{lunasec-2021-log4shell}.
+
+Aufgrund der hohen Verbreitung von Log4j hatte Log4Shell weitreichende Auswirkungen auf Unternehmenssoftware, Cloud-Dienste und Produkte kritischer Infrastrukturen. Sicherheitsanalysen zeigen, dass eine große Anzahl von Anwendungen unmittelbar nach Bekanntwerden der Schwachstelle angreifbar war und viele Systeme auch Monate später noch nicht vollständig abgesichert waren. Nationale und internationale Sicherheitsbehörden stuften die Schwachstelle daher als äußerst kritisch ein \cite{bsi-log4shell-warning,cisa-2021-log4shell}.
+
+\begin{figure}[h]
+\centering
+\includegraphics[width=0.95\textwidth]{figures/log4shell_attack_flow.pdf}
+\caption{Vereinfachter Ablauf der Ausnutzung von CVE-2021-44228 (Log4Shell)}
+\label{fig:log4shell-attack-flow}
+\end{figure}
+
+\vspace{0.2cm}
+
+\section{Ursache und technische Funktionsweise}
+
+\subsection{Lookup-Mechanismus in Apache Log4j}
+
+Apache Log4j bietet Entwicklern die Möglichkeit, Log-Nachrichten zur Laufzeit mit dynamischen Inhalten anzureichern. Dies geschieht über sogenannte Lookups – Platzhalter, die in geschweiften Klammern notiert werden und beim Schreiben des Log-Eintrags automatisch aufgelöst werden. Ein Beispiel wäre \texttt{\$\{sys:user.name\}}, um den aktuellen Benutzernamen des Systems in die Log-Ausgabe einzubetten, oder \texttt{\$\{env:HOME\}}, um auf Umgebungsvariablen zuzugreifen \cite{apache-log4j-lookups}.
+
+Diese Lookup-Funktionalität arbeitet transparent im Hintergrund. Betrachtet man das in Listing \ref{lst:log4j-basic} dargestellte Code-Beispiel, so erscheint die Implementierung auf den ersten Blick völlig unproblematisch: Die Methode processRequest erhält einen Benutzernamen als Parameter und protokolliert diesen mittels logger.info(). Der Entwickler verwendet hier lediglich die Standard-Logging-API und geht davon aus, dass der übergebene String als reiner Text in die Log-Datei geschrieben wird.
+
+Die kritische Eigenschaft von Log4j liegt jedoch darin, dass das Framework jeden protokollierten String nach Lookup-Mustern durchsucht – unabhängig davon, ob dieser String eine Konstante im Code oder eine externe Benutzereingabe ist. Enthält der Parameter username beispielsweise die Zeichenkette \texttt{\$\{sys:os.name\}}, würde Log4j diese automatisch durch den Namen des Betriebssystems ersetzen. Diese Funktionalität ist standardmäßig aktiviert und erfordert keine explizite Konfiguration durch den Entwickler \cite{apache-log4j-lookups}.
+
+Genau diese automatische Verarbeitung macht Log4j anfällig: Wenn Angreifer kontrollieren, welche Werte protokolliert werden – etwa durch das Setzen eines HTTP-Headers oder eines URL-Parameters – können sie beliebige Lookup-Ausdrücke einschleusen. Das Logging-Framework interpretiert diese Ausdrücke als legitime Anweisungen und führt sie aus, noch bevor der eigentliche Log-Eintrag geschrieben wird. Die Grenze zwischen passivem Protokollieren und aktiver Code-Ausführung verschwimmt dadurch vollständig.
+
+\begin{lstlisting}[language=Java, caption={Beispiel: Standard-Logging mit Apache Log4j}, label={lst:log4j-basic}, breaklines=true, breakatwhitespace=true]
+import org.apache.logging.log4j.LogManager;
+import org.apache.logging.log4j.Logger;
+
+public class ExampleService {
+
+    private static final Logger logger =
+        LogManager.getLogger(ExampleService.class);
+
+    public void processRequest(String username) {
+        logger.info("Processing request for user {}", username);
+    }
+}
+\end{lstlisting}
+\vspace{0.2cm}
+
+\subsection{JNDI-Architektur und unterstützte Protokolle}
+
+Während einfache Lookups wie Systemvariablen oder Umgebungsparameter zunächst harmlos erscheinen, wird die Situation durch den JNDI-Lookup kritisch. JNDI steht für Java Naming and Directory Interface und ist eine standardisierte API in Java, die den einheitlichen Zugriff auf verschiedene Namens- und Verzeichnisdienste ermöglicht. Die Architektur von JNDI basiert auf einem modularen Design: Die API selbst bietet eine einheitliche Schnittstelle für Anwendungen, während das Service Provider Interface (SPI) die Integration unterschiedlicher Protokolle wie LDAP, RMI, DNS oder CORBA erlaubt \cite{oracle-jndi-docs}.
+
+In verteilten Java-Anwendungen wird JNDI häufig eingesetzt, um auf zentrale Ressourcen zuzugreifen – etwa Datenbankverbindungen, Konfigurationsobjekte oder entfernte Dienste. Ein typischer JNDI-Aufruf beginnt mit der Angabe eines Protokolls und einer Ressourcen-URL. Die JVM analysiert diese URL, identifiziert das verwendete Protokoll und delegiert die Anfrage an den entsprechenden Provider, der die Verbindung zum externen Dienst herstellt \cite{baeldung-jndi-overview}.
+
+Das eigentliche Sicherheitsproblem entsteht durch eine historische Funktion von JNDI: Bestimmte Protokolle, insbesondere LDAP und RMI, unterstützen das sogenannte Remote Class Loading. Dies bedeutet, dass ein JNDI-Server nicht nur Daten zurückliefern kann, sondern auch Referenzen auf Java-Klassen, die von einem entfernten Server nachgeladen werden sollen. Die JVM lädt diese Klassen dann dynamisch zur Laufzeit herunter und führt sie aus – ein Mechanismus, der ursprünglich für flexible Enterprise-Architekturen gedacht war, in der Praxis jedoch ein massives Sicherheitsrisiko darstellt \cite{baeldung-jndi-overview}.
+
+Log4j integriert JNDI-Lookups nahtlos in seinen Verarbeitungsprozess. Ein Lookup der Form \texttt{\$\{jndi:ldap://...\}} wird von Log4j erkannt und an die JNDI-API weitergereicht. Die JVM behandelt dies wie jeden anderen JNDI-Zugriff: Sie baut eine Netzwerkverbindung zum angegebenen Server auf, empfängt die Antwort und verarbeitet diese – inklusive des potenziellen Nachladens und Ausführens entfernter Klassen. All dies geschieht, ohne dass die Anwendung selbst irgendeine Netzwerkkommunikation initiiert hat.
+
+\begin{figure}[h]
+\centering
+\includegraphics[width=0.75\textwidth]{figures/JNDI-architecture.png}
+\caption{Architektur des Java Naming and Directory Interface (JNDI)}
+\label{fig:jndi-arch}
+\end{figure}
+
+\subsection{Ablauf eines JNDI-Lookups zur Laufzeit}
+
+Um die Funktionsweise von Log4Shell zu verstehen, ist der genaue Ablauf eines JNDI-Lookups entscheidend. Kehren wir zum Code-Beispiel in Listing \ref{lst:log4j-basic} zurück: Angenommen, die Methode processRequest wird mit einem manipulierten Benutzernamen aufgerufen, der eine JNDI-Referenz enthält.
+
+Sobald die Zeile logger.info(...) ausgeführt wird, erkennt Log4j das Lookup-Muster und extrahiert den Typ JNDI. Die vollständige URL wird an die JNDI-Komponente zur Auflösung übergeben \cite{lunasec-2021-log4shell}. Die JNDI-API analysiert die URL, identifiziert das verwendete Protokoll (typischerweise LDAP) und initiiert eine Netzwerkverbindung zum vom Angreifer kontrollierten Server auf Port 389. Diese Verbindung erfolgt synchron – die Anwendung wartet auf die Antwort des externen Servers \cite{unit42-log4j-timeline}.
+
+Der kontrollierte LDAP-Server antwortet mit einem speziell präparierten Objekt, das eine Referenz auf eine Java-Klasse enthält. Die JVM folgt dieser Referenz, lädt die Klasse über HTTP herunter und instanziiert sie. Bereits bei der Instanziierung kann die Klasse beliebigen Code ausführen – der Angreifer hat vollständige Kontrolle erlangt \cite{lunasec-2021-log4shell}.
+
+Aus Sicht der Anwendung ist während dieses Prozesses nichts Ungewöhnliches passiert. Der Code in Listing \ref{lst:log4j-basic} enthält keine offensichtliche Schwachstelle. Die Verwundbarkeit liegt ausschließlich in der automatischen Lookup-Auswertung von Log4j und dem Remote Class Loading von JNDI. Diese Kombination schuf eine Angriffskette, die mit minimalem Aufwand ausgenutzt werden konnte \cite{unit42-log4j-timeline}.
+
+\section{Angriffsszenario und Exploit}
+\subsection{Exploitvektor}
+\subsection{Beispielhafter Exploit}
+
+
+\section{Auswirkungen und reale Angriffe}
+
+\section{Gegenmaßnahmen}
+
+\section{Patch-Historie und Einordnung}
