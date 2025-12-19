@@ -1,6 +1,6 @@
 \babel@toc {ngerman}{}\relax 
 \contentsline {figure}{\numberline {1}{\ignorespaces Timeline zentraler Ereignisse rund um die Log4j-Schwachstellen (nach Unit42, 2021) \blx@tocontentsinit {0}\cite {unit42-log4j-timeline}.}}{2}{figure.1.1}%
-\contentsline {figure}{\numberline {2}{\ignorespaces Logo von Apache Log4j}}{3}{figure.2.2}%
-\contentsline {figure}{\numberline {3}{\ignorespaces Logo der Schwachstelle Log4Shell (CVE-2021-44228)}}{4}{figure.3.3}%
+\contentsline {figure}{\numberline {2}{\ignorespaces Logo von Apache Log4j}}{2}{figure.2.2}%
+\contentsline {figure}{\numberline {3}{\ignorespaces Logo der Schwachstelle Log4Shell (CVE-2021-44228)}}{3}{figure.3.3}%
 \contentsline {figure}{\numberline {4}{\ignorespaces Vereinfachter Ablauf der Ausnutzung von CVE-2021-44228 (Log4Shell)}}{4}{figure.3.4}%
 \contentsline {figure}{\numberline {5}{\ignorespaces Architektur des Java Naming and Directory Interface (JNDI)}}{6}{figure.3.5}%

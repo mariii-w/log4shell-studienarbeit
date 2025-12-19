@@ -1,4 +1,4 @@
-This is pdfTeX, Version 3.141592653-2.6-1.40.28 (TeX Live 2025) (preloaded format=pdflatex 2025.10.17)  18 DEC 2025 20:50
+This is pdfTeX, Version 3.141592653-2.6-1.40.28 (TeX Live 2025) (preloaded format=pdflatex 2025.10.17)  19 DEC 2025 10:27
 entering extended mode
  restricted \write18 enabled.
  file:line:error style messages enabled.
@@ -32,8 +32,8 @@ Package: iftex 2024/12/12 v1.0g TeX engine tests
 )
 \trimtop=\skip52
 \trimedge=\skip53
- (c:/texlive/2025/texmf-dist/tex/latex/memoir/mem12.clo
-File: mem12.clo 2022/07/29 v0.5 memoir class 12pt size option
+ (c:/texlive/2025/texmf-dist/tex/latex/memoir/mem11.clo
+File: mem11.clo 2022/07/29 v0.5 memoir class 11pt size option
 )
 \binding=\skip54
 \spinemargin=\skip55
@@ -1090,19 +1090,19 @@ File: pgflibraryfadings.code.tex 2025-08-29 v3.1.11a (3.1.11a)
 Stock height and width: 845.04684pt by 597.50787pt
 Top and edge trims: 0pt and 0pt
 Page height and width: 845.04684pt by 597.50787pt
-Text height and width: 708pt by 412pt
+Text height and width: 704.60031pt by 412pt
 Spine and edge margins: 71.13188pt and 113.81102pt
-Upper and lower margins: 71.13188pt and 65.91496pt
-Headheight and headsep: 14.5pt and 19.8738pt
-Footskip: 30pt
+Upper and lower margins: 71.13188pt and 69.31465pt
+Headheight and headsep: 13.6pt and 19.8738pt
+Footskip: 27.46295pt
 Columnsep and columnseprule: 10pt and 0pt
 Marginparsep and marginparwidth: 7pt and 99.81102pt
-Sidecapsep and sidecapwidth: 7pt and 42pt
-Sidebarhsep and sidebarwidth: 7pt and 42pt
-Sidebarvsep and sidebartopsep: 14.5pt and 0pt
-Sidebarheight: 590.14995pt
-Sidefoothsep and sidefootwidth: 7pt and 42pt
-Sidefootvsep and sidefootheight: 14.5pt and 590.14995pt
+Sidecapsep and sidecapwidth: 7pt and 49pt
+Sidebarhsep and sidebarwidth: 7pt and 49pt
+Sidebarvsep and sidebartopsep: 13.6pt and 0pt
+Sidebarheight: 594.32022pt
+Sidefoothsep and sidefootwidth: 7pt and 49pt
+Sidefootvsep and sidefootheight: 13.6pt and 594.32022pt
 ******************************************************
 
 )
@@ -1214,11 +1214,11 @@ LaTeX Font Info:    Trying to load font information for OMX+lmex on input line 2
 File: omxlmex.fd 2015/05/01 v1.6.1 Font defs for Latin Modern
 )
 LaTeX Font Info:    External font `lmex10' loaded for size
-(Font)              <14.4> on input line 22.
+(Font)              <12> on input line 22.
 LaTeX Font Info:    External font `lmex10' loaded for size
-(Font)              <10> on input line 22.
+(Font)              <8> on input line 22.
 LaTeX Font Info:    External font `lmex10' loaded for size
-(Font)              <7> on input line 22.
+(Font)              <6> on input line 22.
 LaTeX Font Info:    Trying to load font information for U+msa on input line 22.
  (c:/texlive/2025/texmf-dist/tex/latex/amsfonts/umsa.fd
 File: umsa.fd 2013/01/14 v3.01 AMS symbols A
@@ -1227,223 +1227,189 @@ LaTeX Font Info:    Trying to load font information for U+msb on input line 22.
  (c:/texlive/2025/texmf-dist/tex/latex/amsfonts/umsb.fd
 File: umsb.fd 2013/01/14 v3.01 AMS symbols B
 )
-Overfull \hbox (2.50429pt too wide) in paragraph at lines 29--30
-\OT1/lmr/m/n/12 oder feh-ler-haf-te Fi-xes ent-stan-den. CVE-2021-45046 zeig-te, dass die ur-spr[]unglichen
- []
-
-
 
 [1
 
 {c:/texlive/2025/texmf-var/fonts/map/pdftex/updmap/pdftex.map}{c:/texlive/2025/texmf-dist/fonts/enc/dvips/lm/lm-rm.enc}] (build/main.toc
 LaTeX Font Info:    External font `lmex10' loaded for size
-(Font)              <12> on input line 2.
-LaTeX Font Info:    External font `lmex10' loaded for size
-(Font)              <8> on input line 2.
-LaTeX Font Info:    External font `lmex10' loaded for size
-(Font)              <6> on input line 2.
+(Font)              <10.95> on input line 2.
 )
 
 [1
 
 
-]
-
-[2] (build/main.lof)
-
-[3] (build/main.lot)
-
-[4] (build/main.lol)
-
-[5]
-
-LaTeX Warning: Hyper reference `acro:JVM' on page vi undefined on input line 52.
-
-
-LaTeX Warning: Hyper reference `acro:JVM' on page vi undefined on input line 52.
-
-
-LaTeX Warning: Hyper reference `acro:CVSS' on page vi undefined on input line 53.
-
-
-LaTeX Warning: Hyper reference `acro:CVSS' on page vi undefined on input line 53.
-
-
-LaTeX Warning: Hyper reference `acro:CVE' on page vi undefined on input line 54.
-
-
-LaTeX Warning: Hyper reference `acro:CVE' on page vi undefined on input line 54.
-
-
-LaTeX Warning: Hyper reference `acro:RCE' on page vi undefined on input line 55.
-
-
-LaTeX Warning: Hyper reference `acro:RCE' on page vi undefined on input line 55.
-
-
-LaTeX Warning: Hyper reference `acro:DoS' on page vi undefined on input line 56.
-
-
-LaTeX Warning: Hyper reference `acro:DoS' on page vi undefined on input line 56.
-
-
-LaTeX Warning: Hyper reference `acro:JNDI' on page vi undefined on input line 57.
-
-
-LaTeX Warning: Hyper reference `acro:JNDI' on page vi undefined on input line 57.
-
-
-LaTeX Warning: Hyper reference `acro:LDAP' on page vi undefined on input line 58.
-
-
-LaTeX Warning: Hyper reference `acro:LDAP' on page vi undefined on input line 58.
-
-
-LaTeX Warning: Hyper reference `acro:XSS' on page vi undefined on input line 59.
-
-
-LaTeX Warning: Hyper reference `acro:XSS' on page vi undefined on input line 59.
-
-
-LaTeX Warning: Hyper reference `acro:BSI' on page vi undefined on input line 60.
-
-
-LaTeX Warning: Hyper reference `acro:BSI' on page vi undefined on input line 60.
-
-
-LaTeX Warning: Hyper reference `acro:CISA' on page vi undefined on input line 61.
-
-
-LaTeX Warning: Hyper reference `acro:CISA' on page vi undefined on input line 61.
-
-
-
-[6] (./sections/einleitung.tex
-Kapitel 1.
-<figures/Log4j-Timeline-1.png, id=284, 1284.8pt x 722.7pt>
-File: figures/Log4j-Timeline-1.png Graphic file (type png)
-<use figures/Log4j-Timeline-1.png>
-Package pdftex.def Info: figures/Log4j-Timeline-1.png  used on input line 16.
-(pdftex.def)             Requested size: 391.39874pt x 220.16403pt.
-
-Overfull \hbox (7.79326pt too wide) in paragraph at lines 24--25
-\OT1/lmr/m/n/12 Der Fo-kus der vor-lie-gen-den Ar-beit liegt auf drei mit-ein-an-der ver-bun-de-nen Schwach-
+] (build/main.lof
+Overfull \hbox (6.71423pt too wide) in paragraph at lines 2--2
+ [][] [][]\OT1/lmr/m/n/10.95 Timeline zen-tra-ler Er-eig-nis-se rund um die Log4j-Schwachstellen (nach Unit42, 
  []
 
+)
 
+[2] (build/main.lot)
+
+[3] (build/main.lol)
+
+[4]
+
+LaTeX Warning: Hyper reference `acro:JVM' on page v undefined on input line 52.
+
+
+LaTeX Warning: Hyper reference `acro:JVM' on page v undefined on input line 52.
+
+
+LaTeX Warning: Hyper reference `acro:CVSS' on page v undefined on input line 53.
+
+
+LaTeX Warning: Hyper reference `acro:CVSS' on page v undefined on input line 53.
+
+
+LaTeX Warning: Hyper reference `acro:CVE' on page v undefined on input line 54.
+
+
+LaTeX Warning: Hyper reference `acro:CVE' on page v undefined on input line 54.
+
+
+LaTeX Warning: Hyper reference `acro:RCE' on page v undefined on input line 55.
+
+
+LaTeX Warning: Hyper reference `acro:RCE' on page v undefined on input line 55.
+
+
+LaTeX Warning: Hyper reference `acro:DoS' on page v undefined on input line 56.
+
+
+LaTeX Warning: Hyper reference `acro:DoS' on page v undefined on input line 56.
+
+
+LaTeX Warning: Hyper reference `acro:JNDI' on page v undefined on input line 57.
+
+
+LaTeX Warning: Hyper reference `acro:JNDI' on page v undefined on input line 57.
+
+
+LaTeX Warning: Hyper reference `acro:LDAP' on page v undefined on input line 58.
+
+
+LaTeX Warning: Hyper reference `acro:LDAP' on page v undefined on input line 58.
+
+
+LaTeX Warning: Hyper reference `acro:XSS' on page v undefined on input line 59.
+
+
+LaTeX Warning: Hyper reference `acro:XSS' on page v undefined on input line 59.
+
+
+LaTeX Warning: Hyper reference `acro:BSI' on page v undefined on input line 60.
+
+
+LaTeX Warning: Hyper reference `acro:BSI' on page v undefined on input line 60.
+
+
+LaTeX Warning: Hyper reference `acro:CISA' on page v undefined on input line 61.
+
+
+LaTeX Warning: Hyper reference `acro:CISA' on page v undefined on input line 61.
+
+
+
+[5] (./sections/einleitung.tex
+Kapitel 1.
+
+Overfull \hbox (7.38489pt too wide) in paragraph at lines 6--7
+\OT1/lmr/m/n/10.95 Die Apache-Log4j-Bibliothek ist ei-nes der am wei-tes-ten ver-brei-te-ten Logging-Frameworks
+ []
+
+<figures/Log4j-Timeline-1.png, id=279, 1284.8pt x 722.7pt>
+File: figures/Log4j-Timeline-1.png Graphic file (type png)
+<use figures/Log4j-Timeline-1.png>
+Package pdftex.def Info: figures/Log4j-Timeline-1.png  used on input line 18.
+(pdftex.def)             Requested size: 391.39874pt x 220.16403pt.
+) (./sections/hintergrund.tex
 
 
 pdfTeX warning (ext4): destination with the same identifier (name{page.1}) has been already used, duplicate ignored
 <to be read again> 
                    \relax 
-l.25 
-      [1
+l.1 \chapter
+            {Hintergrund} [1
 
-]) (./sections/hintergrund.tex
+]
 Kapitel 2.
 
-Overfull \hbox (25.41246pt too wide) in paragraph at lines 5--6
-\OT1/lmr/m/n/12 Apache Log4j ist ei-nes der meist-ver-wen-de-ten Logging-Frameworks im Java-[]Okosystem.
+Overfull \hbox (21.67834pt too wide) in paragraph at lines 5--7
+\OT1/lmr/m/n/10.95 Es wird in Un-ter-neh-mens-soft-wa-re, We-ban-wen-dun-gen, Cloud-Diensten, Embedded-Systemen
  []
 
-
-Overfull \hbox (4.55685pt too wide) in paragraph at lines 5--6
-\OT1/lmr/m/n/12 Es wird in Un-ter-neh-mens-soft-wa-re, We-ban-wen-dun-gen, Cloud-Diensten, Embedded-
- []
-
-
-
-[2 <./figures/Log4j-Timeline-1.png (PNG copy)>]
-<figures/Apache_Log4j_Logo.png, id=301, 479.391pt x 198.2607pt>
+<figures/Apache_Log4j_Logo.png, id=290, 479.391pt x 198.2607pt>
 File: figures/Apache_Log4j_Logo.png Graphic file (type png)
 <use figures/Apache_Log4j_Logo.png>
-Package pdftex.def Info: figures/Apache_Log4j_Logo.png  used on input line 9.
+Package pdftex.def Info: figures/Apache_Log4j_Logo.png  used on input line 10.
 (pdftex.def)             Requested size: 164.79749pt x 68.15497pt.
-) (./sections/cve_2021_44228.tex
-Kapitel 3.
+LaTeX Font Info:    Trying to load font information for OT1+lmtt on input line 16.
+(c:/texlive/2025/texmf-dist/tex/latex/lm/ot1lmtt.fd
+File: ot1lmtt.fd 2015/05/01 v1.6.1 Font defs for Latin Modern
+)
 
-Overfull \hbox (2.30043pt too wide) in paragraph at lines 6--7
-\OT1/lmr/m/n/12 trifft das Java-Logging-Framework Apa-che Log4j in der Ver-si-on 2.x und erm[]oglicht
+[2 <./figures/Log4j-Timeline-1.png (PNG copy)> <./figures/Apache_Log4j_Logo.png>]
+Overfull \hbox (9.72707pt too wide) in paragraph at lines 18--19
+\OT1/lmr/m/n/10.95 zwar auf Fle-xi-bi-lit[]at aus-ge-legt, bil-de-te je-doch den tech-ni-schen Kern der sp[]ateren Schwach-
  []
 
-
-
-[3 <./figures/Apache_Log4j_Logo.png>]
-<figures/Log4Shell_logo.png, id=321, 289.08pt x 129.6042pt>
+) (./sections/cve_2021_44228.tex
+Kapitel 3.
+<figures/Log4Shell_logo.png, id=302, 289.08pt x 129.6042pt>
 File: figures/Log4Shell_logo.png Graphic file (type png)
 <use figures/Log4Shell_logo.png>
 Package pdftex.def Info: figures/Log4Shell_logo.png  used on input line 10.
 (pdftex.def)             Requested size: 144.20251pt x 64.64966pt.
 
-Overfull \hbox (25.54845pt too wide) in paragraph at lines 15--16
-\OT1/lmr/m/n/12 Parameter oder For-mu-lar-fel-der ein-schleu-sen, die an-schlie-^^Yend vom Logging-Framework
- []
 
-<figures/log4shell_attack_flow.pdf, id=325, 724.95844pt x 270.25969pt>
+[3{c:/texlive/2025/texmf-dist/fonts/enc/dvips/lm/lm-rmtt.enc} <./figures/Log4Shell_logo.png>]
+<figures/log4shell_attack_flow.pdf, id=314, 724.95844pt x 270.25969pt>
 File: figures/log4shell_attack_flow.pdf Graphic file (type pdf)
 <use figures/log4shell_attack_flow.pdf>
 Package pdftex.def Info: figures/log4shell_attack_flow.pdf  used on input line 21.
 (pdftex.def)             Requested size: 391.39874pt x 145.9133pt.
 
-Underfull \hbox (badness 2080) in paragraph at lines 22--22
-[]\OT1/lmr/m/n/12 Abbildung 4: []Vereinfachter Ab-lauf der Aus-nut-zung von CVE-2021-44228
- []
-
 
 Package hyperref Warning: The anchor of a bookmark and its parent's must not
 (hyperref)                be the same. Added a new anchor on input line 30.
 
-LaTeX Font Info:    Trying to load font information for OT1+lmtt on input line 32.
-(c:/texlive/2025/texmf-dist/tex/latex/lm/ot1lmtt.fd
-File: ot1lmtt.fd 2015/05/01 v1.6.1 Font defs for Latin Modern
+
+
+[4 <./figures/log4shell_attack_flow.pdf>] (c:/texlive/2025/texmf-dist/tex/latex/listings/lstlang1.sty
+File: lstlang1.sty 2024/09/23 1.10c listings language file
 )
-LaTeX Font Info:    Trying to load font information for TS1+lmtt on input line 32.
+Package hyperref Info: bookmark level for unknown lstlisting defaults to 0 on input line 40.
+LaTeX Font Info:    Font shape `OT1/lmtt/bx/n' in size <9> not available
+(Font)              Font shape `OT1/lmtt/b/n' tried instead on input line 41.
+LaTeX Font Info:    External font `lmex10' loaded for size
+(Font)              <9> on input line 41.
+LaTeX Font Info:    External font `lmex10' loaded for size
+(Font)              <5> on input line 41.
+LaTeX Font Info:    Trying to load font information for TS1+lmtt on input line 64.
  (c:/texlive/2025/texmf-dist/tex/latex/lm/ts1lmtt.fd
 File: ts1lmtt.fd 2015/05/01 v1.6.1 Font defs for Latin Modern
 )
-LaTeX Font Info:    Trying to load font information for OMS+lmtt on input line 32.
-LaTeX Font Info:    No file OMSlmtt.fd. on input line 32.
+LaTeX Font Info:    Trying to load font information for OMS+lmtt on input line 64.
+LaTeX Font Info:    No file OMSlmtt.fd. on input line 64.
 
 
 LaTeX Font Warning: Font shape `OMS/lmtt/m/n' undefined
 (Font)              using `OMS/cmsy/m/n' instead
-(Font)              for symbol `textbraceleft' on input line 32.
+(Font)              for symbol `textbraceleft' on input line 64.
 
-
-
-[4 <./figures/Log4Shell_logo.png> <./figures/log4shell_attack_flow.pdf>]
-Overfull \hbox (1.39714pt too wide) in paragraph at lines 36--37
-\OT1/lmr/m/n/12 Enth[]alt der Pa-ra-me-ter user-na-me bei-spiels-wei-se die Zei-chen-ket-te \TS1/lmtt/m/n/12 $\OMS/lmtt/m/n/12 f\OT1/lmtt/m/n/12 sys:os.name\OMS/lmtt/m/n/12 g\OT1/lmr/m/n/12 ,
- []
-
-(c:/texlive/2025/texmf-dist/tex/latex/listings/lstlang1.sty
-File: lstlang1.sty 2024/09/23 1.10c listings language file
-)
-Package hyperref Info: bookmark level for unknown lstlisting defaults to 0 on input line 40.
-LaTeX Font Info:    Font shape `OT1/lmtt/bx/n' in size <10> not available
-(Font)              Font shape `OT1/lmtt/b/n' tried instead on input line 41.
-LaTeX Font Info:    External font `lmex10' loaded for size
-(Font)              <5> on input line 41.
-
-Overfull \hbox (17.6152pt too wide) in paragraph at lines 58--59
-\OT1/lmr/m/n/12 W[]ahrend ein-fa-che Loo-kups wie Sys-tem-va-ria-blen oder Um-ge-bungs-pa-ra-me-ter zun[]achst
- []
-
-
-
-[5{c:/texlive/2025/texmf-dist/fonts/enc/dvips/lm/lm-ts1.enc}{c:/texlive/2025/texmf-dist/fonts/enc/dvips/lm/lm-rmtt.enc}{c:/texlive/2025/texmf-dist/fonts/enc/dvips/lm/lm-mathit.enc}{c:/texlive/2025/texmf-dist/fonts/enc/dvips/lm/lm-mathsy.enc}]
-<figures/JNDI-architecture.png, id=425, 682.55pt x 356.33125pt>
+<figures/JNDI-architecture.png, id=389, 682.55pt x 356.33125pt>
 File: figures/JNDI-architecture.png Graphic file (type png)
 <use figures/JNDI-architecture.png>
 Package pdftex.def Info: figures/JNDI-architecture.png  used on input line 68.
 (pdftex.def)             Requested size: 309.0pt x 161.31538pt.
 
+LaTeX Warning: `h' float specifier changed to `ht'.
 
-[6 <./figures/JNDI-architecture.png>]
-Overfull \hbox (7.59833pt too wide) in paragraph at lines 77--78
-\OT1/lmr/m/n/12 und ex-tra-hiert den Typ JN-DI. Die vollst[]andige URL wird an die JNDI-Komponente
- []
 
+
+[5{c:/texlive/2025/texmf-dist/fonts/enc/dvips/lm/lm-ts1.enc}]
 
 Package hyperref Warning: The anchor of a bookmark and its parent's must not
 (hyperref)                be the same. Added a new anchor on input line 84.
@@ -1452,38 +1418,18 @@ Package hyperref Warning: The anchor of a bookmark and its parent's must not
 Kapitel 4.
 
 
-[7]
+[6 <./figures/JNDI-architecture.png>]
 Kapitel 5.
 Kapitel 6.
 
-LaTeX Warning: Citation 'durumeric:2013:inproceedings' on page 8 undefined on input line 103.
+LaTeX Warning: Citation 'durumeric:2013:inproceedings' on page 7 undefined on input line 103.
 
 Kapitel 7.
 
 
+[7{c:/texlive/2025/texmf-dist/fonts/enc/dvips/lm/lm-rmsc.enc}]
+
 [8]
-Overfull \hbox (27.57803pt too wide) in paragraph at lines 109--109
-\OT1/lmtt/m/n/12 cisa . gov / news -[] events / alerts / 2021 / 12 / 10 / apache -[] log4j -[] vulnerability -[]
- []
-
-
-Overfull \hbox (9.63535pt too wide) in paragraph at lines 109--109
-[]\OT1/lmr/m/n/12 Bundesamt f[]ur Si-cher-heit in der In-for-ma-ti-ons-tech-nik. \OT1/lmr/m/it/12 Schwach-stel-le Log4Shell
- []
-
-
-Overfull \hbox (2.87802pt too wide) in paragraph at lines 109--109
-\OT1/lmtt/m/n/12 Unternehmen -[] und -[] Organisationen / Informationen -[] und -[] Empfehlungen /
- []
-
-
-Overfull \hbox (38.92804pt too wide) in paragraph at lines 109--109
-\OT1/lmtt/m/n/12 Empfehlungen -[] nach -[] Angriffszielen / Webanwendungen / log4shell / log4shell _
- []
-
-
-
-[9{c:/texlive/2025/texmf-dist/fonts/enc/dvips/lm/lm-rmsc.enc}]
 \tf@toc=\write7
 \openout7 = `main.toc'.
 
@@ -1515,18 +1461,18 @@ Package logreq Info: Writing requests to 'main.run.xml'.
 
  ) 
 Here is how much of TeX's memory you used:
- 38039 strings out of 469634
- 734517 string characters out of 5474444
- 1636576 words of memory out of 5000000
- 65784 multiletter control sequences out of 15000+600000
- 679957 words of font info for 91 fonts, out of 8000000 for 9000
+ 38011 strings out of 469634
+ 733454 string characters out of 5474444
+ 1636194 words of memory out of 5000000
+ 65764 multiletter control sequences out of 15000+600000
+ 675921 words of font info for 86 fonts, out of 8000000 for 9000
  40 hyphenation exceptions out of 8191
- 89i,11n,94p,1303b,3158s stack positions out of 10000i,1000n,20000p,200000b,200000s
-<c:/texlive/2025/texmf-dist/fonts/type1/public/amsfonts/cm/cmsy10.pfb><c:/texlive/2025/texmf-dist/fonts/type1/public/amsfonts/latxfont/lcircle1.pfb><c:/texlive/2025/texmf-dist/fonts/type1/public/lm/lmbx12.pfb><c:/texlive/2025/texmf-dist/fonts/type1/public/lm/lmcsc10.pfb><c:/texlive/2025/texmf-dist/fonts/type1/public/lm/lmmi10.pfb><c:/texlive/2025/texmf-dist/fonts/type1/public/lm/lmr12.pfb><c:/texlive/2025/texmf-dist/fonts/type1/public/lm/lmr17.pfb><c:/texlive/2025/texmf-dist/fonts/type1/public/lm/lmri12.pfb><c:/texlive/2025/texmf-dist/fonts/type1/public/lm/lmsy10.pfb><c:/texlive/2025/texmf-dist/fonts/type1/public/lm/lmtk10.pfb><c:/texlive/2025/texmf-dist/fonts/type1/public/lm/lmtt10.pfb><c:/texlive/2025/texmf-dist/fonts/type1/public/lm/lmtt12.pfb>
-Output written on build/main.pdf (16 pages, 659279 bytes).
+ 89i,12n,94p,1303b,3158s stack positions out of 10000i,1000n,20000p,200000b,200000s
+<c:/texlive/2025/texmf-dist/fonts/type1/public/amsfonts/cm/cmsy10.pfb><c:/texlive/2025/texmf-dist/fonts/type1/public/amsfonts/latxfont/lcircle1.pfb><c:/texlive/2025/texmf-dist/fonts/type1/public/lm/lmbx10.pfb><c:/texlive/2025/texmf-dist/fonts/type1/public/lm/lmbx12.pfb><c:/texlive/2025/texmf-dist/fonts/type1/public/lm/lmcsc10.pfb><c:/texlive/2025/texmf-dist/fonts/type1/public/lm/lmr10.pfb><c:/texlive/2025/texmf-dist/fonts/type1/public/lm/lmr12.pfb><c:/texlive/2025/texmf-dist/fonts/type1/public/lm/lmr17.pfb><c:/texlive/2025/texmf-dist/fonts/type1/public/lm/lmri10.pfb><c:/texlive/2025/texmf-dist/fonts/type1/public/lm/lmtk10.pfb><c:/texlive/2025/texmf-dist/fonts/type1/public/lm/lmtt10.pfb><c:/texlive/2025/texmf-dist/fonts/type1/public/lm/lmtt9.pfb>
+Output written on build/main.pdf (14 pages, 708382 bytes).
 PDF statistics:
- 560 PDF objects out of 1000 (max. 8388607)
- 458 compressed objects within 5 object streams
- 94 named destinations out of 1000 (max. 500000)
+ 522 PDF objects out of 1000 (max. 8388607)
+ 421 compressed objects within 5 object streams
+ 87 named destinations out of 1000 (max. 500000)
  438 words of extra memory for PDF output out of 10000 (max. 10000000)
 

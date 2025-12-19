@@ -19,37 +19,6 @@
 
 \refsection{0}
   \datalist[entry]{none/global//global/global/global}
-    \entry{veracode-2022-log4j-stats}{online}{}{}
-      \name{author}{1}{}{%
-        {{hash=e95ac1880fb0c0035e090a3f83576a98}{%
-           family={Veracode},
-           familyi={V\bibinitperiod}}}%
-      }
-      \strng{namehash}{e95ac1880fb0c0035e090a3f83576a98}
-      \strng{fullhash}{e95ac1880fb0c0035e090a3f83576a98}
-      \strng{fullhashraw}{e95ac1880fb0c0035e090a3f83576a98}
-      \strng{bibnamehash}{e95ac1880fb0c0035e090a3f83576a98}
-      \strng{authorbibnamehash}{e95ac1880fb0c0035e090a3f83576a98}
-      \strng{authornamehash}{e95ac1880fb0c0035e090a3f83576a98}
-      \strng{authorfullhash}{e95ac1880fb0c0035e090a3f83576a98}
-      \strng{authorfullhashraw}{e95ac1880fb0c0035e090a3f83576a98}
-      \field{sortinit}{2}
-      \field{sortinithash}{8b555b3791beccb63322c22f3320aa9a}
-      \field{labelnamesource}{author}
-      \field{labeltitlesource}{title}
-      \field{title}{State of Log4j Vulnerabilities: How Much Did Log4Shell Change?}
-      \field{urlday}{18}
-      \field{urlmonth}{12}
-      \field{urlyear}{2024}
-      \field{year}{2023}
-      \field{urldateera}{ce}
-      \verb{urlraw}
-      \verb https://www.veracode.com/blog/state-of-log4j-vulnerabilities-how-much-did-log4shell-change/
-      \endverb
-      \verb{url}
-      \verb https://www.veracode.com/blog/state-of-log4j-vulnerabilities-how-much-did-log4shell-change/
-      \endverb
-    \endentry
     \entry{lunasec-2021-log4shell}{online}{}{}
       \name{author}{1}{}{%
         {{hash=0bb5d5146839e9205ee6987171b7c777}{%
@@ -64,8 +33,8 @@
       \strng{authornamehash}{0bb5d5146839e9205ee6987171b7c777}
       \strng{authorfullhash}{0bb5d5146839e9205ee6987171b7c777}
       \strng{authorfullhashraw}{0bb5d5146839e9205ee6987171b7c777}
-      \field{sortinit}{3}
-      \field{sortinithash}{ad6fe7482ffbd7b9f99c9e8b5dccd3d7}
+      \field{sortinit}{2}
+      \field{sortinithash}{8b555b3791beccb63322c22f3320aa9a}
       \field{labelnamesource}{author}
       \field{labeltitlesource}{title}
       \field{title}{Log4Shell: RCE 0-day exploit in Log4j 2}
@@ -81,35 +50,35 @@
       \verb https://www.lunasec.io/docs/blog/log4j-zero-day/
       \endverb
     \endentry
-    \entry{cisa-2021-log4shell}{online}{}{}
+    \entry{bsi-log4shell-warning}{online}{}{}
       \name{author}{1}{}{%
-        {{hash=c4cf1337de12d64001452cba233ff8bd}{%
-           family={CISA},
-           familyi={C\bibinitperiod}}}%
+        {{hash=c61cd4100327b033030a8fe0fadc5c54}{%
+           family={{Bundesamt für Sicherheit in der Informationstechnik}},
+           familyi={B\bibinitperiod}}}%
       }
-      \strng{namehash}{c4cf1337de12d64001452cba233ff8bd}
-      \strng{fullhash}{c4cf1337de12d64001452cba233ff8bd}
-      \strng{fullhashraw}{c4cf1337de12d64001452cba233ff8bd}
-      \strng{bibnamehash}{c4cf1337de12d64001452cba233ff8bd}
-      \strng{authorbibnamehash}{c4cf1337de12d64001452cba233ff8bd}
-      \strng{authornamehash}{c4cf1337de12d64001452cba233ff8bd}
-      \strng{authorfullhash}{c4cf1337de12d64001452cba233ff8bd}
-      \strng{authorfullhashraw}{c4cf1337de12d64001452cba233ff8bd}
-      \field{sortinit}{4}
-      \field{sortinithash}{9381316451d1b9788675a07e972a12a7}
+      \strng{namehash}{c61cd4100327b033030a8fe0fadc5c54}
+      \strng{fullhash}{c61cd4100327b033030a8fe0fadc5c54}
+      \strng{fullhashraw}{c61cd4100327b033030a8fe0fadc5c54}
+      \strng{bibnamehash}{c61cd4100327b033030a8fe0fadc5c54}
+      \strng{authorbibnamehash}{c61cd4100327b033030a8fe0fadc5c54}
+      \strng{authornamehash}{c61cd4100327b033030a8fe0fadc5c54}
+      \strng{authorfullhash}{c61cd4100327b033030a8fe0fadc5c54}
+      \strng{authorfullhashraw}{c61cd4100327b033030a8fe0fadc5c54}
+      \field{sortinit}{3}
+      \field{sortinithash}{ad6fe7482ffbd7b9f99c9e8b5dccd3d7}
       \field{labelnamesource}{author}
       \field{labeltitlesource}{title}
-      \field{title}{Apache Log4j Vulnerability Guidance}
+      \field{title}{Schwachstelle Log4Shell in Apache Log4j}
       \field{urlday}{18}
       \field{urlmonth}{12}
       \field{urlyear}{2024}
       \field{year}{2021}
       \field{urldateera}{ce}
       \verb{urlraw}
-      \verb https://www.cisa.gov/news-events/alerts/2021/12/10/apache-log4j-vulnerability-guidance
+      \verb https://www.bsi.bund.de/DE/Themen/Unternehmen-und-Organisationen/Informationen-und-Empfehlungen/Empfehlungen-nach-Angriffszielen/Webanwendungen/log4shell/log4shell_node.html
       \endverb
       \verb{url}
-      \verb https://www.cisa.gov/news-events/alerts/2021/12/10/apache-log4j-vulnerability-guidance
+      \verb https://www.bsi.bund.de/DE/Themen/Unternehmen-und-Organisationen/Informationen-und-Empfehlungen/Empfehlungen-nach-Angriffszielen/Webanwendungen/log4shell/log4shell_node.html
       \endverb
     \endentry
     \entry{unit42-log4j-timeline}{online}{}{}
@@ -126,8 +95,8 @@
       \strng{authornamehash}{c3f695ac72e966426e995b89c97544b8}
       \strng{authorfullhash}{c3f695ac72e966426e995b89c97544b8}
       \strng{authorfullhashraw}{c3f695ac72e966426e995b89c97544b8}
-      \field{sortinit}{6}
-      \field{sortinithash}{b33bc299efb3c36abec520a4c896a66d}
+      \field{sortinit}{4}
+      \field{sortinithash}{9381316451d1b9788675a07e972a12a7}
       \field{labelnamesource}{author}
       \field{labeltitlesource}{title}
       \field{title}{Apache Log4j Vulnerability CVE-2021-44228}
@@ -157,9 +126,8 @@
       \strng{authornamehash}{8b499b5be8914246b406785e1327dbb3}
       \strng{authorfullhash}{8b499b5be8914246b406785e1327dbb3}
       \strng{authorfullhashraw}{8b499b5be8914246b406785e1327dbb3}
-      \field{extraname}{1}
-      \field{sortinit}{9}
-      \field{sortinithash}{0a5ebc79d83c96b6579069544c73c7d4}
+      \field{sortinit}{7}
+      \field{sortinithash}{108d0be1b1bee9773a1173443802c0a3}
       \field{labelnamesource}{author}
       \field{labeltitlesource}{title}
       \field{title}{Apache Log4j Security Vulnerabilities}
@@ -173,37 +141,6 @@
       \endverb
       \verb{url}
       \verb https://logging.apache.org/log4j/2.x/security.html
-      \endverb
-    \endentry
-    \entry{sonatype-log4j-analysis}{online}{}{}
-      \name{author}{1}{}{%
-        {{hash=9e47c4ccc1a1cb93da99949676efb81a}{%
-           family={{Sonatype}},
-           familyi={S\bibinitperiod}}}%
-      }
-      \strng{namehash}{9e47c4ccc1a1cb93da99949676efb81a}
-      \strng{fullhash}{9e47c4ccc1a1cb93da99949676efb81a}
-      \strng{fullhashraw}{9e47c4ccc1a1cb93da99949676efb81a}
-      \strng{bibnamehash}{9e47c4ccc1a1cb93da99949676efb81a}
-      \strng{authorbibnamehash}{9e47c4ccc1a1cb93da99949676efb81a}
-      \strng{authornamehash}{9e47c4ccc1a1cb93da99949676efb81a}
-      \strng{authorfullhash}{9e47c4ccc1a1cb93da99949676efb81a}
-      \strng{authorfullhashraw}{9e47c4ccc1a1cb93da99949676efb81a}
-      \field{sortinit}{1}
-      \field{sortinithash}{4f6aaa89bab872aa0999fec09ff8e98a}
-      \field{labelnamesource}{author}
-      \field{labeltitlesource}{title}
-      \field{title}{Log4Shell Exploit: Why Did It Set the Internet on Fire?}
-      \field{urlday}{18}
-      \field{urlmonth}{12}
-      \field{urlyear}{2024}
-      \field{year}{2021}
-      \field{urldateera}{ce}
-      \verb{urlraw}
-      \verb https://blog.sonatype.com/why-did-log4shell-set-the-internet-on-fire
-      \endverb
-      \verb{url}
-      \verb https://blog.sonatype.com/why-did-log4shell-set-the-internet-on-fire
       \endverb
     \endentry
     \entry{cert-log-sanitization}{online}{}{}
@@ -220,8 +157,8 @@
       \strng{authornamehash}{19e8f9c8cd3ea3496db4d9dbc7cd1ba7}
       \strng{authorfullhash}{19e8f9c8cd3ea3496db4d9dbc7cd1ba7}
       \strng{authorfullhashraw}{19e8f9c8cd3ea3496db4d9dbc7cd1ba7}
-      \field{sortinit}{1}
-      \field{sortinithash}{4f6aaa89bab872aa0999fec09ff8e98a}
+      \field{sortinit}{8}
+      \field{sortinithash}{a231b008ebf0ecbe0b4d96dcc159445f}
       \field{labelnamesource}{author}
       \field{labeltitlesource}{title}
       \field{title}{IDS03-J. Do not log unsanitized user input}
@@ -235,37 +172,6 @@
       \endverb
       \verb{url}
       \verb https://wiki.sei.cmu.edu/confluence/display/java/IDS03-J.+Do+not+log+unsanitized+user+input
-      \endverb
-    \endentry
-    \entry{oracle-jndi-docs}{online}{}{}
-      \name{author}{1}{}{%
-        {{hash=d51288dc67d9f5e0330d927a009e208b}{%
-           family={{Oracle Corporation}},
-           familyi={O\bibinitperiod}}}%
-      }
-      \strng{namehash}{d51288dc67d9f5e0330d927a009e208b}
-      \strng{fullhash}{d51288dc67d9f5e0330d927a009e208b}
-      \strng{fullhashraw}{d51288dc67d9f5e0330d927a009e208b}
-      \strng{bibnamehash}{d51288dc67d9f5e0330d927a009e208b}
-      \strng{authorbibnamehash}{d51288dc67d9f5e0330d927a009e208b}
-      \strng{authornamehash}{d51288dc67d9f5e0330d927a009e208b}
-      \strng{authorfullhash}{d51288dc67d9f5e0330d927a009e208b}
-      \strng{authorfullhashraw}{d51288dc67d9f5e0330d927a009e208b}
-      \field{sortinit}{1}
-      \field{sortinithash}{4f6aaa89bab872aa0999fec09ff8e98a}
-      \field{labelnamesource}{author}
-      \field{labeltitlesource}{title}
-      \field{title}{Java Naming and Directory Interface (JNDI)}
-      \field{urlday}{18}
-      \field{urlmonth}{12}
-      \field{urlyear}{2024}
-      \field{year}{2024}
-      \field{urldateera}{ce}
-      \verb{urlraw}
-      \verb https://docs.oracle.com/javase/tutorial/jndi/index.html
-      \endverb
-      \verb{url}
-      \verb https://docs.oracle.com/javase/tutorial/jndi/index.html
       \endverb
     \endentry
     \entry{baeldung-jndi-overview}{online}{}{}
@@ -282,8 +188,8 @@
       \strng{authornamehash}{d58b26d9f7600672080ebf3851115e45}
       \strng{authorfullhash}{d58b26d9f7600672080ebf3851115e45}
       \strng{authorfullhashraw}{d58b26d9f7600672080ebf3851115e45}
-      \field{sortinit}{1}
-      \field{sortinithash}{4f6aaa89bab872aa0999fec09ff8e98a}
+      \field{sortinit}{9}
+      \field{sortinithash}{0a5ebc79d83c96b6579069544c73c7d4}
       \field{labelnamesource}{author}
       \field{labeltitlesource}{title}
       \field{title}{Guide to JNDI}
@@ -297,38 +203,6 @@
       \endverb
       \verb{url}
       \verb https://www.baeldung.com/jndi
-      \endverb
-    \endentry
-    \entry{apache-log4j-lookups}{online}{}{}
-      \name{author}{1}{}{%
-        {{hash=8b499b5be8914246b406785e1327dbb3}{%
-           family={{Apache Software Foundation}},
-           familyi={A\bibinitperiod}}}%
-      }
-      \strng{namehash}{8b499b5be8914246b406785e1327dbb3}
-      \strng{fullhash}{8b499b5be8914246b406785e1327dbb3}
-      \strng{fullhashraw}{8b499b5be8914246b406785e1327dbb3}
-      \strng{bibnamehash}{8b499b5be8914246b406785e1327dbb3}
-      \strng{authorbibnamehash}{8b499b5be8914246b406785e1327dbb3}
-      \strng{authornamehash}{8b499b5be8914246b406785e1327dbb3}
-      \strng{authorfullhash}{8b499b5be8914246b406785e1327dbb3}
-      \strng{authorfullhashraw}{8b499b5be8914246b406785e1327dbb3}
-      \field{extraname}{2}
-      \field{sortinit}{1}
-      \field{sortinithash}{4f6aaa89bab872aa0999fec09ff8e98a}
-      \field{labelnamesource}{author}
-      \field{labeltitlesource}{title}
-      \field{title}{Lookups}
-      \field{urlday}{18}
-      \field{urlmonth}{12}
-      \field{urlyear}{2024}
-      \field{year}{2024}
-      \field{urldateera}{ce}
-      \verb{urlraw}
-      \verb https://logging.apache.org/log4j/2.x/manual/lookups.html
-      \endverb
-      \verb{url}
-      \verb https://logging.apache.org/log4j/2.x/manual/lookups.html
       \endverb
     \endentry
     \entry{nvd-cve-2021-44228}{online}{}{}
@@ -360,37 +234,6 @@
       \endverb
       \verb{url}
       \verb https://nvd.nist.gov/vuln/detail/CVE-2021-44228
-      \endverb
-    \endentry
-    \entry{bsi-log4shell-warning}{online}{}{}
-      \name{author}{1}{}{%
-        {{hash=c61cd4100327b033030a8fe0fadc5c54}{%
-           family={{Bundesamt für Sicherheit in der Informationstechnik}},
-           familyi={B\bibinitperiod}}}%
-      }
-      \strng{namehash}{c61cd4100327b033030a8fe0fadc5c54}
-      \strng{fullhash}{c61cd4100327b033030a8fe0fadc5c54}
-      \strng{fullhashraw}{c61cd4100327b033030a8fe0fadc5c54}
-      \strng{bibnamehash}{c61cd4100327b033030a8fe0fadc5c54}
-      \strng{authorbibnamehash}{c61cd4100327b033030a8fe0fadc5c54}
-      \strng{authornamehash}{c61cd4100327b033030a8fe0fadc5c54}
-      \strng{authorfullhash}{c61cd4100327b033030a8fe0fadc5c54}
-      \strng{authorfullhashraw}{c61cd4100327b033030a8fe0fadc5c54}
-      \field{sortinit}{1}
-      \field{sortinithash}{4f6aaa89bab872aa0999fec09ff8e98a}
-      \field{labelnamesource}{author}
-      \field{labeltitlesource}{title}
-      \field{title}{Schwachstelle Log4Shell in Apache Log4j}
-      \field{urlday}{18}
-      \field{urlmonth}{12}
-      \field{urlyear}{2024}
-      \field{year}{2021}
-      \field{urldateera}{ce}
-      \verb{urlraw}
-      \verb https://www.bsi.bund.de/DE/Themen/Unternehmen-und-Organisationen/Informationen-und-Empfehlungen/Empfehlungen-nach-Angriffszielen/Webanwendungen/log4shell/log4shell_node.html
-      \endverb
-      \verb{url}
-      \verb https://www.bsi.bund.de/DE/Themen/Unternehmen-und-Organisationen/Informationen-und-Empfehlungen/Empfehlungen-nach-Angriffszielen/Webanwendungen/log4shell/log4shell_node.html
       \endverb
     \endentry
   \enddatalist
