@@ -13,10 +13,10 @@
 \usepackage{listings}
 \usepackage[normalem]{ulem}
 \usepackage{booktabs}
-\usepackage{xurl}  % Better URL breaking
+\usepackage{xurl} 
 
 
-%% Bibliography (IMPORTANT)
+%% Bibliography 
 \usepackage[
     backend=biber,
     style=numeric,
@@ -66,13 +66,24 @@
 \checkandfixthelayout
 \parindent 0pt
 
-\setlength{\parskip}{1em}   % space between paragraphs
-\setlength{\parindent}{0pt} % optional: no indentation
-\setcounter{secnumdepth}{4}
-\setcounter{tocdepth}{4}
-
+\setlength{\parskip}{1em}   
+\setlength{\parindent}{0pt} 
+\setcounter{secnumdepth}{3}
+\setcounter{tocdepth}{3}
 
 \renewcommand{\lstlistlistingname}{Auflistungsverzeichnis}
+
+\makeatletter
+\newcommand{\lstlistoflistingsnotoc}{
+  \cleardoublepage
+  \thispagestyle{plain}
+  \begingroup
+  \let\addcontentsline\@gobbletwo
+  \lstlistoflistings
+  \endgroup
+}
+\makeatother
+
 
 %% Listings setup
 \lstset{

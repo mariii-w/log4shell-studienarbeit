@@ -33,21 +33,20 @@ Diese Arbeit analysiert die technische Funktionsweise der Schwachstellen, ihre U
 
 \cleardoublepage
 \renewcommand*{\contentsname}{Inhaltsverzeichnis}
-\tableofcontents
+\tableofcontents*
 \newpage
 
-\listoffigures
+\listoffigures*
 \newpage
 
-\listoftables
+\listoftables*
 \newpage
 
-\lstlistoflistings
+\lstlistoflistingsnotoc
 \newpage
 
 %% Acronyms
 \section*{Abkürzungsverzeichnis}
-\addcontentsline{toc}{chapter}{Abkürzungsverzeichnis}
 \begin{acronym}[CVSS]
   \acro{JVM}{Java Virtual Machine}
   \acro{CVSS}{Common Vulnerability Scoring System}
@@ -108,4 +107,3 @@ Pellentesque dapibus suscipit ligula. Donec posuere augue in quam. Etiam vel tor
 \printbibliography
 
 \end{document}
-
