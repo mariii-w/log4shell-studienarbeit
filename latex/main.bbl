@@ -38,9 +38,9 @@
       \field{labelnamesource}{author}
       \field{labeltitlesource}{title}
       \field{title}{Log4Shell: RCE 0-day exploit in Log4j 2}
-      \field{urlday}{18}
-      \field{urlmonth}{12}
-      \field{urlyear}{2024}
+      \field{urlday}{27}
+      \field{urlmonth}{11}
+      \field{urlyear}{2025}
       \field{year}{2021}
       \field{urldateera}{ce}
       \verb{urlraw}
@@ -100,9 +100,9 @@
       \field{labelnamesource}{author}
       \field{labeltitlesource}{title}
       \field{title}{Apache Log4j Vulnerability CVE-2021-44228}
-      \field{urlday}{18}
-      \field{urlmonth}{12}
-      \field{urlyear}{2024}
+      \field{urlday}{27}
+      \field{urlmonth}{11}
+      \field{urlyear}{2025}
       \field{year}{2021}
       \field{urldateera}{ce}
       \verb{urlraw}
@@ -162,9 +162,9 @@
       \field{labelnamesource}{author}
       \field{labeltitlesource}{title}
       \field{title}{IDS03-J. Do not log unsanitized user input}
-      \field{urlday}{18}
+      \field{urlday}{4}
       \field{urlmonth}{12}
-      \field{urlyear}{2024}
+      \field{urlyear}{2025}
       \field{year}{2024}
       \field{urldateera}{ce}
       \verb{urlraw}
@@ -174,35 +174,163 @@
       \verb https://wiki.sei.cmu.edu/confluence/display/java/IDS03-J.+Do+not+log+unsanitized+user+input
       \endverb
     \endentry
-    \entry{baeldung-jndi-overview}{online}{}{}
+    \entry{oracleJNDI}{misc}{}{}
       \name{author}{1}{}{%
-        {{hash=d58b26d9f7600672080ebf3851115e45}{%
-           family={Baeldung},
-           familyi={B\bibinitperiod}}}%
+        {{hash=d51288dc67d9f5e0330d927a009e208b}{%
+           family={{Oracle Corporation}},
+           familyi={O\bibinitperiod}}}%
       }
-      \strng{namehash}{d58b26d9f7600672080ebf3851115e45}
-      \strng{fullhash}{d58b26d9f7600672080ebf3851115e45}
-      \strng{fullhashraw}{d58b26d9f7600672080ebf3851115e45}
-      \strng{bibnamehash}{d58b26d9f7600672080ebf3851115e45}
-      \strng{authorbibnamehash}{d58b26d9f7600672080ebf3851115e45}
-      \strng{authornamehash}{d58b26d9f7600672080ebf3851115e45}
-      \strng{authorfullhash}{d58b26d9f7600672080ebf3851115e45}
-      \strng{authorfullhashraw}{d58b26d9f7600672080ebf3851115e45}
+      \strng{namehash}{d51288dc67d9f5e0330d927a009e208b}
+      \strng{fullhash}{d51288dc67d9f5e0330d927a009e208b}
+      \strng{fullhashraw}{d51288dc67d9f5e0330d927a009e208b}
+      \strng{bibnamehash}{d51288dc67d9f5e0330d927a009e208b}
+      \strng{authorbibnamehash}{d51288dc67d9f5e0330d927a009e208b}
+      \strng{authornamehash}{d51288dc67d9f5e0330d927a009e208b}
+      \strng{authorfullhash}{d51288dc67d9f5e0330d927a009e208b}
+      \strng{authorfullhashraw}{d51288dc67d9f5e0330d927a009e208b}
+      \field{extraname}{1}
       \field{sortinit}{9}
       \field{sortinithash}{0a5ebc79d83c96b6579069544c73c7d4}
       \field{labelnamesource}{author}
       \field{labeltitlesource}{title}
-      \field{title}{Guide to JNDI}
-      \field{urlday}{18}
+      \field{title}{Java Naming and Directory Interface (JNDI) Tutorial}
+      \field{urlday}{30}
       \field{urlmonth}{12}
-      \field{urlyear}{2024}
-      \field{year}{2024}
+      \field{urlyear}{2025}
+      \field{year}{2023}
       \field{urldateera}{ce}
       \verb{urlraw}
-      \verb https://www.baeldung.com/jndi
+      \verb https://docs.oracle.com/javase/tutorial/jndi/index.html
       \endverb
       \verb{url}
-      \verb https://www.baeldung.com/jndi
+      \verb https://docs.oracle.com/javase/tutorial/jndi/index.html
+      \endverb
+    \endentry
+    \entry{oracleJNDIOverview}{misc}{}{}
+      \name{author}{1}{}{%
+        {{hash=d51288dc67d9f5e0330d927a009e208b}{%
+           family={{Oracle Corporation}},
+           familyi={O\bibinitperiod}}}%
+      }
+      \strng{namehash}{d51288dc67d9f5e0330d927a009e208b}
+      \strng{fullhash}{d51288dc67d9f5e0330d927a009e208b}
+      \strng{fullhashraw}{d51288dc67d9f5e0330d927a009e208b}
+      \strng{bibnamehash}{d51288dc67d9f5e0330d927a009e208b}
+      \strng{authorbibnamehash}{d51288dc67d9f5e0330d927a009e208b}
+      \strng{authornamehash}{d51288dc67d9f5e0330d927a009e208b}
+      \strng{authorfullhash}{d51288dc67d9f5e0330d927a009e208b}
+      \strng{authorfullhashraw}{d51288dc67d9f5e0330d927a009e208b}
+      \field{extraname}{2}
+      \field{sortinit}{1}
+      \field{sortinithash}{4f6aaa89bab872aa0999fec09ff8e98a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{title}{Overview of JNDI}
+      \field{urlday}{30}
+      \field{urlmonth}{12}
+      \field{urlyear}{2025}
+      \field{year}{2023}
+      \field{urldateera}{ce}
+      \verb{urlraw}
+      \verb https://docs.oracle.com/javase/tutorial/jndi/overview/index.html
+      \endverb
+      \verb{url}
+      \verb https://docs.oracle.com/javase/tutorial/jndi/overview/index.html
+      \endverb
+    \endentry
+    \entry{vmwareLog4Shell}{misc}{}{}
+      \name{author}{1}{}{%
+        {{hash=1e3f8c4963c073ccce1c0315eb800d2e}{%
+           family={{VMware Security Response Center}},
+           familyi={V\bibinitperiod}}}%
+      }
+      \strng{namehash}{1e3f8c4963c073ccce1c0315eb800d2e}
+      \strng{fullhash}{1e3f8c4963c073ccce1c0315eb800d2e}
+      \strng{fullhashraw}{1e3f8c4963c073ccce1c0315eb800d2e}
+      \strng{bibnamehash}{1e3f8c4963c073ccce1c0315eb800d2e}
+      \strng{authorbibnamehash}{1e3f8c4963c073ccce1c0315eb800d2e}
+      \strng{authornamehash}{1e3f8c4963c073ccce1c0315eb800d2e}
+      \strng{authorfullhash}{1e3f8c4963c073ccce1c0315eb800d2e}
+      \strng{authorfullhashraw}{1e3f8c4963c073ccce1c0315eb800d2e}
+      \field{sortinit}{1}
+      \field{sortinithash}{4f6aaa89bab872aa0999fec09ff8e98a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{title}{Investigating CVE-2021-44228 Log4Shell Vulnerability}
+      \field{urlday}{30}
+      \field{urlmonth}{12}
+      \field{urlyear}{2025}
+      \field{year}{2021}
+      \field{urldateera}{ce}
+      \verb{urlraw}
+      \verb https://blogs.vmware.com/security/2021/12/investigating-cve-2021-44228-log4shell-vulnerability.html
+      \endverb
+      \verb{url}
+      \verb https://blogs.vmware.com/security/2021/12/investigating-cve-2021-44228-log4shell-vulnerability.html
+      \endverb
+    \endentry
+    \entry{rfc4511}{rfc}{}{}
+      \name{author}{1}{}{%
+        {{hash=00cb85708eba33b26a4ac1c61d81147e}{%
+           family={Sermersheim},
+           familyi={S\bibinitperiod},
+           given={J.},
+           giveni={J\bibinitperiod}}}%
+      }
+      \list{institution}{1}{%
+        {IETF}%
+      }
+      \strng{namehash}{00cb85708eba33b26a4ac1c61d81147e}
+      \strng{fullhash}{00cb85708eba33b26a4ac1c61d81147e}
+      \strng{fullhashraw}{00cb85708eba33b26a4ac1c61d81147e}
+      \strng{bibnamehash}{00cb85708eba33b26a4ac1c61d81147e}
+      \strng{authorbibnamehash}{00cb85708eba33b26a4ac1c61d81147e}
+      \strng{authornamehash}{00cb85708eba33b26a4ac1c61d81147e}
+      \strng{authorfullhash}{00cb85708eba33b26a4ac1c61d81147e}
+      \strng{authorfullhashraw}{00cb85708eba33b26a4ac1c61d81147e}
+      \field{sortinit}{1}
+      \field{sortinithash}{4f6aaa89bab872aa0999fec09ff8e98a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{number}{4511}
+      \field{title}{Lightweight Directory Access Protocol (LDAP): The Protocol}
+      \field{year}{2006}
+      \verb{urlraw}
+      \verb https://www.rfc-editor.org/rfc/rfc4511
+      \endverb
+      \verb{url}
+      \verb https://www.rfc-editor.org/rfc/rfc4511
+      \endverb
+    \endentry
+    \entry{redhatLDAP}{misc}{}{}
+      \name{author}{1}{}{%
+        {{hash=a82007c47b25723539a00ff94e8b3d27}{%
+           family={{Red Hat}},
+           familyi={R\bibinitperiod}}}%
+      }
+      \strng{namehash}{a82007c47b25723539a00ff94e8b3d27}
+      \strng{fullhash}{a82007c47b25723539a00ff94e8b3d27}
+      \strng{fullhashraw}{a82007c47b25723539a00ff94e8b3d27}
+      \strng{bibnamehash}{a82007c47b25723539a00ff94e8b3d27}
+      \strng{authorbibnamehash}{a82007c47b25723539a00ff94e8b3d27}
+      \strng{authornamehash}{a82007c47b25723539a00ff94e8b3d27}
+      \strng{authorfullhash}{a82007c47b25723539a00ff94e8b3d27}
+      \strng{authorfullhashraw}{a82007c47b25723539a00ff94e8b3d27}
+      \field{sortinit}{1}
+      \field{sortinithash}{4f6aaa89bab872aa0999fec09ff8e98a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{title}{What is LDAP Authentication?}
+      \field{urlday}{30}
+      \field{urlmonth}{12}
+      \field{urlyear}{2025}
+      \field{year}{2023}
+      \field{urldateera}{ce}
+      \verb{urlraw}
+      \verb https://www.redhat.com/en/topics/security/what-is-ldap-authentication
+      \endverb
+      \verb{url}
+      \verb https://www.redhat.com/en/topics/security/what-is-ldap-authentication
       \endverb
     \endentry
     \entry{nvd-cve-2021-44228}{online}{}{}
@@ -237,6 +365,7 @@
       \endverb
     \endentry
   \enddatalist
+  \missing{baeldung-jndi-overview}
   \missing{durumeric:2013:inproceedings}
 \endrefsection
 \endinput

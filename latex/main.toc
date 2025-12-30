@@ -7,28 +7,28 @@
 \contentsline {section}{\numberline {2.1}Apache Log4j}{2}{section.2.1}%
 \contentsline {section}{\numberline {2.2}Logging in Java}{3}{section.2.2}%
 \contentsline {section}{\numberline {2.3}JNDI \& LDAP}{3}{section.2.3}%
-\contentsline {chapter}{\chapternumberline {3}CVE-2021-44228 – Log4Shell}{3}{chapter.3}%
-\contentsline {section}{\numberline {3.1}Beschreibung der Schwachstelle}{3}{section.3.1}%
-\contentsline {section}{\numberline {3.2}Ursache und technische Funktionsweise}{4}{section.3.2}%
-\contentsline {subsection}{Lookup-Mechanismus in Apache Log4j}{4}{section*.6}%
-\contentsline {subsection}{JNDI-Architektur und unterstützte Protokolle}{5}{lstnumber.3.1.12}%
-\contentsline {subsection}{Ablauf eines JNDI-Lookups zur Laufzeit}{5}{figure.3.5}%
-\contentsline {section}{\numberline {3.3}Angriffsszenario und Exploit}{6}{section.3.3}%
-\contentsline {subsection}{Exploitvektor}{6}{section*.7}%
-\contentsline {subsection}{Beispielhafter Exploit}{6}{section*.7}%
-\contentsline {section}{\numberline {3.4}Auswirkungen und reale Angriffe}{6}{section.3.4}%
-\contentsline {section}{\numberline {3.5}Gegenmaßnahmen}{6}{section.3.5}%
-\contentsline {section}{\numberline {3.6}Patch-Historie und Einordnung}{6}{section.3.6}%
-\contentsline {chapter}{\chapternumberline {4}CVE-2021-45046}{6}{chapter.4}%
-\contentsline {section}{\numberline {4.1}Zusammenhang mit Log4Shell}{6}{section.4.1}%
+\contentsline {chapter}{\chapternumberline {3}CVE-2021-44228 – Log4Shell}{4}{chapter.3}%
+\contentsline {section}{\numberline {3.1}Beschreibung der Schwachstelle}{4}{section.3.1}%
+\contentsline {section}{\numberline {3.2}Ursache und technische Funktionsweise}{5}{section.3.2}%
+\contentsline {subsection}{Lookup-Mechanismus in Apache Log4j}{5}{section*.6}%
+\contentsline {subsection}{JNDI-Architektur und unterstützte Protokolle}{6}{lstnumber.3.1.12}%
+\contentsline {subsection}{Ablauf eines JNDI-Lookups zur Laufzeit}{6}{figure.3.5}%
+\contentsline {section}{\numberline {3.3}Angriffsszenario und Exploit}{7}{section.3.3}%
+\contentsline {subsection}{Exploitvektor}{7}{section*.7}%
+\contentsline {subsection}{Beispielhafter Exploit}{7}{section*.7}%
+\contentsline {section}{\numberline {3.4}Auswirkungen und reale Angriffe}{7}{section.3.4}%
+\contentsline {section}{\numberline {3.5}Gegenmaßnahmen}{7}{section.3.5}%
+\contentsline {section}{\numberline {3.6}Patch-Historie und Einordnung}{7}{section.3.6}%
+\contentsline {chapter}{\chapternumberline {4}CVE-2021-45046}{7}{chapter.4}%
+\contentsline {section}{\numberline {4.1}Zusammenhang mit Log4Shell}{7}{section.4.1}%
 \contentsline {section}{\numberline {4.2}Technische Beschreibung}{7}{section.4.2}%
 \contentsline {section}{\numberline {4.3}Auswirkungen}{7}{section.4.3}%
 \contentsline {section}{\numberline {4.4}Fixes und Mitigation}{7}{section.4.4}%
-\contentsline {chapter}{\chapternumberline {5}CVE-2021-45105}{7}{chapter.5}%
-\contentsline {section}{\numberline {5.1}Zusammenhang mit Log4Shell}{7}{section.5.1}%
-\contentsline {section}{\numberline {5.2}Technische Beschreibung}{7}{section.5.2}%
-\contentsline {section}{\numberline {5.3}Auswirkungen}{7}{section.5.3}%
-\contentsline {section}{\numberline {5.4}Fixes und Mitigation}{7}{section.5.4}%
-\contentsline {chapter}{\chapternumberline {6}Verwandte Arbeiten}{7}{chapter.6}%
-\contentsline {chapter}{\chapternumberline {7}Fazit}{7}{chapter.7}%
-\contentsline {chapter}{Literatur}{7}{section*.10}%
+\contentsline {chapter}{\chapternumberline {5}CVE-2021-45105}{8}{chapter.5}%
+\contentsline {section}{\numberline {5.1}Zusammenhang mit Log4Shell}{8}{section.5.1}%
+\contentsline {section}{\numberline {5.2}Technische Beschreibung}{8}{section.5.2}%
+\contentsline {section}{\numberline {5.3}Auswirkungen}{8}{section.5.3}%
+\contentsline {section}{\numberline {5.4}Fixes und Mitigation}{8}{section.5.4}%
+\contentsline {chapter}{\chapternumberline {6}Verwandte Arbeiten}{8}{chapter.6}%
+\contentsline {chapter}{\chapternumberline {7}Fazit}{8}{chapter.7}%
+\contentsline {chapter}{Literatur}{8}{section*.9}%
