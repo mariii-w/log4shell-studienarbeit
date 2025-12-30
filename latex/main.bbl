@@ -236,6 +236,70 @@
       \verb https://nvd.nist.gov/vuln/detail/CVE-2021-44228
       \endverb
     \endentry
+    \entry{crowdstrike-log4shell}{online}{}{}
+      \name{author}{1}{}{%
+        {{hash=644f3463fa9123f00a3ebd05ecc9ae56}{%
+           family={{CrowdStrike}},
+           familyi={C\bibinitperiod}}}%
+      }
+      \strng{namehash}{644f3463fa9123f00a3ebd05ecc9ae56}
+      \strng{fullhash}{644f3463fa9123f00a3ebd05ecc9ae56}
+      \strng{fullhashraw}{644f3463fa9123f00a3ebd05ecc9ae56}
+      \strng{bibnamehash}{644f3463fa9123f00a3ebd05ecc9ae56}
+      \strng{authorbibnamehash}{644f3463fa9123f00a3ebd05ecc9ae56}
+      \strng{authornamehash}{644f3463fa9123f00a3ebd05ecc9ae56}
+      \strng{authorfullhash}{644f3463fa9123f00a3ebd05ecc9ae56}
+      \strng{authorfullhashraw}{644f3463fa9123f00a3ebd05ecc9ae56}
+      \field{sortinit}{2}
+      \field{sortinithash}{8b555b3791beccb63322c22f3320aa9a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{title}{Log4j2 Vulnerability (CVE-2021-44228) Explained}
+      \field{urlday}{30}
+      \field{urlmonth}{12}
+      \field{urlyear}{2024}
+      \field{year}{2021}
+      \field{urldateera}{ce}
+      \verb{urlraw}
+      \verb https://www.crowdstrike.com/cybersecurity-101/cyberattacks/log4j-vulnerability-log4shell/
+      \endverb
+      \verb{url}
+      \verb https://www.crowdstrike.com/cybersecurity-101/cyberattacks/log4j-vulnerability-log4shell/
+      \endverb
+    \endentry
+    \entry{github-marshalsec}{online}{}{}
+      \name{author}{1}{}{%
+        {{hash=608e88ac40ef488f4febf9bb1e22b0b8}{%
+           family={Bechler},
+           familyi={B\bibinitperiod},
+           given={Moritz},
+           giveni={M\bibinitperiod}}}%
+      }
+      \strng{namehash}{608e88ac40ef488f4febf9bb1e22b0b8}
+      \strng{fullhash}{608e88ac40ef488f4febf9bb1e22b0b8}
+      \strng{fullhashraw}{608e88ac40ef488f4febf9bb1e22b0b8}
+      \strng{bibnamehash}{608e88ac40ef488f4febf9bb1e22b0b8}
+      \strng{authorbibnamehash}{608e88ac40ef488f4febf9bb1e22b0b8}
+      \strng{authornamehash}{608e88ac40ef488f4febf9bb1e22b0b8}
+      \strng{authorfullhash}{608e88ac40ef488f4febf9bb1e22b0b8}
+      \strng{authorfullhashraw}{608e88ac40ef488f4febf9bb1e22b0b8}
+      \field{sortinit}{2}
+      \field{sortinithash}{8b555b3791beccb63322c22f3320aa9a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{title}{marshalsec -- Java Unmarshaller Security}
+      \field{urlday}{30}
+      \field{urlmonth}{12}
+      \field{urlyear}{2024}
+      \field{year}{2017}
+      \field{urldateera}{ce}
+      \verb{urlraw}
+      \verb https://github.com/mbechler/marshalsec
+      \endverb
+      \verb{url}
+      \verb https://github.com/mbechler/marshalsec
+      \endverb
+    \endentry
   \enddatalist
   \missing{durumeric:2013:inproceedings}
 \endrefsection
