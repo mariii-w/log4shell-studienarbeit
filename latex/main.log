@@ -1,4 +1,4 @@
-This is pdfTeX, Version 3.141592653-2.6-1.40.27 (TeX Live 2025) (preloaded format=pdflatex 2025.11.18)  30 DEC 2025 16:45
+This is pdfTeX, Version 3.141592653-2.6-1.40.27 (TeX Live 2025) (preloaded format=pdflatex 2025.11.18)  30 DEC 2025 16:50
 entering extended mode
  restricted \write18 enabled.
  file:line:error style messages enabled.
@@ -1339,7 +1339,7 @@ Overfull \hbox (7.38489pt too wide) in paragraph at lines 6--7
 \OT1/lmr/m/n/10.95 Die Apache-Log4j-Bibliothek ist ei-nes der am wei-tes-ten ver-brei-te-ten Logging-Frameworks
  []
 
-<figures/Log4j-Timeline-1.png, id=259, 1284.8pt x 722.7pt>
+<figures/Log4j-Timeline-1.png, id=282, 1284.8pt x 722.7pt>
 File: figures/Log4j-Timeline-1.png Graphic file (type png)
 <use figures/Log4j-Timeline-1.png>
 Package pdftex.def Info: figures/Log4j-Timeline-1.png  used on input line 18.
@@ -1358,7 +1358,7 @@ Overfull \hbox (21.67834pt too wide) in paragraph at lines 5--7
 \OT1/lmr/m/n/10.95 Es wird in Un-ter-neh-mens-soft-wa-re, We-ban-wen-dun-gen, Cloud-Diensten, Embedded-Systemen
  []
 
-<figures/Apache_Log4j_Logo.png, id=270, 479.391pt x 198.2607pt>
+<figures/Apache_Log4j_Logo.png, id=293, 479.391pt x 198.2607pt>
 File: figures/Apache_Log4j_Logo.png Graphic file (type png)
 <use figures/Apache_Log4j_Logo.png>
 Package pdftex.def Info: figures/Apache_Log4j_Logo.png  used on input line 10.
@@ -1381,12 +1381,12 @@ Overfull \hbox (28.0664pt too wide) in paragraph at lines 31--68
  []
 
 (./sections/cve_2021_44228.tex
-<figures/Log4Shell_logo.png, id=300, 289.08pt x 129.6042pt>
+<figures/Log4Shell_logo.png, id=323, 289.08pt x 129.6042pt>
 File: figures/Log4Shell_logo.png Graphic file (type png)
 <use figures/Log4Shell_logo.png>
 Package pdftex.def Info: figures/Log4Shell_logo.png  used on input line 10.
 (pdftex.def)             Requested size: 144.20251pt x 64.64966pt.
-<figures/log4shell_attack_flow.pdf, id=303, 724.95844pt x 270.25969pt>
+<figures/log4shell_attack_flow.pdf, id=326, 724.95844pt x 270.25969pt>
 File: figures/log4shell_attack_flow.pdf Graphic file (type pdf)
 <use figures/log4shell_attack_flow.pdf>
 Package pdftex.def Info: figures/log4shell_attack_flow.pdf  used on input line 21.
@@ -1432,7 +1432,7 @@ LaTeX Font Warning: Font shape `OMS/lmtt/m/n' undefined
 (Font)              using `OMS/cmsy/m/n' instead
 (Font)              for symbol `textbraceleft' on input line 65.
 
-<figures/JNDI-architecture.png, id=393, 682.55pt x 356.33125pt>
+<figures/JNDI-architecture.png, id=416, 682.55pt x 356.33125pt>
 File: figures/JNDI-architecture.png Graphic file (type png)
 <use figures/JNDI-architecture.png>
 Package pdftex.def Info: figures/JNDI-architecture.png  used on input line 69.
@@ -1442,27 +1442,68 @@ Package pdftex.def Info: figures/JNDI-architecture.png  used on input line 69.
 [6{/usr/local/texlive/2025/texmf-dist/fonts/enc/dvips/lm/lm-ts1.enc} <./figures/JNDI-architecture.png>]
 
 Package hyperref Warning: The anchor of a bookmark and its parent's must not
-(hyperref)                be the same. Added a new anchor on input line 85.
+(hyperref)                be the same. Added a new anchor on input line 88.
 
+
+Overfull \hbox (4.49399pt too wide) in paragraph at lines 92--93
+\OT1/lmr/m/n/10.95 Header ein-schleu-sen. Be-son-ders anf[]allig sind Hea-der wie \OT1/lmtt/m/n/10.95 User-Agent\OT1/lmr/m/n/10.95 , \OT1/lmtt/m/n/10.95 X-Forwarded-For\OT1/lmr/m/n/10.95 ,
+ []
+
+
+Overfull \hbox (2.62424pt too wide) in paragraph at lines 96--97
+[]\OT1/lmr/bx/n/10.95 Indirekte Vek-to-ren: \OT1/lmr/m/n/10.95 Auch in-di-rek-te Ein-ga-be-quel-len wie Da-tein-amen bei File-Uploads,
+ []
+
+
+
+[7{/usr/local/texlive/2025/texmf-dist/fonts/enc/dvips/lm/lm-mathsy.enc}]
+
+Package hyperref Warning: The anchor of a bookmark and its parent's must not
+(hyperref)                be the same. Added a new anchor on input line 112.
+
+
+Overfull \hbox (10.27307pt too wide) in paragraph at lines 148--149
+\OT1/lmr/m/n/10.95 Spring Boot ver-wen-det stan-dardm[]a^^Yig Log-back als Logging-Framework, wes-halb zun[]achst
+ []
+
+
+Overfull \hbox (17.13531pt too wide) in paragraph at lines 148--149
+\OT1/lmtt/m/n/10.95 spring-boot-starter-logging \OT1/lmr/m/n/10.95 aus-ge-schlos-sen und durch \OT1/lmtt/m/n/10.95 spring-boot-starter-log4j2
+ []
+
+(/usr/local/texlive/2025/texmf-dist/tex/latex/listings/lstlang1.sty
+File: lstlang1.sty 2024/09/23 1.10c listings language file
+) (/usr/local/texlive/2025/texmf-dist/tex/latex/listings/lstmisc.sty
+File: lstmisc.sty 2024/09/23 1.10c (Carsten Heinz)
 )
 
-[7]
-
-LaTeX Warning: Citation 'durumeric:2013:inproceedings' on page 8 undefined on input line 102.
-
-
-Overfull \hbox (0.35986pt too wide) in paragraph at lines 108--108
-\OT1/lmr/m/it/10.95 Apa-che Log4j\OT1/lmr/m/n/10.95 . 2021. \OT1/lmr/m/sc/10.95 url\OT1/lmr/m/n/10.95 : []$\OT1/lmtt/m/n/10.95 https : / / www . bsi . bund . de / DE / Themen / Unternehmen -[]
+[8{/usr/local/texlive/2025/texmf-dist/fonts/enc/dvips/lm/lm-mathit.enc}]
+Overfull \hbox (2.45724pt too wide) in paragraph at lines 183--184
+\OT1/lmr/m/n/10.95 F[]ur die Ausf[]uhrung be-lie-bi-gen Co-des wird ei-ne spe-zi-ell pr[]aparierte Java-Klasse ben[]otigt.
  []
 
+(/usr/local/texlive/2025/texmf-dist/tex/latex/listings/lstlang1.sty
+File: lstlang1.sty 2024/09/23 1.10c listings language file
+) (/usr/local/texlive/2025/texmf-dist/tex/latex/listings/lstlang1.sty
+File: lstlang1.sty 2024/09/23 1.10c listings language file
+)
+LaTeX Font Info:    External font `lmex10' loaded for size
+(Font)              <10> on input line 204.
+LaTeX Font Info:    External font `lmex10' loaded for size
+(Font)              <7> on input line 204.
+LaTeX Font Info:    Font shape `OT1/lmtt/bx/n' in size <10> not available
+(Font)              Font shape `OT1/lmtt/b/n' tried instead on input line 205.
 
-Overfull \hbox (4.06522pt too wide) in paragraph at lines 108--108
-\OT1/lmr/m/sc/10.95 url\OT1/lmr/m/n/10.95 : []$\OT1/lmtt/m/n/10.95 https : / / unit42 . paloaltonetworks . com / apache -[] log4j -[] vulnerability -[]
- []
+
+[9])
+
+[10]
+
+LaTeX Warning: Citation 'durumeric:2013:inproceedings' on page 11 undefined on input line 102.
 
 
 
-[8{/usr/local/texlive/2025/texmf-dist/fonts/enc/dvips/lm/lm-rmsc.enc}]
+[11]
 Overfull \hbox (0.40602pt too wide) in paragraph at lines 108--108
 []\OT1/lmr/m/n/10.95 VMware Se-cu-ri-ty Re-spon-se Cen-ter. \OT1/lmr/m/it/10.95 In-ves-ti-ga-ting CVE-2021-44228 Log4Shell Vul-
  []
@@ -1472,8 +1513,18 @@ Package biblatex Warning: No driver for 'rfc'.
 (biblatex)                Using fallback driver on input line 107.
 
 
+Overfull \hbox (5.5127pt too wide) in paragraph at lines 108--108
+\OT1/lmr/m/sc/10.95 url\OT1/lmr/m/n/10.95 : []$https : / / nvd . nist . gov / vuln / detail / CVE -[] 2021 -[] 44228$[] (be-sucht am 18. 12. 2024). 
+ []
 
-[9]
+
+Overfull \hbox (2.15938pt too wide) in paragraph at lines 108--108
+[]\OT1/lmr/m/n/10.95 CrowdStrike. \OT1/lmr/m/it/10.95 Log4j2 Vul-ne-ra-bi-li-ty (CVE-2021-44228) Ex-plai-ned\OT1/lmr/m/n/10.95 . 2021. \OT1/lmr/m/sc/10.95 url\OT1/lmr/m/n/10.95 : []$https :
+ []
+
+
+
+[12{/usr/local/texlive/2025/texmf-dist/fonts/enc/dvips/lm/lm-rmsc.enc}]
 \tf@toc=\write7
 \openout7 = `main.toc'.
 
@@ -1499,24 +1550,24 @@ LaTeX Font Warning: Some font shapes were not available, defaults substituted.
 LaTeX Warning: There were undefined references.
 
 Package rerunfilecheck Info: File `main.out' has not changed.
-(rerunfilecheck)             Checksum: 56A780D5870F5E706F667E122BA58652;5460.
+(rerunfilecheck)             Checksum: A0286B9F8189817F92B23493193A1947;5919.
 Package logreq Info: Writing requests to 'main.run.xml'.
 \openout1 = `main.run.xml'.
 
  ) 
 Here is how much of TeX's memory you used:
- 38013 strings out of 473190
- 737177 string characters out of 5715799
- 1621342 words of memory out of 5000000
- 60547 multiletter control sequences out of 15000+600000
- 607037 words of font info for 82 fonts, out of 8000000 for 9000
+ 38411 strings out of 473190
+ 742959 string characters out of 5715799
+ 1664775 words of memory out of 5000000
+ 60834 multiletter control sequences out of 15000+600000
+ 615690 words of font info for 94 fonts, out of 8000000 for 9000
  1145 hyphenation exceptions out of 8191
  89i,12n,94p,1274b,3121s stack positions out of 10000i,1000n,20000p,200000b,200000s
-</usr/local/texlive/2025/texmf-dist/fonts/type1/public/amsfonts/cm/cmsy10.pfb></usr/local/texlive/2025/texmf-dist/fonts/type1/public/amsfonts/latxfont/lcircle1.pfb></usr/local/texlive/2025/texmf-dist/fonts/type1/public/lm/lmbx10.pfb></usr/local/texlive/2025/texmf-dist/fonts/type1/public/lm/lmbx12.pfb></usr/local/texlive/2025/texmf-dist/fonts/type1/public/lm/lmcsc10.pfb></usr/local/texlive/2025/texmf-dist/fonts/type1/public/lm/lmr10.pfb></usr/local/texlive/2025/texmf-dist/fonts/type1/public/lm/lmr12.pfb></usr/local/texlive/2025/texmf-dist/fonts/type1/public/lm/lmr17.pfb></usr/local/texlive/2025/texmf-dist/fonts/type1/public/lm/lmri10.pfb></usr/local/texlive/2025/texmf-dist/fonts/type1/public/lm/lmtk10.pfb></usr/local/texlive/2025/texmf-dist/fonts/type1/public/lm/lmtt10.pfb></usr/local/texlive/2025/texmf-dist/fonts/type1/public/lm/lmtt9.pfb>
-Output written on main.pdf (15 pages, 713690 bytes).
+</usr/local/texlive/2025/texmf-dist/fonts/type1/public/amsfonts/cm/cmsy10.pfb></usr/local/texlive/2025/texmf-dist/fonts/type1/public/amsfonts/latxfont/lcircle1.pfb></usr/local/texlive/2025/texmf-dist/fonts/type1/public/lm/lmbx10.pfb></usr/local/texlive/2025/texmf-dist/fonts/type1/public/lm/lmbx12.pfb></usr/local/texlive/2025/texmf-dist/fonts/type1/public/lm/lmcsc10.pfb></usr/local/texlive/2025/texmf-dist/fonts/type1/public/lm/lmmi9.pfb></usr/local/texlive/2025/texmf-dist/fonts/type1/public/lm/lmr10.pfb></usr/local/texlive/2025/texmf-dist/fonts/type1/public/lm/lmr12.pfb></usr/local/texlive/2025/texmf-dist/fonts/type1/public/lm/lmr17.pfb></usr/local/texlive/2025/texmf-dist/fonts/type1/public/lm/lmri10.pfb></usr/local/texlive/2025/texmf-dist/fonts/type1/public/lm/lmsy10.pfb></usr/local/texlive/2025/texmf-dist/fonts/type1/public/lm/lmsy9.pfb></usr/local/texlive/2025/texmf-dist/fonts/type1/public/lm/lmtk10.pfb></usr/local/texlive/2025/texmf-dist/fonts/type1/public/lm/lmtt10.pfb></usr/local/texlive/2025/texmf-dist/fonts/type1/public/lm/lmtt9.pfb>
+Output written on main.pdf (18 pages, 750561 bytes).
 PDF statistics:
- 521 PDF objects out of 1000 (max. 8388607)
- 419 compressed objects within 5 object streams
- 91 named destinations out of 1000 (max. 500000)
- 398 words of extra memory for PDF output out of 10000 (max. 10000000)
+ 692 PDF objects out of 1000 (max. 8388607)
+ 580 compressed objects within 6 object streams
+ 189 named destinations out of 1000 (max. 500000)
+ 422 words of extra memory for PDF output out of 10000 (max. 10000000)
 
