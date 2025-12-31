@@ -1,0 +1,21 @@
+\section{Beschreibung der Schwachstelle}
+
+Die Schwachstelle CVE-2021-44228, bekannt unter dem Namen Log4Shell, betrifft das Java-Logging-Framework Apache Log4j in der Version 2.x und ermöglicht unter bestimmten Bedingungen eine Remote Code Execution (RCE). Besonders kritisch ist dabei, dass bereits das Protokollieren speziell präparierter Zeichenketten ausreichen kann, um die Schwachstelle auszulösen, ohne dass eine Authentifizierung erforderlich ist \cite{nvd-cve-2021-44228}.
+
+\begin{figure}[h]
+\centering
+\includegraphics[width=0.35\textwidth]{figures/Log4Shell_logo.png}
+\caption{Logo der Schwachstelle Log4Shell (CVE-2021-44228)}
+\label{fig:log4shell-logo}
+\end{figure}
+
+Log4j wird in einer Vielzahl serverseitiger Anwendungen eingesetzt und verarbeitet häufig direkt oder indirekt Benutzereingaben. Angreifer können manipulierte Payloads über unterschiedliche Eingabekanäle wie HTTP-Header, URL-Parameter oder Formularfelder einschleusen, die anschließend vom Logging-Framework verarbeitet werden. Durch die integrierte Auswertung bestimmter Platzhalter innerhalb von Log-Nachrichten kann dies zu unerwarteten externen Netzwerkverbindungen führen \cite{lunasec-2021-log4shell}.
+
+Aufgrund der hohen Verbreitung von Log4j hatte Log4Shell weitreichende Auswirkungen auf Unternehmenssoftware, Cloud-Dienste und Produkte kritischer Infrastrukturen. Sicherheitsanalysen zeigten, dass unmittelbar nach Bekanntwerden der Schwachstelle eine große Anzahl von Anwendungen verwundbar war und viele Systeme auch Monate später noch nicht vollständig abgesichert waren. Nationale Sicherheitsbehörden stuften die Schwachstelle daher als äußerst kritisch ein \cite{bsi-log4shell-warning}.
+
+\begin{figure}[h]
+\centering
+\includegraphics[width=0.95\textwidth]{figures/log4shell_attack_flow.pdf}
+\caption{Vereinfachter Ablauf der Ausnutzung von CVE-2021-44228 (Log4Shell)}
+\label{fig:log4shell-attack-flow}
+\end{figure}
