@@ -11,13 +11,14 @@
 \contentsline {section}{\numberline {3.1}Beschreibung der Schwachstelle}{4}{section.3.1}%
 \contentsline {section}{\numberline {3.2}Ursache und technische Funktionsweise}{5}{section.3.2}%
 \contentsline {subsection}{Lookup-Mechanismus in Apache Log4j}{5}{section*.6}%
-\contentsline {subsection}{JNDI-Architektur und unterstützte Protokolle}{6}{lstnumber.3.1.12}%
+\contentsline {subsection}{JNDI-Architektur und unterstützte Protokolle}{5}{lstnumber.3.1.12}%
 \contentsline {subsection}{Ablauf eines JNDI-Lookups zur Laufzeit}{6}{figure.3.5}%
 \contentsline {section}{\numberline {3.3}Angriffsszenario und Exploit}{7}{section.3.3}%
+\contentsline {subsection}{Angriffskette im Überblick}{7}{section*.7}%
 \contentsline {subsection}{Exploitvektor}{7}{section*.7}%
-\contentsline {subsection}{Beispielhafter Exploit}{8}{section*.7}%
+\contentsline {subsection}{Beispielhafter Exploit}{8}{table.3.2}%
 \contentsline {subsubsection}{Verwundbare Anwendung}{8}{section*.8}%
-\contentsline {subsubsection}{Exploit-Klasse}{9}{lstnumber.3.3.28}%
+\contentsline {subsubsection}{Exploit-Klasse}{8}{lstnumber.3.3.28}%
 \contentsline {subsubsection}{Angriffsdurchführung}{9}{lstnumber.3.4.11}%
 \contentsline {section}{\numberline {3.4}Auswirkungen und reale Angriffe}{11}{section.3.4}%
 \contentsline {section}{\numberline {3.5}Gegenmaßnahmen}{11}{section.3.5}%
@@ -27,11 +28,11 @@
 \contentsline {section}{\numberline {4.2}Technische Beschreibung}{11}{section.4.2}%
 \contentsline {section}{\numberline {4.3}Auswirkungen}{11}{section.4.3}%
 \contentsline {section}{\numberline {4.4}Fixes und Mitigation}{11}{section.4.4}%
-\contentsline {chapter}{\chapternumberline {5}CVE-2021-45105}{11}{chapter.5}%
-\contentsline {section}{\numberline {5.1}Zusammenhang mit Log4Shell}{11}{section.5.1}%
-\contentsline {section}{\numberline {5.2}Technische Beschreibung}{11}{section.5.2}%
-\contentsline {section}{\numberline {5.3}Auswirkungen}{11}{section.5.3}%
-\contentsline {section}{\numberline {5.4}Fixes und Mitigation}{11}{section.5.4}%
-\contentsline {chapter}{\chapternumberline {6}Verwandte Arbeiten}{11}{chapter.6}%
+\contentsline {chapter}{\chapternumberline {5}CVE-2021-45105}{12}{chapter.5}%
+\contentsline {section}{\numberline {5.1}Zusammenhang mit Log4Shell}{12}{section.5.1}%
+\contentsline {section}{\numberline {5.2}Technische Beschreibung}{12}{section.5.2}%
+\contentsline {section}{\numberline {5.3}Auswirkungen}{12}{section.5.3}%
+\contentsline {section}{\numberline {5.4}Fixes und Mitigation}{12}{section.5.4}%
+\contentsline {chapter}{\chapternumberline {6}Verwandte Arbeiten}{12}{chapter.6}%
 \contentsline {chapter}{\chapternumberline {7}Fazit}{12}{chapter.7}%
 \contentsline {chapter}{Literatur}{12}{section*.11}%

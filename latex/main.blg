@@ -1,18 +1,18 @@
 [0] Config.pm:328> INFO - This is Biber 2.21
 [0] Config.pm:331> INFO - Logfile is 'main.blg'
-[306] biber-MSWIN64:342> INFO - === 
-[421] Biber.pm:421> INFO - Reading 'main.bcf'
-[554] Biber.pm:1002> INFO - Found 15 citekeys in bib section 0
-[576] Biber.pm:4487> INFO - Processing section 0
-[616] Biber.pm:4678> INFO - Looking for bibtex file 'bibliography/references.bib' for section 0
-[753] bibtex.pm:1713> INFO - LaTeX decoding ...
-[793] bibtex.pm:1519> INFO - Found BibTeX data source 'bibliography/references.bib'
-[993] UCollate.pm:68> INFO - Overriding locale 'de-DE' defaults 'variable = shifted' with 'variable = non-ignorable'
-[993] UCollate.pm:68> INFO - Overriding locale 'de-DE' defaults 'normalization = NFD' with 'normalization = prenormalized'
-[993] Biber.pm:4307> INFO - Sorting list 'none/global//global/global/global' of type 'entry' with template 'none' and locale 'de-DE'
-[993] Biber.pm:4313> INFO - No sort tailoring available for locale 'de-DE'
-[1048] bbl.pm:676> INFO - Writing 'main.bbl' with encoding 'UTF-8'
-[1054] bbl.pm:779> INFO - Output to main.bbl
-[1055] Biber.pm:132> WARN - I didn't find a database entry for 'baeldung-jndi-overview' (section 0)
-[1056] Biber.pm:132> WARN - I didn't find a database entry for 'durumeric:2013:inproceedings' (section 0)
-[1056] Biber.pm:134> INFO - WARNINGS: 2
+[125] biber-MSWIN64:342> INFO - === 
+[166] Biber.pm:421> INFO - Reading 'main.bcf'
+[301] Biber.pm:1002> INFO - Found 15 citekeys in bib section 0
+[317] Biber.pm:4487> INFO - Processing section 0
+[330] Biber.pm:4678> INFO - Looking for bibtex file 'bibliography/references.bib' for section 0
+[388] bibtex.pm:1713> INFO - LaTeX decoding ...
+[404] bibtex.pm:1519> INFO - Found BibTeX data source 'bibliography/references.bib'
+[488] UCollate.pm:68> INFO - Overriding locale 'de-DE' defaults 'normalization = NFD' with 'normalization = prenormalized'
+[488] UCollate.pm:68> INFO - Overriding locale 'de-DE' defaults 'variable = shifted' with 'variable = non-ignorable'
+[488] Biber.pm:4307> INFO - Sorting list 'none/global//global/global/global' of type 'entry' with template 'none' and locale 'de-DE'
+[488] Biber.pm:4313> INFO - No sort tailoring available for locale 'de-DE'
+[499] bbl.pm:676> INFO - Writing 'main.bbl' with encoding 'UTF-8'
+[505] bbl.pm:779> INFO - Output to main.bbl
+[505] Biber.pm:132> WARN - I didn't find a database entry for 'baeldung-jndi-overview' (section 0)
+[506] Biber.pm:132> WARN - I didn't find a database entry for 'durumeric:2013:inproceedings' (section 0)
+[506] Biber.pm:134> INFO - WARNINGS: 2

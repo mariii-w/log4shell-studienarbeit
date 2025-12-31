@@ -80,17 +80,17 @@
 \newlabel{fig:log4shell-logo}{{3}{4}{Logo der Schwachstelle Log4Shell (CVE-2021-44228)}{figure.3.3}{}}
 \abx@aux@cite{0}{apache-log4j-security}
 \abx@aux@segm{0}{0}{apache-log4j-security}
+\abx@aux@cite{0}{baeldung-jndi-overview}
+\abx@aux@segm{0}{0}{baeldung-jndi-overview}
 \@writefile{lof}{\contentsline {figure}{\numberline {4}{\ignorespaces Vereinfachter Ablauf der Ausnutzung von CVE-2021-44228 (Log4Shell)}}{5}{figure.3.4}\protected@file@percent }
 \newlabel{fig:log4shell-attack-flow}{{4}{5}{Vereinfachter Ablauf der Ausnutzung von CVE-2021-44228 (Log4Shell)}{figure.3.4}{}}
 \@writefile{toc}{\contentsline {section}{\numberline {3.2}Ursache und technische Funktionsweise}{5}{section.3.2}\protected@file@percent }
 \@writefile{toc}{\contentsline {subsection}{Lookup-Mechanismus in Apache Log4j}{5}{section*.6}\protected@file@percent }
-\newlabel{lst:log4j-basic}{{3.1}{5}{Beispiel: Standard-Logging mit Apache Log4j}{lstlisting.3.1}{}}
-\@writefile{lol}{\contentsline {lstlisting}{\numberline {3.1}Beispiel: Standard-Logging mit Apache Log4j}{5}{lstlisting.3.1}\protected@file@percent }
+\@writefile{toc}{\contentsline {subsection}{JNDI-Architektur und unterstützte Protokolle}{5}{lstnumber.3.1.12}\protected@file@percent }
 \abx@aux@cite{0}{baeldung-jndi-overview}
 \abx@aux@segm{0}{0}{baeldung-jndi-overview}
-\abx@aux@cite{0}{baeldung-jndi-overview}
-\abx@aux@segm{0}{0}{baeldung-jndi-overview}
-\@writefile{toc}{\contentsline {subsection}{JNDI-Architektur und unterstützte Protokolle}{6}{lstnumber.3.1.12}\protected@file@percent }
+\newlabel{lst:log4j-basic}{{3.1}{6}{Beispiel: Standard-Logging mit Apache Log4j}{lstlisting.3.1}{}}
+\@writefile{lol}{\contentsline {lstlisting}{\numberline {3.1}Beispiel: Standard-Logging mit Apache Log4j}{6}{lstlisting.3.1}\protected@file@percent }
 \@writefile{lof}{\contentsline {figure}{\numberline {5}{\ignorespaces Architektur des Java Naming and Directory Interface (JNDI)}}{6}{figure.3.5}\protected@file@percent }
 \newlabel{fig:jndi-arch}{{5}{6}{Architektur des Java Naming and Directory Interface (JNDI)}{figure.3.5}{}}
 \@writefile{toc}{\contentsline {subsection}{Ablauf eines JNDI-Lookups zur Laufzeit}{6}{figure.3.5}\protected@file@percent }
@@ -101,23 +101,24 @@
 \abx@aux@cite{0}{crowdstrike-log4shell}
 \abx@aux@segm{0}{0}{crowdstrike-log4shell}
 \@writefile{toc}{\contentsline {section}{\numberline {3.3}Angriffsszenario und Exploit}{7}{section.3.3}\protected@file@percent }
+\@writefile{toc}{\contentsline {subsection}{Angriffskette im Überblick}{7}{section*.7}\protected@file@percent }
 \@writefile{toc}{\contentsline {subsection}{Exploitvektor}{7}{section*.7}\protected@file@percent }
-\@writefile{toc}{\contentsline {subsection}{Beispielhafter Exploit}{8}{section*.7}\protected@file@percent }
+\@writefile{lot}{\contentsline {table}{\numberline {2}{\ignorespaces Häufige Einstiegspunkte für Log4Shell-Angriffe}}{7}{table.3.2}\protected@file@percent }
+\newlabel{tab:exploit-vectors}{{2}{7}{Häufige Einstiegspunkte für Log4Shell-Angriffe}{table.3.2}{}}
+\@writefile{toc}{\contentsline {subsection}{Beispielhafter Exploit}{8}{table.3.2}\protected@file@percent }
 \@writefile{toc}{\contentsline {subsubsection}{Verwundbare Anwendung}{8}{section*.8}\protected@file@percent }
-\newlabel{lst:vuln-app-real}{{3.2}{8}{Verwundbare Spring Boot-Anwendung}{lstlisting.3.2}{}}
-\@writefile{lol}{\contentsline {lstlisting}{\numberline {3.2}Verwundbare Spring Boot-Anwendung}{8}{lstlisting.3.2}\protected@file@percent }
-\newlabel{lst:pom-xml}{{3.3}{8}{Maven-Konfiguration mit verwundbarer Log4j-Version}{lstlisting.3.3}{}}
-\@writefile{lol}{\contentsline {lstlisting}{\numberline {3.3}Maven-Konfiguration mit verwundbarer Log4j-Version}{8}{lstlisting.3.3}\protected@file@percent }
-\@writefile{toc}{\contentsline {subsubsection}{Exploit-Klasse}{9}{lstnumber.3.3.28}\protected@file@percent }
-\newlabel{lst:exploit-class-real}{{3.4}{9}{Exploit-Klasse mit statischem Initializer}{lstlisting.3.4}{}}
-\@writefile{lol}{\contentsline {lstlisting}{\numberline {3.4}Exploit-Klasse mit statischem Initializer}{9}{lstlisting.3.4}\protected@file@percent }
-\@writefile{toc}{\contentsline {subsubsection}{Angriffsdurchführung}{9}{lstnumber.3.4.11}\protected@file@percent }
-\newlabel{lst:exploit-execution}{{3.5}{9}{Vollständige Exploit-Durchführung}{lstlisting.3.5}{}}
-\@writefile{lol}{\contentsline {lstlisting}{\numberline {3.5}Vollständige Exploit-Durchführung}{9}{lstlisting.3.5}\protected@file@percent }
+\@writefile{toc}{\contentsline {subsubsection}{Exploit-Klasse}{8}{lstnumber.3.3.28}\protected@file@percent }
 \abx@aux@cite{0}{github-marshalsec}
 \abx@aux@segm{0}{0}{github-marshalsec}
-\abx@aux@cite{0}{durumeric:2013:inproceedings}
-\abx@aux@segm{0}{0}{durumeric:2013:inproceedings}
+\newlabel{lst:vuln-app-real}{{3.2}{9}{Verwundbare Spring Boot-Anwendung}{lstlisting.3.2}{}}
+\@writefile{lol}{\contentsline {lstlisting}{\numberline {3.2}Verwundbare Spring Boot-Anwendung}{9}{lstlisting.3.2}\protected@file@percent }
+\@writefile{toc}{\contentsline {subsubsection}{Angriffsdurchführung}{9}{lstnumber.3.4.11}\protected@file@percent }
+\newlabel{lst:pom-xml}{{3.3}{10}{Maven-Konfiguration mit verwundbarer Log4j-Version}{lstlisting.3.3}{}}
+\@writefile{lol}{\contentsline {lstlisting}{\numberline {3.3}Maven-Konfiguration mit verwundbarer Log4j-Version}{10}{lstlisting.3.3}\protected@file@percent }
+\newlabel{lst:exploit-class-real}{{3.4}{10}{Exploit-Klasse mit statischem Initializer}{lstlisting.3.4}{}}
+\@writefile{lol}{\contentsline {lstlisting}{\numberline {3.4}Exploit-Klasse mit statischem Initializer}{10}{lstlisting.3.4}\protected@file@percent }
+\newlabel{lst:exploit-execution}{{3.5}{11}{Vollständige Exploit-Durchführung}{lstlisting.3.5}{}}
+\@writefile{lol}{\contentsline {lstlisting}{\numberline {3.5}Vollständige Exploit-Durchführung}{11}{lstlisting.3.5}\protected@file@percent }
 \@writefile{toc}{\contentsline {section}{\numberline {3.4}Auswirkungen und reale Angriffe}{11}{section.3.4}\protected@file@percent }
 \@writefile{toc}{\contentsline {section}{\numberline {3.5}Gegenmaßnahmen}{11}{section.3.5}\protected@file@percent }
 \@writefile{toc}{\contentsline {section}{\numberline {3.6}Patch-Historie und Einordnung}{11}{section.3.6}\protected@file@percent }
@@ -127,17 +128,19 @@
 \@writefile{toc}{\contentsline {section}{\numberline {4.2}Technische Beschreibung}{11}{section.4.2}\protected@file@percent }
 \@writefile{toc}{\contentsline {section}{\numberline {4.3}Auswirkungen}{11}{section.4.3}\protected@file@percent }
 \@writefile{toc}{\contentsline {section}{\numberline {4.4}Fixes und Mitigation}{11}{section.4.4}\protected@file@percent }
-\@writefile{toc}{\contentsline {chapter}{\chapternumberline {5}CVE-2021-45105}{11}{chapter.5}\protected@file@percent }
-\newlabel{sec:45105}{{5}{11}{CVE-2021-45105}{chapter.5}{}}
-\@writefile{toc}{\contentsline {section}{\numberline {5.1}Zusammenhang mit Log4Shell}{11}{section.5.1}\protected@file@percent }
-\@writefile{toc}{\contentsline {section}{\numberline {5.2}Technische Beschreibung}{11}{section.5.2}\protected@file@percent }
-\@writefile{toc}{\contentsline {section}{\numberline {5.3}Auswirkungen}{11}{section.5.3}\protected@file@percent }
-\@writefile{toc}{\contentsline {section}{\numberline {5.4}Fixes und Mitigation}{11}{section.5.4}\protected@file@percent }
-\@writefile{toc}{\contentsline {chapter}{\chapternumberline {6}Verwandte Arbeiten}{11}{chapter.6}\protected@file@percent }
+\abx@aux@cite{0}{durumeric:2013:inproceedings}
+\abx@aux@segm{0}{0}{durumeric:2013:inproceedings}
+\@writefile{toc}{\contentsline {chapter}{\chapternumberline {5}CVE-2021-45105}{12}{chapter.5}\protected@file@percent }
+\newlabel{sec:45105}{{5}{12}{CVE-2021-45105}{chapter.5}{}}
+\@writefile{toc}{\contentsline {section}{\numberline {5.1}Zusammenhang mit Log4Shell}{12}{section.5.1}\protected@file@percent }
+\@writefile{toc}{\contentsline {section}{\numberline {5.2}Technische Beschreibung}{12}{section.5.2}\protected@file@percent }
+\@writefile{toc}{\contentsline {section}{\numberline {5.3}Auswirkungen}{12}{section.5.3}\protected@file@percent }
+\@writefile{toc}{\contentsline {section}{\numberline {5.4}Fixes und Mitigation}{12}{section.5.4}\protected@file@percent }
+\@writefile{toc}{\contentsline {chapter}{\chapternumberline {6}Verwandte Arbeiten}{12}{chapter.6}\protected@file@percent }
 \@writefile{toc}{\contentsline {chapter}{\chapternumberline {7}Fazit}{12}{chapter.7}\protected@file@percent }
 \@writefile{toc}{\contentsline {chapter}{Literatur}{12}{section*.11}\protected@file@percent }
-\memsetcounter{lastsheet}{18}
-\memsetcounter{lastpage}{12}
+\memsetcounter{lastsheet}{19}
+\memsetcounter{lastpage}{13}
 \abx@aux@read@bbl@mdfivesum{CB737F686F945C2C613BF339B95175D2}
 \abx@aux@defaultrefcontext{0}{lunasec-2021-log4shell}{none/global//global/global/global}
 \abx@aux@defaultrefcontext{0}{bsi-log4shell-warning}{none/global//global/global/global}
@@ -152,4 +155,4 @@
 \abx@aux@defaultrefcontext{0}{nvd-cve-2021-44228}{none/global//global/global/global}
 \abx@aux@defaultrefcontext{0}{crowdstrike-log4shell}{none/global//global/global/global}
 \abx@aux@defaultrefcontext{0}{github-marshalsec}{none/global//global/global/global}
-\gdef \@abspage@last{18}
+\gdef \@abspage@last{19}
