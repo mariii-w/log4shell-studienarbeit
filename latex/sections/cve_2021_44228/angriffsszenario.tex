@@ -1,11 +1,8 @@
 \section{Angriffsszenario und Exploit}
 
-Die praktische Ausnutzung von Log4Shell erfolgt in mehreren aufeinander aufbauenden Schritten. Zunächst muss ein Angreifer einen geeigneten Einstiegspunkt identifizieren, über den er kontrollierte Eingaben in die Logging-Infrastruktur einschleusen kann. Anschließend wird eine speziell präparierte Payload konstruiert, die das JNDI-Lookup-Feature missbraucht, um externen Code nachzuladen und auszuführen.
+Die praktische Ausnutzung der Log4Shell-Schwachstelle erfolgt in vier aufeinander aufbauenden Schritten. Zunächst identifiziert der Angreifer einen verwundbaren Endpunkt und schleust eine speziell präparierte JNDI-Lookup-Payload in die Logging-Infrastruktur ein. Daraufhin initiiert die verwundbare Anwendung die Kontaktaufnahme zu einem vom Angreifer kontrollierten LDAP-Server. Der Server antwortet mit einer Referenz, die die Anwendung dazu veranlasst, externen Code nachzuladen und auszuführen (RCE). 
 
-\subsection{Angriffskette im Überblick}
-
-Ein erfolgreicher Log4Shell-Angriff durchläuft typischerweise vier Phasen: (1) Identifikation eines verwundbaren Endpunkts, (2) Einschleusung einer JNDI-Lookup-Payload, (3) Kontaktaufnahme zu einem vom Angreifer kontrollierten LDAP-Server, und (4) Nachladen sowie Ausführung von Schadcode. Die folgenden Abschnitte erläutern diese Phasen im Detail.
-
+Die folgenden Abschnitte erläutern die Vorgehensweise und die technischen Details dieser Phasen, beginnend mit den möglichen Vektoren für die Payload-Einschleusung.
 \subsection{Exploitvektor}
 
 Die Ausnutzung von Log4Shell erfordert, dass vom Angreifer kontrollierte Eingaben in das Logging-Framework gelangen. Tabelle \ref{tab:exploit-vectors} zeigt die wichtigsten Angriffsvektoren:

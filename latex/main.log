@@ -1,4 +1,4 @@
-This is pdfTeX, Version 3.141592653-2.6-1.40.27 (MiKTeX 25.4) (preloaded format=pdflatex 2025.12.29)  31 DEC 2025 13:39
+This is pdfTeX, Version 3.141592653-2.6-1.40.27 (MiKTeX 25.4) (preloaded format=pdflatex 2025.12.29)  31 DEC 2025 13:48
 entering extended mode
  restricted \write18 enabled.
  file:line:error style messages enabled.
@@ -1338,7 +1338,7 @@ Overfull \hbox (7.38489pt too wide) in paragraph at lines 6--7
 \OT1/lmr/m/n/10.95 Die Apache-Log4j-Bibliothek ist ei-nes der am wei-tes-ten ver-brei-te-ten Logging-Frameworks
  []
 
-<figures/Log4j-Timeline-1.png, id=286, 1284.8pt x 722.7pt>
+<figures/Log4j-Timeline-1.png, id=282, 1284.8pt x 722.7pt>
 File: figures/Log4j-Timeline-1.png Graphic file (type png)
 <use figures/Log4j-Timeline-1.png>
 Package pdftex.def Info: figures/Log4j-Timeline-1.png  used on input line 18.
@@ -1357,7 +1357,7 @@ Overfull \hbox (21.67834pt too wide) in paragraph at lines 5--7
 \OT1/lmr/m/n/10.95 Es wird in Un-ter-neh-mens-soft-wa-re, We-ban-wen-dun-gen, Cloud-Diensten, Embedded-Systemen
  []
 
-<figures/Apache_Log4j_Logo.png, id=297, 479.391pt x 198.2607pt>
+<figures/Apache_Log4j_Logo.png, id=293, 479.391pt x 198.2607pt>
 File: figures/Apache_Log4j_Logo.png Graphic file (type png)
 <use figures/Apache_Log4j_Logo.png>
 Package pdftex.def Info: figures/Apache_Log4j_Logo.png  used on input line 10.
@@ -1378,12 +1378,12 @@ Overfull \hbox (28.0664pt too wide) in paragraph at lines 31--68
 (sections/cve_2021_44228/hauptdatei.tex
 Kapitel 3.
 (sections/cve_2021_44228/beschreibung.tex
-<figures/Log4Shell_logo.png, id=327, 289.08pt x 129.6042pt>
+<figures/Log4Shell_logo.png, id=323, 289.08pt x 129.6042pt>
 File: figures/Log4Shell_logo.png Graphic file (type png)
 <use figures/Log4Shell_logo.png>
 Package pdftex.def Info: figures/Log4Shell_logo.png  used on input line 7.
 (pdftex.def)             Requested size: 144.20251pt x 64.64966pt.
-<figures/log4shell_attack_flow.pdf, id=330, 724.95844pt x 270.25969pt>
+<figures/log4shell_attack_flow.pdf, id=326, 724.95844pt x 270.25969pt>
 File: figures/log4shell_attack_flow.pdf Graphic file (type pdf)
 <use figures/log4shell_attack_flow.pdf>
 Package pdftex.def Info: figures/log4shell_attack_flow.pdf  used on input line 18.
@@ -1427,7 +1427,7 @@ LaTeX Font Warning: Font shape `OMS/lmtt/m/n' undefined
 (Font)              using `OMS/cmsy/m/n' instead
 (Font)              for symbol `textbraceleft' on input line 36.
 
-<figures/JNDI-architecture.png, id=408, 682.55pt x 356.33125pt>
+<figures/JNDI-architecture.png, id=404, 682.55pt x 356.33125pt>
 File: figures/JNDI-architecture.png Graphic file (type png)
 <use figures/JNDI-architecture.png>
 Package pdftex.def Info: figures/JNDI-architecture.png  used on input line 40.
@@ -1435,24 +1435,24 @@ Package pdftex.def Info: figures/JNDI-architecture.png  used on input line 40.
 [6{C:/Users/Korisnik/AppData/Local/Programs/MiKTeX/fonts/enc/dvips/lm/lm-ts1.enc} <./figures/JNDI-architecture.png>]) (sections/cve_2021_44228/angriffsszenario.tex
 
 Package hyperref Warning: The anchor of a bookmark and its parent's must not
-(hyperref)                be the same. Added a new anchor on input line 5.
+(hyperref)                be the same. Added a new anchor on input line 6.
 
 [7]
-Overfull \hbox (2.4129pt too wide) in paragraph at lines 44--45
+Overfull \hbox (2.4129pt too wide) in paragraph at lines 41--42
 \OT1/lmr/m/it/10 Die nach-fol-gend be-schrie-be-nen An-griffs-tech-ni-ken wur-den in ei-ner iso-lier-ten Te-stum-ge-bung durch-
  []
 
 
 Package hyperref Warning: The anchor of a bookmark and its parent's must not
-(hyperref)                be the same. Added a new anchor on input line 50.
+(hyperref)                be the same. Added a new anchor on input line 47.
 
 
-Overfull \hbox (10.27307pt too wide) in paragraph at lines 86--87
+Overfull \hbox (10.27307pt too wide) in paragraph at lines 83--84
 \OT1/lmr/m/n/10.95 Spring Boot ver-wen-det stan-dardm[]a^^Yig Log-back als Logging-Framework, wes-halb zun[]achst
  []
 
 
-Overfull \hbox (17.13531pt too wide) in paragraph at lines 86--87
+Overfull \hbox (17.13531pt too wide) in paragraph at lines 83--84
 \OT1/lmtt/m/n/10.95 spring-boot-starter-logging \OT1/lmr/m/n/10.95 aus-ge-schlos-sen und durch \OT1/lmtt/m/n/10.95 spring-boot-starter-log4j2
  []
 
@@ -1461,7 +1461,7 @@ File: lstlang1.sty 2025/11/14 1.11b listings language file
 ) (C:\Users\Korisnik\AppData\Local\Programs\MiKTeX\tex/latex/listings\lstmisc.sty
 File: lstmisc.sty 2025/11/14 1.11b (Carsten Heinz)
 )
-Overfull \hbox (2.45724pt too wide) in paragraph at lines 121--122
+Overfull \hbox (2.45724pt too wide) in paragraph at lines 118--119
 \OT1/lmr/m/n/10.95 F[]ur die Ausf[]uhrung be-lie-bi-gen Co-des wird ei-ne spe-zi-ell pr[]aparierte Java-Klasse ben[]otigt.
  []
 
@@ -1471,13 +1471,13 @@ File: lstlang1.sty 2025/11/14 1.11b listings language file
 File: lstlang1.sty 2025/11/14 1.11b listings language file
 )
 LaTeX Font Info:    External font `lmex10' loaded for size
-(Font)              <10> on input line 142.
+(Font)              <10> on input line 139.
 LaTeX Font Info:    External font `lmex10' loaded for size
-(Font)              <7> on input line 142.
+(Font)              <7> on input line 139.
 LaTeX Font Info:    Font shape `OT1/lmtt/bx/n' in size <10> not available
-(Font)              Font shape `OT1/lmtt/b/n' tried instead on input line 143.
+(Font)              Font shape `OT1/lmtt/b/n' tried instead on input line 140.
 
-Overfull \hbox (11.703pt too wide) in paragraph at lines 170--171
+Overfull \hbox (11.703pt too wide) in paragraph at lines 167--168
 \OT1/lmr/m/n/10.95 ein-ge-setzt. \OT1/lmtt/m/n/10.95 marshalsec \OT1/lmr/m/n/10.95 ist ein Tool, das f[]ur die Si-cher-heits-for-schung und die Durchf[]uhrung
  []
 
@@ -1536,7 +1536,7 @@ LaTeX Font Warning: Some font shapes were not available, defaults substituted.
 LaTeX Warning: There were undefined references.
 
 Package rerunfilecheck Info: File `main.out' has not changed.
-(rerunfilecheck)             Checksum: B07DF63D07D7E1835283E974D54A37F1;6110.
+(rerunfilecheck)             Checksum: DC5C1CBC88F96E2B0EF67F78026666C5;5915.
 Package logreq Info: Writing requests to 'main.run.xml'.
 \openout1 = `main.run.xml'.
 
@@ -1550,9 +1550,9 @@ Here is how much of TeX's memory you used:
  1145 hyphenation exceptions out of 8191
  89i,12n,107p,1289b,3166s stack positions out of 10000i,1000n,20000p,200000b,200000s
 <C:/Users/Korisnik/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmsy10.pfb><C:/Users/Korisnik/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/latxfont/lcircle1.pfb><C:/Users/Korisnik/AppData/Local/Programs/MiKTeX/fonts/type1/public/lm/lmbx10.pfb><C:/Users/Korisnik/AppData/Local/Programs/MiKTeX/fonts/type1/public/lm/lmbx12.pfb><C:/Users/Korisnik/AppData/Local/Programs/MiKTeX/fonts/type1/public/lm/lmcsc10.pfb><C:/Users/Korisnik/AppData/Local/Programs/MiKTeX/fonts/type1/public/lm/lmmi9.pfb><C:/Users/Korisnik/AppData/Local/Programs/MiKTeX/fonts/type1/public/lm/lmr10.pfb><C:/Users/Korisnik/AppData/Local/Programs/MiKTeX/fonts/type1/public/lm/lmr12.pfb><C:/Users/Korisnik/AppData/Local/Programs/MiKTeX/fonts/type1/public/lm/lmr17.pfb><C:/Users/Korisnik/AppData/Local/Programs/MiKTeX/fonts/type1/public/lm/lmri10.pfb><C:/Users/Korisnik/AppData/Local/Programs/MiKTeX/fonts/type1/public/lm/lmsy10.pfb><C:/Users/Korisnik/AppData/Local/Programs/MiKTeX/fonts/type1/public/lm/lmsy9.pfb><C:/Users/Korisnik/AppData/Local/Programs/MiKTeX/fonts/type1/public/lm/lmtk10.pfb><C:/Users/Korisnik/AppData/Local/Programs/MiKTeX/fonts/type1/public/lm/lmtt10.pfb><C:/Users/Korisnik/AppData/Local/Programs/MiKTeX/fonts/type1/public/lm/lmtt9.pfb>
-Output written on main.pdf (19 pages, 825129 bytes).
+Output written on main.pdf (19 pages, 824419 bytes).
 PDF statistics:
- 698 PDF objects out of 1000 (max. 8388607)
+ 694 PDF objects out of 1000 (max. 8388607)
  192 named destinations out of 1000 (max. 500000)
- 430 words of extra memory for PDF output out of 10000 (max. 10000000)
+ 422 words of extra memory for PDF output out of 10000 (max. 10000000)
 

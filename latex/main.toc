@@ -14,7 +14,6 @@
 \contentsline {subsection}{JNDI-Architektur und unterstützte Protokolle}{5}{lstnumber.3.1.12}%
 \contentsline {subsection}{Ablauf eines JNDI-Lookups zur Laufzeit}{6}{figure.3.5}%
 \contentsline {section}{\numberline {3.3}Angriffsszenario und Exploit}{7}{section.3.3}%
-\contentsline {subsection}{Angriffskette im Überblick}{7}{section*.7}%
 \contentsline {subsection}{Exploitvektor}{7}{section*.7}%
 \contentsline {subsection}{Beispielhafter Exploit}{8}{table.3.2}%
 \contentsline {subsubsection}{Verwundbare Anwendung}{8}{section*.8}%
