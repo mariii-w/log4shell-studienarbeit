@@ -7,73 +7,75 @@
 \contentsline {section}{\numberline {2.1}Apache Log4j}{2}{section.2.1}%
 \contentsline {section}{\numberline {2.2}Logging in Java}{3}{section.2.2}%
 \contentsline {section}{\numberline {2.3}JNDI \& LDAP}{3}{section.2.3}%
-\contentsline {chapter}{\chapternumberline {3}CVE-2021-44228 – Log4Shell}{4}{chapter.3}%
-\contentsline {section}{\numberline {3.1}Beschreibung der Schwachstelle}{4}{section.3.1}%
-\contentsline {section}{\numberline {3.2}Ursache und technische Funktionsweise}{5}{section.3.2}%
-\contentsline {subsection}{Lookup-Mechanismus in Apache Log4j}{5}{section*.6}%
-\contentsline {subsection}{JNDI-Architektur und unterstützte Protokolle}{5}{lstnumber.3.1.12}%
-\contentsline {subsection}{Ablauf eines JNDI-Lookups zur Laufzeit}{6}{figure.3.5}%
-\contentsline {section}{\numberline {3.3}Angriffsszenario und Exploit}{7}{section.3.3}%
-\contentsline {subsection}{Exploitvektor}{7}{section*.7}%
-\contentsline {subsection}{Beispielhafter Exploit}{8}{table.3.2}%
-\contentsline {subsubsection}{Verwundbare Anwendung}{8}{section*.8}%
-\contentsline {subsubsection}{Exploit-Klasse}{8}{lstnumber.3.3.28}%
-\contentsline {subsubsection}{Angriffsdurchführung}{9}{lstnumber.3.4.11}%
-\contentsline {section}{\numberline {3.4}Auswirkungen und reale Angriffe}{11}{section.3.4}%
-\contentsline {subsection}{Betroffene Systeme und Dienste}{11}{section*.9}%
-\contentsline {subsection}{Zeitlicher Verlauf der Exploitation}{12}{section*.9}%
-\contentsline {subsection}{Kategorien beobachteter Angriffe}{12}{section*.9}%
-\contentsline {subsubsection}{Cryptocurrency Mining}{12}{section*.10}%
-\contentsline {subsubsection}{Botnet-Rekrutierung}{12}{section*.10}%
-\contentsline {subsubsection}{Initial Access und Lateral Movement}{12}{section*.10}%
-\contentsline {subsubsection}{Ransomware-Deployment}{12}{section*.10}%
-\contentsline {subsubsection}{Spionage und Datendiebstahl}{12}{section*.10}%
-\contentsline {subsection}{Wirtschaftliche und gesellschaftliche Auswirkungen}{12}{section*.10}%
-\contentsline {section}{\numberline {3.5}Gegenmaßnahmen}{13}{section.3.5}%
-\contentsline {subsection}{Sofortmaßnahmen und temporäre Mitigations}{13}{section*.11}%
-\contentsline {subsubsection}{Deaktivierung von JNDI-Lookups}{13}{section*.11}%
-\contentsline {subsubsection}{Web Application Firewall (WAF) Regeln}{14}{Item.3}%
-\contentsline {subsection}{Permanente Lösungen}{14}{Item.3}%
-\contentsline {subsubsection}{Software-Updates}{14}{section*.12}%
-\contentsline {subsubsection}{Dependency-Management und Scanning}{15}{section*.12}%
-\contentsline {subsection}{Netzwerk- und Infrastrukturabsicherung}{15}{Item.6}%
-\contentsline {subsubsection}{Egress Filtering}{15}{section*.13}%
-\contentsline {subsubsection}{Network Segmentation}{15}{section*.13}%
-\contentsline {subsection}{Detection und Monitoring}{16}{section*.13}%
-\contentsline {subsubsection}{Log-basierte Erkennung}{16}{section*.14}%
-\contentsline {subsubsection}{Endpoint Detection and Response (EDR)}{16}{section*.14}%
-\contentsline {subsection}{Langfristige strategische Maßnahmen}{16}{section*.14}%
-\contentsline {subsubsection}{Secure Development Practices}{16}{section*.15}%
-\contentsline {subsubsection}{Dependency Management Policy}{16}{section*.15}%
-\contentsline {subsubsection}{Incident Response Preparedness}{17}{Item.10}%
-\contentsline {subsection}{Empfehlungen von Sicherheitsbehörden}{17}{Item.10}%
-\contentsline {section}{\numberline {3.6}Patch-Historie und Einordnung}{17}{section.3.6}%
-\contentsline {subsection}{Chronologie der Patches}{17}{section*.16}%
-\contentsline {subsubsection}{Log4j 2.15.0 (6. Dezember 2021)}{17}{section*.16}%
-\contentsline {subsubsection}{Log4j 2.16.0 (13. Dezember 2021)}{18}{section*.16}%
-\contentsline {subsubsection}{Log4j 2.17.0 (17. Dezember 2021)}{18}{section*.16}%
-\contentsline {subsubsection}{Log4j 2.17.1 und spätere Versionen (28. Dezember 2021+)}{18}{section*.16}%
-\contentsline {subsection}{Vergleich der CVE-Schwachstellen}{19}{section*.16}%
+\contentsline {subsection}{Angriffsablauf von Log4Shell}{4}{section*.6}%
+\contentsline {chapter}{\chapternumberline {3}CVE-2021-44228 – Log4Shell}{5}{chapter.3}%
+\contentsline {section}{\numberline {3.1}Beschreibung der Schwachstelle}{5}{section.3.1}%
+\contentsline {section}{\numberline {3.2}Ursache und technische Funktionsweise}{6}{section.3.2}%
+\contentsline {subsection}{Lookup-Mechanismus in Apache Log4j}{6}{section*.7}%
+\contentsline {subsection}{JNDI-Architektur und unterstützte Protokolle}{6}{lstnumber.3.1.12}%
+\contentsline {subsection}{Ablauf eines JNDI-Lookups zur Laufzeit}{7}{figure.3.5}%
+\contentsline {section}{\numberline {3.3}Angriffsszenario und Exploit}{8}{section.3.3}%
+\contentsline {subsection}{Exploitvektor}{8}{section*.8}%
+\contentsline {subsection}{Beispielhafter Exploit}{9}{table.3.2}%
+\contentsline {subsubsection}{Verwundbare Anwendung}{9}{section*.9}%
+\contentsline {subsubsection}{Exploit-Klasse}{10}{lstnumber.3.3.28}%
+\contentsline {subsubsection}{Angriffsdurchführung}{11}{lstnumber.3.4.11}%
+\contentsline {section}{\numberline {3.4}Auswirkungen und reale Angriffe}{12}{section.3.4}%
+\contentsline {subsection}{Betroffene Systeme und Dienste}{12}{section*.10}%
+\contentsline {subsection}{Zeitlicher Verlauf der Exploitation}{12}{section*.10}%
+\contentsline {subsection}{Kategorien beobachteter Angriffe}{12}{section*.10}%
+\contentsline {subsubsection}{Cryptocurrency Mining}{13}{section*.11}%
+\contentsline {subsubsection}{Botnet-Rekrutierung}{13}{section*.11}%
+\contentsline {subsubsection}{Initial Access und Lateral Movement}{13}{section*.11}%
+\contentsline {subsubsection}{Ransomware-Deployment}{13}{section*.11}%
+\contentsline {subsubsection}{Spionage und Datendiebstahl}{13}{section*.11}%
+\contentsline {subsection}{Wirtschaftliche und gesellschaftliche Auswirkungen}{13}{section*.11}%
+\contentsline {section}{\numberline {3.5}Gegenmaßnahmen}{14}{section.3.5}%
+\contentsline {subsection}{Sofortmaßnahmen und temporäre Mitigations}{14}{section*.12}%
+\contentsline {subsubsection}{Deaktivierung von JNDI-Lookups}{14}{section*.12}%
+\contentsline {subsubsection}{Web Application Firewall (WAF) Regeln}{14}{Item.8}%
+\contentsline {subsection}{Permanente Lösungen}{15}{Item.8}%
+\contentsline {subsubsection}{Software-Updates}{15}{section*.13}%
+\contentsline {subsubsection}{Dependency-Management und Scanning}{15}{section*.13}%
+\contentsline {subsection}{Netzwerk- und Infrastrukturabsicherung}{16}{Item.11}%
+\contentsline {subsubsection}{Egress Filtering}{16}{section*.14}%
+\contentsline {subsubsection}{Network Segmentation}{16}{section*.14}%
+\contentsline {subsection}{Detection und Monitoring}{16}{section*.14}%
+\contentsline {subsubsection}{Log-basierte Erkennung}{16}{section*.15}%
+\contentsline {subsubsection}{Endpoint Detection and Response (EDR)}{16}{section*.15}%
+\contentsline {subsection}{Langfristige strategische Maßnahmen}{17}{section*.15}%
+\contentsline {subsubsection}{Secure Development Practices}{17}{section*.16}%
+\contentsline {subsubsection}{Dependency Management Policy}{17}{section*.16}%
+\contentsline {subsubsection}{Incident Response Preparedness}{17}{Item.15}%
+\contentsline {subsection}{Empfehlungen von Sicherheitsbehörden}{17}{Item.15}%
+\contentsline {section}{\numberline {3.6}Patch-Historie und Einordnung}{18}{section.3.6}%
+\contentsline {subsection}{Chronologie der Patches}{18}{section*.17}%
+\contentsline {subsubsection}{Log4j 2.15.0 (6. Dezember 2021)}{18}{section*.17}%
+\contentsline {subsubsection}{Log4j 2.16.0 (13. Dezember 2021)}{18}{section*.17}%
+\contentsline {subsubsection}{Log4j 2.17.0 (17. Dezember 2021)}{19}{section*.17}%
+\contentsline {subsubsection}{Log4j 2.17.1 und spätere Versionen (28. Dezember 2021+)}{19}{section*.17}%
+\contentsline {subsection}{Vergleich der CVE-Schwachstellen}{19}{section*.17}%
 \contentsline {subsection}{Strukturelle Probleme und Root Causes}{19}{table.3.3}%
-\contentsline {subsubsection}{Insecure by Default}{20}{section*.17}%
-\contentsline {subsubsection}{Unzureichende Input-Validierung}{20}{section*.17}%
-\contentsline {subsubsection}{Fehlende Security-Review-Prozesse}{20}{section*.17}%
-\contentsline {subsubsection}{Komplexität der Lookup-Mechanismen}{20}{section*.17}%
-\contentsline {subsubsection}{Rückwärtskompatibilität vs. Sicherheit}{20}{section*.17}%
-\contentsline {subsection}{Vergleich mit CVE-2021-45105}{20}{section*.17}%
-\contentsline {subsection}{Einordnung in den Kontext der Softwaresicherheit}{21}{section*.17}%
-\contentsline {subsection}{Langfristige Auswirkungen auf Log4j-Entwicklung}{21}{Item.14}%
-\contentsline {subsection}{Empfehlungen für die Praxis}{21}{Item.14}%
-\contentsline {chapter}{\chapternumberline {4}CVE-2021-45046}{22}{chapter.4}%
-\contentsline {section}{\numberline {4.1}Zusammenhang mit Log4Shell}{22}{section.4.1}%
-\contentsline {section}{\numberline {4.2}Technische Beschreibung}{22}{section.4.2}%
-\contentsline {section}{\numberline {4.3}Auswirkungen}{22}{section.4.3}%
-\contentsline {section}{\numberline {4.4}Fixes und Mitigation}{22}{section.4.4}%
-\contentsline {chapter}{\chapternumberline {5}CVE-2021-45105}{22}{chapter.5}%
-\contentsline {section}{\numberline {5.1}Zusammenhang mit Log4Shell}{22}{section.5.1}%
-\contentsline {section}{\numberline {5.2}Technische Beschreibung}{22}{section.5.2}%
-\contentsline {section}{\numberline {5.3}Auswirkungen}{22}{section.5.3}%
-\contentsline {section}{\numberline {5.4}Fixes und Mitigation}{22}{section.5.4}%
-\contentsline {chapter}{\chapternumberline {6}Verwandte Arbeiten}{22}{chapter.6}%
-\contentsline {chapter}{\chapternumberline {7}Fazit}{23}{chapter.7}%
-\contentsline {chapter}{Literatur}{23}{section*.19}%
+\contentsline {subsubsection}{Insecure by Default}{19}{section*.18}%
+\contentsline {subsubsection}{Unzureichende Input-Validierung}{19}{section*.18}%
+\contentsline {subsubsection}{Fehlende Security-Review-Prozesse}{21}{section*.18}%
+\contentsline {subsubsection}{Komplexität der Lookup-Mechanismen}{21}{section*.18}%
+\contentsline {subsubsection}{Rückwärtskompatibilität vs. Sicherheit}{21}{section*.18}%
+\contentsline {subsection}{Vergleich mit CVE-2021-45105}{21}{section*.18}%
+\contentsline {subsubsection}{Visualisierung der Rekursionsproblematik}{21}{section*.19}%
+\contentsline {subsection}{Einordnung in den Kontext der Softwaresicherheit}{22}{figure.3.6}%
+\contentsline {subsection}{Langfristige Auswirkungen auf Log4j-Entwicklung}{23}{Item.19}%
+\contentsline {subsection}{Empfehlungen für die Praxis}{23}{Item.19}%
+\contentsline {chapter}{\chapternumberline {4}CVE-2021-45046}{23}{chapter.4}%
+\contentsline {section}{\numberline {4.1}Zusammenhang mit Log4Shell}{23}{section.4.1}%
+\contentsline {section}{\numberline {4.2}Technische Beschreibung}{23}{section.4.2}%
+\contentsline {section}{\numberline {4.3}Auswirkungen}{24}{section.4.3}%
+\contentsline {section}{\numberline {4.4}Fixes und Mitigation}{24}{section.4.4}%
+\contentsline {chapter}{\chapternumberline {5}CVE-2021-45105}{24}{chapter.5}%
+\contentsline {section}{\numberline {5.1}Zusammenhang mit Log4Shell}{24}{section.5.1}%
+\contentsline {section}{\numberline {5.2}Technische Beschreibung}{24}{section.5.2}%
+\contentsline {section}{\numberline {5.3}Auswirkungen}{24}{section.5.3}%
+\contentsline {section}{\numberline {5.4}Fixes und Mitigation}{24}{section.5.4}%
+\contentsline {chapter}{\chapternumberline {6}Verwandte Arbeiten}{24}{chapter.6}%
+\contentsline {chapter}{\chapternumberline {7}Fazit}{24}{chapter.7}%
+\contentsline {chapter}{Literatur}{24}{section*.21}%

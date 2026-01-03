@@ -333,6 +333,68 @@
       \verb https://www.redhat.com/en/topics/security/what-is-ldap-authentication
       \endverb
     \endentry
+    \entry{govcert-log4shell}{online}{}{}
+      \name{author}{1}{}{%
+        {{hash=a373cd4d33fe6397a5a8aa667da9ed85}{%
+           family={{GovCERT.ch}},
+           familyi={G\bibinitperiod}}}%
+      }
+      \strng{namehash}{a373cd4d33fe6397a5a8aa667da9ed85}
+      \strng{fullhash}{a373cd4d33fe6397a5a8aa667da9ed85}
+      \strng{fullhashraw}{a373cd4d33fe6397a5a8aa667da9ed85}
+      \strng{bibnamehash}{a373cd4d33fe6397a5a8aa667da9ed85}
+      \strng{authorbibnamehash}{a373cd4d33fe6397a5a8aa667da9ed85}
+      \strng{authornamehash}{a373cd4d33fe6397a5a8aa667da9ed85}
+      \strng{authorfullhash}{a373cd4d33fe6397a5a8aa667da9ed85}
+      \strng{authorfullhashraw}{a373cd4d33fe6397a5a8aa667da9ed85}
+      \field{sortinit}{1}
+      \field{sortinithash}{4f6aaa89bab872aa0999fec09ff8e98a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{title}{Zero-Day Exploit Targeting Popular Java Library Log4j}
+      \field{urlday}{3}
+      \field{urlmonth}{1}
+      \field{urlyear}{2026}
+      \field{year}{2021}
+      \field{urldateera}{ce}
+      \verb{urlraw}
+      \verb https://www.govcert.ch/blog/zero-day-exploit-targeting-popular-java-library-log4j/
+      \endverb
+      \verb{url}
+      \verb https://www.govcert.ch/blog/zero-day-exploit-targeting-popular-java-library-log4j/
+      \endverb
+    \endentry
+    \entry{cloudflare-log4j-analysis}{online}{}{}
+      \name{author}{1}{}{%
+        {{hash=3f07179a07b2a7661e37a3fd0e652a07}{%
+           family={{Cloudflare}},
+           familyi={C\bibinitperiod}}}%
+      }
+      \strng{namehash}{3f07179a07b2a7661e37a3fd0e652a07}
+      \strng{fullhash}{3f07179a07b2a7661e37a3fd0e652a07}
+      \strng{fullhashraw}{3f07179a07b2a7661e37a3fd0e652a07}
+      \strng{bibnamehash}{3f07179a07b2a7661e37a3fd0e652a07}
+      \strng{authorbibnamehash}{3f07179a07b2a7661e37a3fd0e652a07}
+      \strng{authornamehash}{3f07179a07b2a7661e37a3fd0e652a07}
+      \strng{authorfullhash}{3f07179a07b2a7661e37a3fd0e652a07}
+      \strng{authorfullhashraw}{3f07179a07b2a7661e37a3fd0e652a07}
+      \field{sortinit}{1}
+      \field{sortinithash}{4f6aaa89bab872aa0999fec09ff8e98a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{title}{Inside the Log4j2 vulnerability (CVE-2021-44228)}
+      \field{urlday}{31}
+      \field{urlmonth}{12}
+      \field{urlyear}{2025}
+      \field{year}{2021}
+      \field{urldateera}{ce}
+      \verb{urlraw}
+      \verb https://blog.cloudflare.com/inside-the-log4j2-vulnerability-cve-2021-44228/
+      \endverb
+      \verb{url}
+      \verb https://blog.cloudflare.com/inside-the-log4j2-vulnerability-cve-2021-44228/
+      \endverb
+    \endentry
     \entry{nvd-cve-2021-44228}{online}{}{}
       \name{author}{1}{}{%
         {{hash=ef9cb61878e61d434507444346b29d1a}{%
@@ -348,8 +410,8 @@
       \strng{authorfullhash}{ef9cb61878e61d434507444346b29d1a}
       \strng{authorfullhashraw}{ef9cb61878e61d434507444346b29d1a}
       \field{extraname}{1}
-      \field{sortinit}{1}
-      \field{sortinithash}{4f6aaa89bab872aa0999fec09ff8e98a}
+      \field{sortinit}{2}
+      \field{sortinithash}{8b555b3791beccb63322c22f3320aa9a}
       \field{labelnamesource}{author}
       \field{labeltitlesource}{title}
       \field{title}{CVE-2021-44228 Detail}
@@ -412,8 +474,8 @@
       \strng{authornamehash}{608e88ac40ef488f4febf9bb1e22b0b8}
       \strng{authorfullhash}{608e88ac40ef488f4febf9bb1e22b0b8}
       \strng{authorfullhashraw}{608e88ac40ef488f4febf9bb1e22b0b8}
-      \field{sortinit}{2}
-      \field{sortinithash}{8b555b3791beccb63322c22f3320aa9a}
+      \field{sortinit}{3}
+      \field{sortinithash}{ad6fe7482ffbd7b9f99c9e8b5dccd3d7}
       \field{labelnamesource}{author}
       \field{labeltitlesource}{title}
       \field{title}{marshalsec -- Java Unmarshaller Security}
@@ -444,8 +506,8 @@
       \strng{authorfullhash}{97329f9723291d80bcb72f021cddf30c}
       \strng{authorfullhashraw}{97329f9723291d80bcb72f021cddf30c}
       \field{extraname}{1}
-      \field{sortinit}{2}
-      \field{sortinithash}{8b555b3791beccb63322c22f3320aa9a}
+      \field{sortinit}{3}
+      \field{sortinithash}{ad6fe7482ffbd7b9f99c9e8b5dccd3d7}
       \field{labelnamesource}{author}
       \field{labeltitlesource}{title}
       \field{title}{Known Exploited Vulnerabilities Catalog}
@@ -459,37 +521,6 @@
       \endverb
       \verb{url}
       \verb https://www.cisa.gov/known-exploited-vulnerabilities-catalog
-      \endverb
-    \endentry
-    \entry{cloudflare-log4j-analysis}{online}{}{}
-      \name{author}{1}{}{%
-        {{hash=3f07179a07b2a7661e37a3fd0e652a07}{%
-           family={{Cloudflare}},
-           familyi={C\bibinitperiod}}}%
-      }
-      \strng{namehash}{3f07179a07b2a7661e37a3fd0e652a07}
-      \strng{fullhash}{3f07179a07b2a7661e37a3fd0e652a07}
-      \strng{fullhashraw}{3f07179a07b2a7661e37a3fd0e652a07}
-      \strng{bibnamehash}{3f07179a07b2a7661e37a3fd0e652a07}
-      \strng{authorbibnamehash}{3f07179a07b2a7661e37a3fd0e652a07}
-      \strng{authornamehash}{3f07179a07b2a7661e37a3fd0e652a07}
-      \strng{authorfullhash}{3f07179a07b2a7661e37a3fd0e652a07}
-      \strng{authorfullhashraw}{3f07179a07b2a7661e37a3fd0e652a07}
-      \field{sortinit}{3}
-      \field{sortinithash}{ad6fe7482ffbd7b9f99c9e8b5dccd3d7}
-      \field{labelnamesource}{author}
-      \field{labeltitlesource}{title}
-      \field{title}{Inside the Log4j2 vulnerability (CVE-2021-44228)}
-      \field{urlday}{31}
-      \field{urlmonth}{12}
-      \field{urlyear}{2025}
-      \field{year}{2021}
-      \field{urldateera}{ce}
-      \verb{urlraw}
-      \verb https://blog.cloudflare.com/inside-the-log4j2-vulnerability-cve-2021-44228/
-      \endverb
-      \verb{url}
-      \verb https://blog.cloudflare.com/inside-the-log4j2-vulnerability-cve-2021-44228/
       \endverb
     \endentry
     \entry{sonatype-log4shell-timeline}{online}{}{}
@@ -599,8 +630,8 @@
       \strng{authornamehash}{4a68cd723c1aaed48311ebb623fc143d}
       \strng{authorfullhash}{4a68cd723c1aaed48311ebb623fc143d}
       \strng{authorfullhashraw}{4a68cd723c1aaed48311ebb623fc143d}
-      \field{sortinit}{3}
-      \field{sortinithash}{ad6fe7482ffbd7b9f99c9e8b5dccd3d7}
+      \field{sortinit}{4}
+      \field{sortinithash}{9381316451d1b9788675a07e972a12a7}
       \field{labelnamesource}{author}
       \field{labeltitlesource}{title}
       \field{title}{Suspected APT Actors Leverage Apache Log4j Vulnerability}
@@ -693,8 +724,8 @@
       \strng{authornamehash}{74798933f90c8c8a3dcac277d7c31e76}
       \strng{authorfullhash}{74798933f90c8c8a3dcac277d7c31e76}
       \strng{authorfullhashraw}{74798933f90c8c8a3dcac277d7c31e76}
-      \field{sortinit}{4}
-      \field{sortinithash}{9381316451d1b9788675a07e972a12a7}
+      \field{sortinit}{5}
+      \field{sortinithash}{20e9b4b0b173788c5dace24730f47d8c}
       \field{labelnamesource}{author}
       \field{labeltitlesource}{title}
       \field{title}{Rapid7's InsightVM \& Nexpose Coverage for Log4Shell}
@@ -788,8 +819,8 @@
       \strng{authornamehash}{276e65686b82585c1b6ae8c0d58dae9d}
       \strng{authorfullhash}{276e65686b82585c1b6ae8c0d58dae9d}
       \strng{authorfullhashraw}{276e65686b82585c1b6ae8c0d58dae9d}
-      \field{sortinit}{5}
-      \field{sortinithash}{20e9b4b0b173788c5dace24730f47d8c}
+      \field{sortinit}{6}
+      \field{sortinithash}{b33bc299efb3c36abec520a4c896a66d}
       \field{labelnamesource}{author}
       \field{labeltitlesource}{title}
       \field{title}{Log4Shell: Reconnaissance and Post Exploitation Network Detection}

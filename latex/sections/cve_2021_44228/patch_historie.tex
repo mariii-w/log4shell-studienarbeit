@@ -136,6 +136,86 @@ Zusätzlich zu den beiden RCE-Schwachstellen trat CVE-2021-45105 auf, eine DoS-V
 
 Diese Schwachstelle illustriert, dass selbst nach Beseitigung der RCE-Vektoren weitere Sicherheitsprobleme in der Lookup-Implementierung vorhanden waren.
 
+\subsubsection{Visualisierung der Rekursionsproblematik}
+
+Abbildung \ref{fig:recursion-vulnerability} veranschaulicht den Mechanismus der rekursiven Lookup-Auswertung, der zu CVE-2021-45105 führte. Das Diagramm zeigt, wie eine schädliche Pattern-Definition zu unbegrenzter Rekursion führen kann.
+
+\begin{figure}[htbp]
+\centering
+\begin{tikzpicture}[
+    node distance=1.2cm,
+    box/.style={rectangle, draw, fill=blue!10, text width=6cm, align=center, rounded corners, minimum height=1cm},
+    smallbox/.style={rectangle, draw, fill=red!10, text width=5cm, align=center, rounded corners, minimum height=0.8cm, font=\small},
+    stackbox/.style={rectangle, draw, fill=orange!20, text width=4.5cm, align=left, minimum height=0.7cm, font=\footnotesize},
+    arrow/.style={->, >=stealth, thick},
+    recursivearrow/.style={->, >=stealth, thick, red, dashed}
+]
+
+% Title area
+\node[box] (input) at (0,0) {
+    \textbf{Angreifer-Input}\\
+    \texttt{\$\{ctx:variable\}}
+};
+
+% Pattern definition
+\node[smallbox, below=of input] (pattern) {
+    \textbf{Thread Context Map}\\
+    \texttt{variable = "\$\{ctx:variable\}"}
+};
+
+% Recursion explanation
+\node[box, below=of pattern] (lookup) {
+    \textbf{Lookup-Prozess}\\
+    Log4j löst \texttt{\$\{ctx:variable\}} auf
+};
+
+% Recursive call
+\node[smallbox, below=of lookup] (recursive) {
+    \textbf{Rekursive Auflösung}\\
+    Findet \texttt{\$\{ctx:variable\}} erneut
+};
+
+% Stack overflow
+\node[box, below=of recursive, fill=red!30] (stackoverflow) {
+    \textbf{StackOverflowError}\\
+    Unendliche Rekursion $\rightarrow$ Absturz
+};
+
+% Stack visualization (on the right)
+\node[stackbox, right=3cm of lookup] (stack1) {Call Stack:\\1. \texttt{lookup("ctx:variable")}};
+\node[stackbox, below=0.1cm of stack1] (stack2) {2. \texttt{lookup("ctx:variable")}};
+\node[stackbox, below=0.1cm of stack2] (stack3) {3. \texttt{lookup("ctx:variable")}};
+\node[stackbox, below=0.1cm of stack3] (stack4) {4. \texttt{lookup("ctx:variable")}};
+\node[below=0.05cm of stack4, font=\footnotesize] (stackdots) {\vdots};
+\node[stackbox, below=0.05cm of stackdots, fill=red!40] (stackn) {n. StackOverflowError!};
+
+% Arrows
+\draw[arrow] (input) -- (pattern);
+\draw[arrow] (pattern) -- (lookup);
+\draw[arrow] (lookup) -- (recursive);
+\draw[arrow] (recursive) -- (stackoverflow);
+
+% Recursive loop arrow
+\draw[recursivearrow] (recursive.east) -- ++(1.5,0) |- (lookup.east) node[midway, right, font=\footnotesize, text=red] {Endlosschleife};
+
+% Arrow to stack
+\draw[arrow, blue] (lookup.east) -- (stack1.west) node[midway, above, font=\tiny] {Stack wächst};
+
+% Box around the stack
+\node[draw, dashed, fit=(stack1)(stack2)(stack3)(stack4)(stackdots)(stackn), inner sep=0.3cm, label=above:\textbf{Java Call Stack}] (stackframe) {};
+
+% Annotation
+\node[below=0.5cm of stackoverflow, text width=10cm, align=center, font=\small, text=gray] {
+    \textit{Ohne Rekursionslimit wird der Call Stack überlaufen, da jeder Lookup erneut dieselbe Variable referenziert.}
+};
+
+\end{tikzpicture}
+\caption{Mechanismus der rekursiven Lookup-Schwachstelle (CVE-2021-45105). Eine zirkuläre Referenz im Thread Context führt zu unbegrenzter Rekursion und letztendlich zum Absturz der Anwendung durch StackOverflowError.}
+\label{fig:recursion-vulnerability}
+\end{figure}
+
+Der Angriff nutzt die Tatsache aus, dass Log4j in Versionen vor 2.17.0 keine Obergrenze für die Auflösungstiefe verschachtelter Lookups implementierte. Ein Angreifer konnte durch Manipulation des Thread Context oder anderer Lookup-Quellen eine selbstreferenzierende Struktur erzeugen, die Log4j in eine Endlosschleife zwang. Im Gegensatz zu den RCE-Schwachstellen CVE-2021-44228 und CVE-2021-45046 führte diese Vulnerabilität nicht zur Code-Ausführung, verursachte aber einen zuverlässigen Denial-of-Service durch Absturz der betroffenen Java-Anwendung.
+
 \subsection{Einordnung in den Kontext der Softwaresicherheit}
 
 Log4Shell stellt einen Wendepunkt in der Wahrnehmung von Supply-Chain-Sicherheit dar:
