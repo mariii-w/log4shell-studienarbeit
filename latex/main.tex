@@ -48,18 +48,23 @@ Diese Arbeit analysiert die technische Funktionsweise der Schwachstellen, ihre U
 %% Acronyms
 \section*{Abkürzungsverzeichnis}
 \begin{acronym}[CVSS]
-  \acro{JVM}{Java Virtual Machine}
-  \acro{CVSS}{Common Vulnerability Scoring System}
-  \acro{CVE}{Common Vulnerabilities and Exposures}
-  \acro{RCE}{Remote Code Execution}
-  \acro{DoS}{Denial of Service}
-  \acro{JNDI}{Java Naming and Directory Interface}
-  \acro{LDAP}{Lightweight Directory Access Protocol}
-  \acro{XSS}{Cross-Site Scripting}
+  \acro{API}{Application Programming Interface}
   \acro{BSI}{Bundesamt für Sicherheit in der Informationstechnik}
   \acro{CISA}{Cybersecurity and Infrastructure Security Agency}
+  \acro{CVE}{Common Vulnerabilities and Exposures}
+  \acro{CVSS}{Common Vulnerability Scoring System}
+  \acro{DoS}{Denial of Service}
+  \acro{HTTP}{Hypertext Transfer Protocol}
+  \acro{JNDI}{Java Naming and Directory Interface}
+  \acro{JVM}{Java Virtual Machine}
+  \acro{LDAP}{Lightweight Directory Access Protocol}
+  \acro{MDC}{Mapped Diagnostic Context}
+  \acro{RCE}{Remote Code Execution}
+  \acro{RASP}{Runtime Application Self-Protection}
+  \acro{WAF}{Web Application Firewall}
+  \acro{XML}{Extensible Markup Language}
+  \acro{XSS}{Cross-Site Scripting}
 \end{acronym}
-
 \mainmatter % Arabic numerals for chapters
 
 %% Chapters
@@ -71,17 +76,7 @@ Diese Arbeit analysiert die technische Funktionsweise der Schwachstellen, ihre U
 \chapter{CVE-2021-45046}
 \label{sec:45046}
 
-\section{Zusammenhang mit Log4Shell}
-Wie diese Schwachstelle aus CVE-2021-44228 entstanden ist bzw. darauf aufbaut.
-
-\section{Technische Beschreibung}
-Fehlerhafte Fixes, DoS / RCE Potenzial.
-
-\section{Auswirkungen}
-Mögliche Folgen für Systeme und Dienste.
-
-\section{Fixes und Mitigation}
-Updates, Whitelists, Versionshinweise.
+\input{sections/cve-2021-45046/hauptdatei}
 
 \chapter{CVE-2021-45105}
 \label{sec:45105}
