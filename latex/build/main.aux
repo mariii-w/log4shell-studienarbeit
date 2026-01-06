@@ -205,21 +205,45 @@
 \@writefile{toc}{\contentsline {subsection}{\numberline {4.3.1}Auswirkungen}{16}{subsection.4.3.1}\protected@file@percent }
 \@writefile{toc}{\contentsline {subsection}{\numberline {4.3.2}Der Fix in Version 2.16.0}{16}{subsection.4.3.2}\protected@file@percent }
 \@writefile{toc}{\contentsline {subsection}{\numberline {4.3.3}Mitigation}{16}{subsection.4.3.3}\protected@file@percent }
-\abx@aux@cite{0}{doll2025unraveling}
-\abx@aux@segm{0}{0}{doll2025unraveling}
+\abx@aux@cite{0}{nvd-cve-2021-45105}
+\abx@aux@segm{0}{0}{nvd-cve-2021-45105}
+\abx@aux@cite{0}{apache-log4j-security}
+\abx@aux@segm{0}{0}{apache-log4j-security}
 \@writefile{toc}{\contentsline {chapter}{\chapternumberline {5}CVE-2021-45105}{17}{chapter.5}\protected@file@percent }
 \newlabel{sec:45105}{{5}{17}{CVE-2021-45105}{chapter.5}{}}
 \@writefile{toc}{\contentsline {section}{\numberline {5.1}Zusammenhang mit Log4Shell}{17}{section.5.1}\protected@file@percent }
+\@writefile{toc}{\contentsline {subsection}{\numberline {5.1.1}Entstehung aus der Patch-Kaskade}{17}{subsection.5.1.1}\protected@file@percent }
+\@writefile{toc}{\contentsline {subsection}{\numberline {5.1.2}Von RCE zu DoS}{17}{subsection.5.1.2}\protected@file@percent }
 \@writefile{toc}{\contentsline {section}{\numberline {5.2}Technische Beschreibung}{17}{section.5.2}\protected@file@percent }
-\@writefile{toc}{\contentsline {section}{\numberline {5.3}Auswirkungen}{17}{section.5.3}\protected@file@percent }
-\@writefile{toc}{\contentsline {section}{\numberline {5.4}Fixes und Mitigation}{17}{section.5.4}\protected@file@percent }
-\@writefile{toc}{\contentsline {chapter}{\chapternumberline {6}Verwandte Arbeiten}{17}{chapter.6}\protected@file@percent }
-\newlabel{ch:verwandte-arbeiten}{{6}{17}{Verwandte Arbeiten}{chapter.6}{}}
-\@writefile{toc}{\contentsline {chapter}{\chapternumberline {7}Fazit}{18}{chapter.7}\protected@file@percent }
-\@writefile{toc}{\contentsline {chapter}{Literatur}{18}{section*.9}\protected@file@percent }
-\memsetcounter{lastsheet}{26}
-\memsetcounter{lastpage}{19}
-\abx@aux@read@bbl@mdfivesum{108F9FB1368C8F901FF1EA9E5AD7BB98}
+\@writefile{toc}{\contentsline {subsection}{\numberline {5.2.1}Rekursive Lookup-Auswertung}{17}{subsection.5.2.1}\protected@file@percent }
+\@writefile{toc}{\contentsline {subsection}{\numberline {5.2.2}Der Angriffsmechanismus}{17}{subsection.5.2.2}\protected@file@percent }
+\abx@aux@cite{0}{apache-log4j-security}
+\abx@aux@segm{0}{0}{apache-log4j-security}
+\abx@aux@cite{0}{nvd-cve-2021-45105}
+\abx@aux@segm{0}{0}{nvd-cve-2021-45105}
+\@writefile{lol}{\contentsline {lstlisting}{\numberline {5.1}Angriffsszenario für CVE-2021-45105}{18}{lstlisting.5.1}\protected@file@percent }
+\@writefile{toc}{\contentsline {subsection}{\numberline {5.2.3}Technische Details}{18}{subsection.5.2.3}\protected@file@percent }
+\@writefile{toc}{\contentsline {section}{\numberline {5.3}Auswirkungen}{18}{section.5.3}\protected@file@percent }
+\@writefile{toc}{\contentsline {subsection}{\numberline {5.3.1}Bedrohungsszenario}{18}{subsection.5.3.1}\protected@file@percent }
+\@writefile{toc}{\contentsline {subsection}{\numberline {5.3.2}Angriffsvoraussetzungen}{18}{subsection.5.3.2}\protected@file@percent }
+\abx@aux@cite{0}{apache-log4j-security}
+\abx@aux@segm{0}{0}{apache-log4j-security}
+\@writefile{toc}{\contentsline {subsection}{\numberline {5.3.3}Auswirkungen auf Produktivsysteme}{19}{subsection.5.3.3}\protected@file@percent }
+\@writefile{toc}{\contentsline {section}{\numberline {5.4}Fixes und Mitigation}{19}{section.5.4}\protected@file@percent }
+\@writefile{toc}{\contentsline {subsection}{\numberline {5.4.1}Log4j 2.17.0 – Behebung der DoS-Schwachstelle}{19}{subsection.5.4.1}\protected@file@percent }
+\@writefile{toc}{\contentsline {subsubsection}{\numberline {5.4.1.1}Technische Implementierung}{19}{subsubsection.5.4.1.1}\protected@file@percent }
+\@writefile{toc}{\contentsline {subsubsection}{\numberline {5.4.1.2}Zusätzliche Sicherheitshärtungen}{19}{subsubsection.5.4.1.2}\protected@file@percent }
+\abx@aux@cite{0}{doll2025unraveling}
+\abx@aux@segm{0}{0}{doll2025unraveling}
+\@writefile{toc}{\contentsline {subsection}{\numberline {5.4.2}Migration und Best Practices}{20}{subsection.5.4.2}\protected@file@percent }
+\@writefile{toc}{\contentsline {subsection}{\numberline {5.4.3}Workarounds für ältere Versionen}{20}{subsection.5.4.3}\protected@file@percent }
+\@writefile{toc}{\contentsline {chapter}{\chapternumberline {6}Verwandte Arbeiten}{20}{chapter.6}\protected@file@percent }
+\newlabel{ch:verwandte-arbeiten}{{6}{20}{Verwandte Arbeiten}{chapter.6}{}}
+\@writefile{toc}{\contentsline {chapter}{\chapternumberline {7}Fazit}{21}{chapter.7}\protected@file@percent }
+\@writefile{toc}{\contentsline {chapter}{Literatur}{21}{section*.9}\protected@file@percent }
+\memsetcounter{lastsheet}{29}
+\memsetcounter{lastpage}{22}
+\abx@aux@read@bbl@mdfivesum{95A65180381782B7F12F36EF895BA6EC}
 \abx@aux@defaultrefcontext{0}{lunasec-2021-log4shell}{none/global//global/global/global}
 \abx@aux@defaultrefcontext{0}{bsi-log4shell-warning}{none/global//global/global/global}
 \abx@aux@defaultrefcontext{0}{unit42-log4j-timeline}{none/global//global/global/global}
@@ -239,5 +263,6 @@
 \abx@aux@defaultrefcontext{0}{rapid7-log4shell}{none/global//global/global/global}
 \abx@aux@defaultrefcontext{0}{mend-log4j-45046}{none/global//global/global/global}
 \abx@aux@defaultrefcontext{0}{apache-cve-2021-45046}{none/global//global/global/global}
+\abx@aux@defaultrefcontext{0}{nvd-cve-2021-45105}{none/global//global/global/global}
 \abx@aux@defaultrefcontext{0}{doll2025unraveling}{none/global//global/global/global}
-\gdef \@abspage@last{26}
+\gdef \@abspage@last{29}
