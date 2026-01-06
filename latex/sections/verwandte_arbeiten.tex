@@ -1,0 +1,10 @@
+\chapter{Verwandte Arbeiten}
+\label{ch:verwandte-arbeiten}
+
+Unmittelbar nach Bekanntwerden der Sicherheitslücke folgten wissenschaftliche Analysen von Log4Shell. Diese Arbeit untersuchte insbesondere die Publikation von Doll et al., die als wichtigste technische Referenz diente.
+
+In \textit{Unraveling Log4Shell: Analyzing the Impact and Response to the Log4j Vulnerability} liefern Doll et al. eine umfassende Analyse des Log4Shell-Problems \cite{doll2025unraveling}. Die Autoren gliedern den Angriff in drei Phasen: initiale Ausnutzung (JNDI-Injection), Remote-Code-Ausführung (Einrichtung eines Footholds) und Aktionen gegen das Ziel (Malware-Installation, Ransomware). Ihre Arbeit dokumentiert die Patch-Historie und analysiert die Schwächen der ersten Korrekturen, insbesondere CVE-2021-45046 (Kontextabfragen in nicht standardmäßigen Musterlayouts) und CVE-2021-45105 (Denial-of-Service aufgrund fehlender Rekursionserkennung). Die Autoren behandeln auch Ausweichtechniken wie die Verschleierung mithilfe von Log4j-eigenen Funktionen (\texttt{lower}, \texttt{upper}) zur Umgehung von Firewall-Regeln sowie verschiedene Abwehrstrategien, darunter das Entfernen von \texttt{JndiLookup.class} und die Implementierung netzwerkbasierter Schutzmaßnahmen.
+
+Diese Arbeit diente als technische Referenz zum Verständnis der Schwachstellenkette und zur Entwicklung der Proof-of-Concept-Implementierungen in den Kapiteln 3, 4 und 5. Die von Doll et al. beschriebenen Angriffsphasen entsprechen der in Kapitel 3 dargestellten Exploit-Kette, während die dokumentierten Abwehrstrategien die Grundlage für die Kapitel zu den Gegenmaßnahmen bildeten.
+
+Im Gegensatz zu dieser umfassenderen Übersicht bietet diese Arbeit reproduzierbare technische Demonstrationen aller drei CVEs, ergänzt durch didaktische Erläuterungen.

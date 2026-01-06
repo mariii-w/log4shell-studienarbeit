@@ -69,18 +69,19 @@
 
 \setlength{\parskip}{1em}   
 \setlength{\parindent}{0pt} 
-\setcounter{secnumdepth}{3}
-\setcounter{tocdepth}{3}
+\setsecnumdepth{subsubsection}  
+\settocdepth{subsection}        
+\maxsecnumdepth{subsubsection} 
 
 \renewcommand{\lstlistlistingname}{Auflistungsverzeichnis}
 
 \makeatletter
-\newcommand{\lstlistoflistingsnotoc}{
-  \cleardoublepage
-  \thispagestyle{plain}
+\newcommand{\listoflistingscustom}{%
+  \chapter*{\lstlistlistingname}%
   \begingroup
   \let\addcontentsline\@gobbletwo
-  \lstlistoflistings
+  \setlength{\parskip}{0pt}%  
+  \@starttoc{lol}%
   \endgroup
 }
 \makeatother

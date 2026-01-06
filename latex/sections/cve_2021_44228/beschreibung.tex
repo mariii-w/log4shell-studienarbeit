@@ -1,6 +1,5 @@
 \section{Beschreibung der Schwachstelle}
-
-Die Schwachstelle CVE-2021-44228, bekannt unter dem Namen Log4Shell, betrifft das Java-Logging-Framework Apache Log4j in der Version 2.x und ermöglicht unter bestimmten Bedingungen eine Remote Code Execution (RCE). Besonders kritisch ist dabei, dass bereits das Protokollieren speziell präparierter Zeichenketten ausreichen kann, um die Schwachstelle auszulösen, ohne dass eine Authentifizierung erforderlich ist \cite{nvd-cve-2021-44228}.
+Ein Sicherheitsproblem mit der Bezeichnung CVE-2021-44228, oft Log4Shell genannt, trifft Apache Log4j 2.x, ein Framework für Logging in Java. Unter gewissen Umständen lässt es entfernte Ausführung von Code zu. Was besonders alarmiert: Schon das Aufzeichnen manipulierter Texteingaben reicht aus, um den Fehler nutzbar zu machen. Dabei spielt es keine Rolle, ob jemand vorher angemeldet war oder nicht \cite{nvd-cve-2021-44228}.
 
 \begin{figure}[h]
 \centering
@@ -9,9 +8,9 @@ Die Schwachstelle CVE-2021-44228, bekannt unter dem Namen Log4Shell, betrifft da
 \label{fig:log4shell-logo}
 \end{figure}
 
-Log4j wird in einer Vielzahl serverseitiger Anwendungen eingesetzt und verarbeitet häufig direkt oder indirekt Benutzereingaben. Angreifer können manipulierte Payloads über unterschiedliche Eingabekanäle wie HTTP-Header, URL-Parameter oder Formularfelder einschleusen, die anschließend vom Logging-Framework verarbeitet werden. Durch die integrierte Auswertung bestimmter Platzhalter innerhalb von Log-Nachrichten kann dies zu unerwarteten externen Netzwerkverbindungen führen \cite{lunasec-2021-log4shell}.
+Obwohl Log4j oft im Hintergrund läuft, steckt es in zahlreichen serverbasierten Programmen. Dort verarbeitet das Framework regelmäßig Daten, die Nutzer eingeben, manchmal auch ohne direkte Absicht. Über Wege wie Header bei Webanfragen, Teile der Adresse oder Felder in Onlineformularen gelangen solche Inhalte hinein. Sobald das Framework diese Einträge aufzeichnet, spielen bestimmte Platzhalter eine Rolle. Ihre interne Verarbeitung öffnet unter Umständen Türen zu fremden Servern, was die Grundlage für Angriffe bildet \cite{lunasec-2021-log4shell}.
 
-Aufgrund der hohen Verbreitung von Log4j hatte Log4Shell weitreichende Auswirkungen auf Unternehmenssoftware, Cloud-Dienste und Produkte kritischer Infrastrukturen. Sicherheitsanalysen zeigten, dass unmittelbar nach Bekanntwerden der Schwachstelle eine große Anzahl von Anwendungen verwundbar war und viele Systeme auch Monate später noch nicht vollständig abgesichert waren. Nationale Sicherheitsbehörden stuften die Schwachstelle daher als äußerst kritisch ein \cite{bsi-log4shell-warning}.
+Aufgrund der weiten Verbreitung von Log4j sorgte die Schwachstelle für Probleme bei vielen Firmenanwendungen, Online-Diensten und wichtigen technischen Systemen. Schon kurz nach der Meldung über die Lücke stellte sich heraus: Unzählige Programme ließen sich angreifen. Sogar Monate danach blieben zahlreiche Installationen unsicher. Deshalb warnten staatliche Sicherheitsbehörden vor erheblichen Risiken \cite{bsi-log4shell-warning}.
 
 \begin{figure}[h]
 \centering

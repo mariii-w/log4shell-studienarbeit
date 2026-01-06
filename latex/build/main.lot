@@ -1,5 +1,4 @@
 \babel@toc {ngerman}{}\relax 
 \contentsline {table}{\numberline {1}{\ignorespaces Überblick über die in dieser Arbeit behandelten Log4j-Schwachstellen.}}{1}{table.1.1}%
 \contentsline {table}{\numberline {2}{\ignorespaces Häufige Einstiegspunkte für Log4Shell-Angriffe}}{7}{table.3.2}%
-\contentsline {table}{\numberline {3}{\ignorespaces Detaillierter Vergleich zwischen CVE-2021-44228 und CVE-2021-45046}}{19}{table.3.3}%
-\contentsline {table}{\numberline {4}{\ignorespaces Vergleich CVE-2021-44228 und CVE-2021-45046}}{24}{table.4.4}%
+\contentsline {table}{\numberline {3}{\ignorespaces Vergleich CVE-2021-44228 und CVE-2021-45046}}{15}{table.4.3}%
