@@ -393,7 +393,14 @@ INPUT build/main.bbl
 INPUT build/main.bbl
 INPUT build/main.bbl
 INPUT build/main.bbl
+INPUT ./figures/Logo_Hochschule_Hof.svg.png
+INPUT ./figures/Logo_Hochschule_Hof.svg.png
+INPUT ./figures/Logo_Hochschule_Hof.svg.png
+INPUT ./figures/Logo_Hochschule_Hof.svg.png
+INPUT ./figures/Logo_Hochschule_Hof.svg.png
 INPUT c:/texlive/2025/texmf-dist/fonts/tfm/public/lm/rm-lmr17.tfm
+INPUT c:/texlive/2025/texmf-dist/fonts/tfm/public/lm/rm-lmbx12.tfm
+INPUT c:/texlive/2025/texmf-dist/fonts/tfm/public/lm/rm-lmbx12.tfm
 INPUT c:/texlive/2025/texmf-dist/fonts/tfm/public/lm/rm-lmr12.tfm
 INPUT c:/texlive/2025/texmf-dist/fonts/tfm/public/lm/rm-lmr8.tfm
 INPUT c:/texlive/2025/texmf-dist/fonts/tfm/public/lm/rm-lmr6.tfm
@@ -425,6 +432,11 @@ INPUT c:/texlive/2025/texmf-dist/tex/latex/amsfonts/umsb.fd
 INPUT c:/texlive/2025/texmf-dist/fonts/tfm/public/amsfonts/symbols/msbm10.tfm
 INPUT c:/texlive/2025/texmf-dist/fonts/tfm/public/amsfonts/symbols/msbm10.tfm
 INPUT c:/texlive/2025/texmf-dist/fonts/tfm/public/amsfonts/symbols/msbm7.tfm
+INPUT ./sections/zusammenfassung.tex
+INPUT ./sections/zusammenfassung.tex
+INPUT ./sections/zusammenfassung.tex
+INPUT ./sections/zusammenfassung.tex
+INPUT sections/zusammenfassung.tex
 INPUT c:/texlive/2025/texmf-dist/fonts/tfm/public/lm/rm-lmbx10.tfm
 INPUT c:/texlive/2025/texmf-var/fonts/map/pdftex/updmap/pdftex.map
 INPUT c:/texlive/2025/texmf-dist/fonts/enc/dvips/lm/lm-rm.enc
@@ -493,7 +505,6 @@ INPUT ./sections/cve_2021_44228/ursache_funktionsweise.tex
 INPUT ./sections/cve_2021_44228/ursache_funktionsweise.tex
 INPUT ./sections/cve_2021_44228/ursache_funktionsweise.tex
 INPUT sections/cve_2021_44228/ursache_funktionsweise.tex
-INPUT c:/texlive/2025/texmf-dist/fonts/tfm/public/lm/rm-lmbx12.tfm
 INPUT c:/texlive/2025/texmf-dist/tex/latex/listings/lstlang1.sty
 INPUT c:/texlive/2025/texmf-dist/tex/latex/listings/lstlang1.sty
 INPUT c:/texlive/2025/texmf-dist/tex/latex/listings/lstlang1.sty
@@ -618,7 +629,6 @@ INPUT c:/texlive/2025/texmf-dist/fonts/type1/public/lm/lmmi10.pfb
 INPUT c:/texlive/2025/texmf-dist/fonts/type1/public/lm/lmmi9.pfb
 INPUT c:/texlive/2025/texmf-dist/fonts/type1/public/lm/lmr10.pfb
 INPUT c:/texlive/2025/texmf-dist/fonts/type1/public/lm/lmr12.pfb
-INPUT c:/texlive/2025/texmf-dist/fonts/type1/public/lm/lmr17.pfb
 INPUT c:/texlive/2025/texmf-dist/fonts/type1/public/lm/lmr7.pfb
 INPUT c:/texlive/2025/texmf-dist/fonts/type1/public/lm/lmr9.pfb
 INPUT c:/texlive/2025/texmf-dist/fonts/type1/public/lm/lmri10.pfb

@@ -1,21 +1,21 @@
 # Fdb version 4
-["biber build/main"] 1767647587.82559 "build/main.bcf" "build/main.bbl" "build/main" 1767647837.45262 0
+["biber build/main"] 1767696545.87308 "build/main.bcf" "build/main.bbl" "build/main" 1767705541.40352 0
   "bibliography/references.bib" 1767647584 8406 f810d65b0eb915f37389bb4737a8bd0b ""
-  "build/main.bcf" 1767647836 113247 d8e5224dea3177afce0ec4df43c5a69b "pdflatex"
+  "build/main.bcf" 1767705540 113247 d8e5224dea3177afce0ec4df43c5a69b "pdflatex"
   (generated)
   "build/main.bbl"
   "build/main.blg"
   (rewritten before read)
-["pdflatex"] 1767647833.45051 "c:/Users/Apeseggs/Desktop/University Hof/University-6th Semester/Angewandte IT-Sicherheit/project/latex/main.tex" "build/main.pdf" "main" 1767647837.454 0
-  "build/main.aux" 1767647836 24760 c1c880b3229a0f6d8099e31b7f3f3262 "pdflatex"
-  "build/main.bbl" 1767647590 37998 95380b8092b6f54ed2f61e02ff97b203 "biber build/main"
-  "build/main.lof" 1767647836 1003 0781962b70c86240905dc69906f34f0e "pdflatex"
-  "build/main.lol" 1767647836 846 30783a18f449dff8a67d7836da3e405f "pdflatex"
-  "build/main.lot" 1767647836 540 a3a0e4afc26474c3db4d428bb0b529e1 "pdflatex"
-  "build/main.out" 1767647836 15533 3e1ec6fcfa603bf2d8ec32360c05e1e7 "pdflatex"
-  "build/main.run.xml" 1767647836 2348 fa7835c928fbb3fad0c0d5e911b14b84 "pdflatex"
-  "build/main.toc" 1767647836 6286 412ec9bec3766034075d83ec31488e85 "pdflatex"
-  "c:/Users/Apeseggs/Desktop/University Hof/University-6th Semester/Angewandte IT-Sicherheit/project/latex/main.tex" 1767645456 4446 4f82fa41e96ef4f887d1cc66a2a55211 ""
+["pdflatex"] 1767705537.14288 "c:/Users/Apeseggs/Desktop/University Hof/University-6th Semester/Angewandte IT-Sicherheit/project/latex/main.tex" "build/main.pdf" "main" 1767705541.40486 0
+  "build/main.aux" 1767705540 24760 c1c880b3229a0f6d8099e31b7f3f3262 "pdflatex"
+  "build/main.bbl" 1767696548 37998 95380b8092b6f54ed2f61e02ff97b203 "biber build/main"
+  "build/main.lof" 1767705540 1003 0781962b70c86240905dc69906f34f0e "pdflatex"
+  "build/main.lol" 1767705540 846 30783a18f449dff8a67d7836da3e405f "pdflatex"
+  "build/main.lot" 1767705540 540 a3a0e4afc26474c3db4d428bb0b529e1 "pdflatex"
+  "build/main.out" 1767705540 15533 3e1ec6fcfa603bf2d8ec32360c05e1e7 "pdflatex"
+  "build/main.run.xml" 1767705540 2348 fa7835c928fbb3fad0c0d5e911b14b84 "pdflatex"
+  "build/main.toc" 1767705540 6286 412ec9bec3766034075d83ec31488e85 "pdflatex"
+  "c:/Users/Apeseggs/Desktop/University Hof/University-6th Semester/Angewandte IT-Sicherheit/project/latex/main.tex" 1767696619 3219 472a316e97d4c25ae1e781cdd521ce94 ""
   "c:/texlive/2025/texmf-dist/fonts/enc/dvips/lm/lm-mathit.enc" 1760703099 2405 5dcf2c1b967ee25cc46c58cd52244aed ""
   "c:/texlive/2025/texmf-dist/fonts/enc/dvips/lm/lm-mathsy.enc" 1760703099 2840 216e6e45ad352e2456e1149f28885bee ""
   "c:/texlive/2025/texmf-dist/fonts/enc/dvips/lm/lm-rm.enc" 1760703099 2327 9d6df24f9c4f7368395224341a95523a ""
@@ -74,7 +74,6 @@
   "c:/texlive/2025/texmf-dist/fonts/type1/public/lm/lmmi9.pfb" 1760703100 30698 e53a423459271d6c5cdd91f7559396af ""
   "c:/texlive/2025/texmf-dist/fonts/type1/public/lm/lmr10.pfb" 1760703100 119235 05e5c8d6d60439433e50047898c2c0e0 ""
   "c:/texlive/2025/texmf-dist/fonts/type1/public/lm/lmr12.pfb" 1760703100 113634 9384aebdf26f9881e046a4b5574566db ""
-  "c:/texlive/2025/texmf-dist/fonts/type1/public/lm/lmr17.pfb" 1760703100 119752 1bd8d06e4079df624bf59ce3ad7c9aa6 ""
   "c:/texlive/2025/texmf-dist/fonts/type1/public/lm/lmr7.pfb" 1760703100 121145 00b210fbe9efd7ce850c04e64670de9a ""
   "c:/texlive/2025/texmf-dist/fonts/type1/public/lm/lmr9.pfb" 1760703100 121065 ba8daf2228d9e511988917831f1e22e9 ""
   "c:/texlive/2025/texmf-dist/fonts/type1/public/lm/lmri10.pfb" 1760703100 112593 fda2373ba4420af33949610de4c28fe8 ""
@@ -283,8 +282,9 @@
   "figures/JNDI-architecture.png" 1766086015 12019 39085a8c3679e54d439ccee0d644ee87 ""
   "figures/Log4Shell_logo.png" 1766083015 116738 dd1a272f081e12dc453b869b02b6433d ""
   "figures/Log4j-Timeline-1.png" 1764256411 148407 aa28619180f40812022c897985d38515 ""
+  "figures/Logo_Hochschule_Hof.svg.png" 1767696255 25998 ae8d2556055b1165c8bbb2ff9b47f4c9 ""
   "figures/log4shell_attack_flow.pdf" 1766082331 62332 f6671f160a207c3d82dae938adb8f13b ""
-  "main.tex" 1767645456 4446 4f82fa41e96ef4f887d1cc66a2a55211 ""
+  "main.tex" 1767696619 3219 472a316e97d4c25ae1e781cdd521ce94 ""
   "preamble.tex" 1767639229 2820 c5cf92e0311dc07c09fb4015f244aeb5 ""
   "sections/cve-2021-45046/auswirkungen_und_mitigation.tex" 1767647332 1839 0f05733be4f7544c11e712e4c5ff7fd1 ""
   "sections/cve-2021-45046/hauptdatei.tex" 1767647828 322 c4754bfa61ecca22ea235ae74550dbf1 ""
@@ -299,6 +299,7 @@
   "sections/cve_2021_44228/ursache_funktionsweise.tex" 1767639229 5902 7bafdff4283a34b31840c6074d3cf13f ""
   "sections/einleitung.tex" 1766135914 3571 e622ce270934ca983fe17ac1948e6fa4 ""
   "sections/hintergrund.tex" 1767639229 5334 c9d09822633969fa7cd04783238e3346 ""
+  "sections/zusammenfassung.tex" 1767705536 1547 ff7432b08b86b6a38a8f500d3cfe432c ""
   (generated)
   "build/main.aux"
   "build/main.bcf"
