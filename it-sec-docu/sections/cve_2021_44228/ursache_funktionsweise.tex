@@ -10,20 +10,15 @@ Die kritische Eigenschaft von Log4j liegt jedoch darin, dass das Framework jeden
 
 Genau diese automatische Verarbeitung macht Log4j anfällig für Angriffe. Wenn Angreifer kontrollieren können, welche Inhalte protokolliert werden – etwa über HTTP-Header oder URL-Parameter – lassen sich gezielt Lookup-Ausdrücke einschleusen. Das Logging-Framework interpretiert diese Ausdrücke als legitime Anweisungen und verarbeitet sie bereits während der Protokollierung. Dadurch verschwimmt die Grenze zwischen passivem Logging und aktiver Ausführung von Funktionalität.
 
-\begin{lstlisting}[language=Java, caption={Beispiel: Standard-Logging mit Apache Log4j}, label={lst:log4j-basic}, breaklines=true, breakatwhitespace=true, float=t]
-import org.apache.logging.log4j.LogManager;
-import org.apache.logging.log4j.Logger;
+\lstinputlisting[
+    language=Java,
+    caption={Beispiel: Standard-Logging mit Apache Log4j},
+    label={lst:log4j-basic},
+    breaklines=true,
+    breakatwhitespace=true,
+    float=t
+]{../listings/log4j_basic.tex}
 
-public class ExampleService {
-
-    private static final Logger logger =
-        LogManager.getLogger(ExampleService.class);
-
-    public void processRequest(String username) {
-        logger.info("Processing request for user {}", username);
-    }
-}
-\end{lstlisting}
 
 \subsection{JNDI-Architektur und unterstützte Protokolle}
 

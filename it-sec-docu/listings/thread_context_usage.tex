@@ -1,0 +1,10 @@
+@GetMapping("/checkout")
+public String checkout(String userId, String orderId) {
+    ThreadContext.put("userId", userId);
+    ThreadContext.put("orderId", orderId);
+    logger.info("Starting checkout");
+    processPayment();
+    logger.info("Payment completed");
+    ThreadContext.clearAll();
+    return "Success";
+}

@@ -1,0 +1,7 @@
+@GetMapping("/log")
+public String logInput(String input) {
+    ThreadContext.put("userId", input);
+    logger.info("User activity logged");
+    ThreadContext.clearAll();
+    return "Logged user activity";
+}

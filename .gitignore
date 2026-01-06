@@ -1,0 +1,32 @@
+# LaTeX temporary files
+*.aux
+*.log
+*.bbl
+*.bcf
+*.blg
+*.out
+*.toc
+*.lol
+*.synctex.gz
+*.fdb_latexmk
+*.fls
+*.nav
+*.snm
+*.vrb
+*.lof
+*.lot
+*.idx
+*.ilg
+*.ind
+
+# Build directory 
+build/
+
+# PDF output 
+# main.pdf
+
+# Configuration files
+*.run.xml
+
+# Editor files
+.vscode/

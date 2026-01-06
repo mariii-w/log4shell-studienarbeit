@@ -1,0 +1,12 @@
+import org.apache.logging.log4j.LogManager;
+import org.apache.logging.log4j.Logger;
+
+public class ExampleService {
+
+    private static final Logger logger =
+        LogManager.getLogger(ExampleService.class);
+
+    public void processRequest(String username) {
+        logger.info("Processing request for user {}", username);
+    }
+}
