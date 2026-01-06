@@ -2420,7 +2420,12 @@
     <bcf:citekey order="47" intorder="1">apache-cve-2021-45046</bcf:citekey>
     <bcf:citekey order="48" intorder="1">mend-log4j-45046</bcf:citekey>
     <bcf:citekey order="49" intorder="1">mend-log4j-45046</bcf:citekey>
-    <bcf:citekey order="50" intorder="1">durumeric:2013:inproceedings</bcf:citekey>
+    <bcf:citekey order="50" intorder="1">nvd-cve-2021-45105</bcf:citekey>
+    <bcf:citekey order="51" intorder="1">apache-log4j-security</bcf:citekey>
+    <bcf:citekey order="52" intorder="1">apache-log4j-security</bcf:citekey>
+    <bcf:citekey order="53" intorder="1">nvd-cve-2021-45105</bcf:citekey>
+    <bcf:citekey order="54" intorder="1">apache-log4j-security</bcf:citekey>
+    <bcf:citekey order="55" intorder="1">durumeric:2013:inproceedings</bcf:citekey>
   </bcf:section>
   <!-- SORTING TEMPLATES -->
   <bcf:sortingtemplate name="none">

@@ -41,9 +41,22 @@
 \contentsline {section}{\numberline {4.3}Auswirkungen und Mitigationsstrategien}{17}{section.4.3}%
 \contentsline {chapter}{\chapternumberline {5}CVE-2021-45105}{17}{chapter.5}%
 \contentsline {section}{\numberline {5.1}Zusammenhang mit Log4Shell}{17}{section.5.1}%
-\contentsline {section}{\numberline {5.2}Technische Beschreibung}{17}{section.5.2}%
-\contentsline {section}{\numberline {5.3}Auswirkungen}{17}{section.5.3}%
-\contentsline {section}{\numberline {5.4}Fixes und Mitigation}{18}{section.5.4}%
-\contentsline {chapter}{\chapternumberline {6}Verwandte Arbeiten}{18}{chapter.6}%
-\contentsline {chapter}{\chapternumberline {7}Fazit}{18}{chapter.7}%
-\contentsline {chapter}{Literatur}{18}{section*.23}%
+\contentsline {subsection}{Entstehung aus der Patch-Kaskade}{17}{section*.22}%
+\contentsline {subsection}{Von RCE zu DoS}{18}{section*.22}%
+\contentsline {section}{\numberline {5.2}Technische Beschreibung}{18}{section.5.2}%
+\contentsline {subsection}{Rekursive Lookup-Auswertung}{18}{section*.23}%
+\contentsline {subsection}{Der Angriffsmechanismus}{18}{section*.23}%
+\contentsline {subsection}{Technische Details}{19}{Item.8}%
+\contentsline {section}{\numberline {5.3}Auswirkungen}{19}{section.5.3}%
+\contentsline {subsection}{Bedrohungsszenario}{19}{section*.24}%
+\contentsline {subsection}{Angriffsvoraussetzungen}{19}{section*.24}%
+\contentsline {subsection}{Auswirkungen auf Produktivsysteme}{19}{section*.24}%
+\contentsline {section}{\numberline {5.4}Fixes und Mitigation}{20}{section.5.4}%
+\contentsline {subsection}{Log4j 2.17.0 – Behebung der DoS-Schwachstelle}{20}{section*.25}%
+\contentsline {subsubsection}{Technische Implementierung}{20}{section*.25}%
+\contentsline {subsubsection}{Zusätzliche Sicherheitshärtungen}{20}{section*.25}%
+\contentsline {subsection}{Migration und Best Practices}{20}{section*.25}%
+\contentsline {subsection}{Workarounds für ältere Versionen}{21}{Item.12}%
+\contentsline {chapter}{\chapternumberline {6}Verwandte Arbeiten}{21}{chapter.6}%
+\contentsline {chapter}{\chapternumberline {7}Fazit}{21}{chapter.7}%
+\contentsline {chapter}{Literatur}{21}{section*.27}%

@@ -6,3 +6,4 @@
 \contentsline {lstlisting}{\numberline {4.1}Normale Verwendung von Thread Context}{14}{lstlisting.4.1}%
 \contentsline {lstlisting}{\numberline {4.2}Anwendung mit Thread Context Injection}{16}{lstlisting.4.2}%
 \contentsline {lstlisting}{\numberline {4.3}log4j2.xml mit verwundbarem Pattern}{16}{lstlisting.4.3}%
+\contentsline {lstlisting}{\numberline {5.1}Angriffsszenario für CVE-2021-45105}{18}{lstlisting.5.1}%
