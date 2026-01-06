@@ -5,12 +5,23 @@
 
 %% Metadata (title, author, date)
 \author{Marija Voloder (198483) und Rathin Rachhadiya (389439) \\ Hochschule für Angewandte Wissenschaften Hof}
-\date{IT-Sicherheit \\ Wintersemester 2025/2026}
-\title{Studienarbeit über die Schwachstelle CVE-2021-44228}
+\date{Angewandte IT-Sicherheit \\ Wintersemester 2025/2026}
+\title{Log4Shell (CVE-2021-44228) \\[0.3em]
+\large und die Folgeschwachstellen CVE-2021-45046 und CVE-2021-45105}
+
+\pretitle{%
+  \vspace*{-3cm}
+  \begin{flushright}
+    \includegraphics[height=2.5cm]{figures/Logo_Hochschule_Hof.svg.png}
+  \end{flushright}
+  \vspace{2cm}
+  \begin{center}\LARGE\bfseries
+}
+\posttitle{\end{center}\vskip 0.5em}
 
 \hypersetup{
  pdfauthor={Marija Voloder und Rathin Rachhadiya},
- pdftitle={Studienarbeit über die Schwachstelle CVE-2021-44228},
+ pdftitle={Log4Shell (CVE-2021-44228) und die Folgeschwachstellen CVE-2021-45046 und CVE-2021-45105},
  pdflang={de}
 }
 
@@ -19,17 +30,9 @@
 \begin{document}
 
 \maketitle % title page
+\input{sections/zusammenfassung}
 
-% Abstract immediately below title
-\begin{center}
-\textbf{Zusammenfassung}
-\end{center}
-Die Schwachstelle CVE-2021-44228 (Log4Shell) zählt zu den folgenschwersten Sicherheitslücken der letzten Jahre. Sie betrifft das Java-Logging-Framework Apache Log4j 2 und ermöglicht unter bestimmten Bedingungen eine Remote Code Execution (RCE) allein durch manipulierte Log-Eingaben. Ursache ist die unsichere Implementierung von JNDI-Lookups, die es Angreifern erlaubt, Code von extern kontrollierten Servern nachzuladen. Die enorme Verbreitung von Log4j führte dazu, dass Millionen von Systemen weltweit angreifbar waren, darunter Cloud-Dienste, Enterprise-Software und kritische Infrastrukturen.
-
-Auf die erste Schwachstelle folgten weitere Probleme, die durch unvollständige oder fehlerhafte Fixes entstanden. CVE-2021-45046 zeigte, dass die ursprünglichen Patches nicht alle Angriffsvektoren abdeckten und weiterhin eine Ausnutzung über bestimmte Log-Pattern oder Thread-Kontexte möglich war, teilweise erneut mit RCE-Potenzial. Kurz darauf wurde CVE-2021-45105 bekannt, eine weitere Schwachstelle, die durch rekursive Lookups in Log-Pattern ausgelöst wurde und zu Denial-of-Service (DoS) durch StackOverflowError führte.
-
-Diese Arbeit analysiert die technische Funktionsweise der Schwachstellen, ihre Ursachen, die real beobachteten Angriffe sowie die Patch-Historie und Gegenmaßnahmen. Darüber hinaus wird untersucht, warum mehrere Folge-CVEs notwendig wurden und welche strukturellen Probleme in Log4j zu dieser Kaskade von Sicherheitslücken führten.
-\frontmatter % Roman numerals for TOC/lists
+\frontmatter 
 
 \cleardoublepage
 \renewcommand*{\contentsname}{Inhaltsverzeichnis}
@@ -48,18 +51,23 @@ Diese Arbeit analysiert die technische Funktionsweise der Schwachstellen, ihre U
 %% Acronyms
 \section*{Abkürzungsverzeichnis}
 \begin{acronym}[CVSS]
-  \acro{JVM}{Java Virtual Machine}
-  \acro{CVSS}{Common Vulnerability Scoring System}
-  \acro{CVE}{Common Vulnerabilities and Exposures}
-  \acro{RCE}{Remote Code Execution}
-  \acro{DoS}{Denial of Service}
-  \acro{JNDI}{Java Naming and Directory Interface}
-  \acro{LDAP}{Lightweight Directory Access Protocol}
-  \acro{XSS}{Cross-Site Scripting}
+  \acro{API}{Application Programming Interface}
   \acro{BSI}{Bundesamt für Sicherheit in der Informationstechnik}
   \acro{CISA}{Cybersecurity and Infrastructure Security Agency}
+  \acro{CVE}{Common Vulnerabilities and Exposures}
+  \acro{CVSS}{Common Vulnerability Scoring System}
+  \acro{DoS}{Denial of Service}
+  \acro{HTTP}{Hypertext Transfer Protocol}
+  \acro{JNDI}{Java Naming and Directory Interface}
+  \acro{JVM}{Java Virtual Machine}
+  \acro{LDAP}{Lightweight Directory Access Protocol}
+  \acro{MDC}{Mapped Diagnostic Context}
+  \acro{RCE}{Remote Code Execution}
+  \acro{RASP}{Runtime Application Self-Protection}
+  \acro{WAF}{Web Application Firewall}
+  \acro{XML}{Extensible Markup Language}
+  \acro{XSS}{Cross-Site Scripting}
 \end{acronym}
-
 \mainmatter % Arabic numerals for chapters
 
 %% Chapters
@@ -71,17 +79,7 @@ Diese Arbeit analysiert die technische Funktionsweise der Schwachstellen, ihre U
 \chapter{CVE-2021-45046}
 \label{sec:45046}
 
-\section{Zusammenhang mit Log4Shell}
-Wie diese Schwachstelle aus CVE-2021-44228 entstanden ist bzw. darauf aufbaut.
-
-\section{Technische Beschreibung}
-Fehlerhafte Fixes, DoS / RCE Potenzial.
-
-\section{Auswirkungen}
-Mögliche Folgen für Systeme und Dienste.
-
-\section{Fixes und Mitigation}
-Updates, Whitelists, Versionshinweise.
+\input{sections/cve-2021-45046/hauptdatei}
 
 \chapter{CVE-2021-45105}
 \label{sec:45105}

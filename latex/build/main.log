@@ -1,4 +1,4 @@
-This is pdfTeX, Version 3.141592653-2.6-1.40.28 (TeX Live 2025) (preloaded format=pdflatex 2025.10.17)  19 DEC 2025 10:27
+This is pdfTeX, Version 3.141592653-2.6-1.40.28 (TeX Live 2025) (preloaded format=pdflatex 2025.10.17)  6 JAN 2026 14:18
 entering extended mode
  restricted \write18 enabled.
  file:line:error style messages enabled.
@@ -1112,33 +1112,37 @@ Package biblatex Warning: 'babel/polyglossia' detected but 'csquotes' missing.
 
 \@quotelevel=\count506
 \@quotereset=\count507
-LaTeX Font Info:    Trying to load font information for OT1+lmr on input line 19.
+LaTeX Font Info:    Trying to load font information for OT1+lmr on input line 30.
 (c:/texlive/2025/texmf-dist/tex/latex/lm/ot1lmr.fd
 File: ot1lmr.fd 2015/05/01 v1.6.1 Font defs for Latin Modern
 ) (build/main.aux
 Package babel Info: 'ngerman' activates 'ngerman' shorthands.
 (babel)             Reported on input line 11.
+
+
+LaTeX Warning: Label `tab:cve-comparison' multiply defined.
+
 )
 \openout1 = `main.aux'.
 
-LaTeX Font Info:    Checking defaults for OML/cmm/m/it on input line 19.
-LaTeX Font Info:    ... okay on input line 19.
-LaTeX Font Info:    Checking defaults for OMS/cmsy/m/n on input line 19.
-LaTeX Font Info:    ... okay on input line 19.
-LaTeX Font Info:    Checking defaults for OT1/cmr/m/n on input line 19.
-LaTeX Font Info:    ... okay on input line 19.
-LaTeX Font Info:    Checking defaults for T1/cmr/m/n on input line 19.
-LaTeX Font Info:    ... okay on input line 19.
-LaTeX Font Info:    Checking defaults for TS1/cmr/m/n on input line 19.
-LaTeX Font Info:    ... okay on input line 19.
-LaTeX Font Info:    Checking defaults for OMX/cmex/m/n on input line 19.
-LaTeX Font Info:    ... okay on input line 19.
-LaTeX Font Info:    Checking defaults for U/cmr/m/n on input line 19.
-LaTeX Font Info:    ... okay on input line 19.
-LaTeX Font Info:    Checking defaults for PD1/pdf/m/n on input line 19.
-LaTeX Font Info:    ... okay on input line 19.
-LaTeX Font Info:    Checking defaults for PU/pdf/m/n on input line 19.
-LaTeX Font Info:    ... okay on input line 19.
+LaTeX Font Info:    Checking defaults for OML/cmm/m/it on input line 30.
+LaTeX Font Info:    ... okay on input line 30.
+LaTeX Font Info:    Checking defaults for OMS/cmsy/m/n on input line 30.
+LaTeX Font Info:    ... okay on input line 30.
+LaTeX Font Info:    Checking defaults for OT1/cmr/m/n on input line 30.
+LaTeX Font Info:    ... okay on input line 30.
+LaTeX Font Info:    Checking defaults for T1/cmr/m/n on input line 30.
+LaTeX Font Info:    ... okay on input line 30.
+LaTeX Font Info:    Checking defaults for TS1/cmr/m/n on input line 30.
+LaTeX Font Info:    ... okay on input line 30.
+LaTeX Font Info:    Checking defaults for OMX/cmex/m/n on input line 30.
+LaTeX Font Info:    ... okay on input line 30.
+LaTeX Font Info:    Checking defaults for U/cmr/m/n on input line 30.
+LaTeX Font Info:    ... okay on input line 30.
+LaTeX Font Info:    Checking defaults for PD1/pdf/m/n on input line 30.
+LaTeX Font Info:    ... okay on input line 30.
+LaTeX Font Info:    Checking defaults for PU/pdf/m/n on input line 30.
+LaTeX Font Info:    ... okay on input line 30.
  (c:/texlive/2025/texmf-dist/tex/context/base/mkii/supp-pdf.mkii
 [Loading MPS to PDF converter (version 2006.09.02).]
 \scratchcounter=\count508
@@ -1158,7 +1162,7 @@ Package epstopdf-base Info: Redefining graphics rule for `.eps' on input line 48
  (c:/texlive/2025/texmf-dist/tex/latex/latexconfig/epstopdf-sys.cfg
 File: epstopdf-sys.cfg 2010/07/13 v1.3 Configuration of (r)epstopdf for TeX Live
 ))
-Package hyperref Info: Link coloring OFF on input line 19.
+Package hyperref Info: Link coloring OFF on input line 30.
  (build/main.out) (build/main.out)
 \@outlinefile=\write6
 \openout6 = `main.out'.
@@ -1194,132 +1198,184 @@ Package biblatex Info: ... file 'main.bbl' found.
 
 Package biblatex Warning: The following entry could not be found
 (biblatex)                in the database:
+(biblatex)                baeldung-jndi-overview
+(biblatex)                Please verify the spelling and rerun
+(biblatex)                LaTeX afterwards.
+
+
+Package biblatex Warning: The following entry could not be found
+(biblatex)                in the database:
 (biblatex)                durumeric:2013:inproceedings
 (biblatex)                Please verify the spelling and rerun
 (biblatex)                LaTeX afterwards.
 
 )
-Package biblatex Info: Reference section=0 on input line 19.
-Package biblatex Info: Reference segment=0 on input line 19.
-LaTeX Font Info:    Trying to load font information for OML+lmm on input line 22.
+Package biblatex Info: Reference section=0 on input line 30.
+Package biblatex Info: Reference segment=0 on input line 30.
+<figures/Logo_Hochschule_Hof.svg.png, id=317, 1204.5pt x 704.6325pt>
+File: figures/Logo_Hochschule_Hof.svg.png Graphic file (type png)
+<use figures/Logo_Hochschule_Hof.svg.png>
+Package pdftex.def Info: figures/Logo_Hochschule_Hof.svg.png  used on input line 33.
+(pdftex.def)             Requested size: 121.57819pt x 71.13188pt.
+LaTeX Font Info:    Trying to load font information for OML+lmm on input line 33.
  (c:/texlive/2025/texmf-dist/tex/latex/lm/omllmm.fd
 File: omllmm.fd 2015/05/01 v1.6.1 Font defs for Latin Modern
 )
-LaTeX Font Info:    Trying to load font information for OMS+lmsy on input line 22.
+LaTeX Font Info:    Trying to load font information for OMS+lmsy on input line 33.
  (c:/texlive/2025/texmf-dist/tex/latex/lm/omslmsy.fd
 File: omslmsy.fd 2015/05/01 v1.6.1 Font defs for Latin Modern
 )
-LaTeX Font Info:    Trying to load font information for OMX+lmex on input line 22.
+LaTeX Font Info:    Trying to load font information for OMX+lmex on input line 33.
  (c:/texlive/2025/texmf-dist/tex/latex/lm/omxlmex.fd
 File: omxlmex.fd 2015/05/01 v1.6.1 Font defs for Latin Modern
 )
 LaTeX Font Info:    External font `lmex10' loaded for size
-(Font)              <12> on input line 22.
+(Font)              <12> on input line 33.
 LaTeX Font Info:    External font `lmex10' loaded for size
-(Font)              <8> on input line 22.
+(Font)              <8> on input line 33.
 LaTeX Font Info:    External font `lmex10' loaded for size
-(Font)              <6> on input line 22.
-LaTeX Font Info:    Trying to load font information for U+msa on input line 22.
+(Font)              <6> on input line 33.
+LaTeX Font Info:    Trying to load font information for U+msa on input line 33.
  (c:/texlive/2025/texmf-dist/tex/latex/amsfonts/umsa.fd
 File: umsa.fd 2013/01/14 v3.01 AMS symbols A
 )
-LaTeX Font Info:    Trying to load font information for U+msb on input line 22.
+LaTeX Font Info:    Trying to load font information for U+msb on input line 33.
  (c:/texlive/2025/texmf-dist/tex/latex/amsfonts/umsb.fd
 File: umsb.fd 2013/01/14 v3.01 AMS symbols B
-)
+) (./sections/zusammenfassung.tex)
 
 [1
 
-{c:/texlive/2025/texmf-var/fonts/map/pdftex/updmap/pdftex.map}{c:/texlive/2025/texmf-dist/fonts/enc/dvips/lm/lm-rm.enc}] (build/main.toc
+{c:/texlive/2025/texmf-var/fonts/map/pdftex/updmap/pdftex.map}{c:/texlive/2025/texmf-dist/fonts/enc/dvips/lm/lm-rm.enc} <./figures/Logo_Hochschule_Hof.svg.png>] (build/main.toc
 LaTeX Font Info:    External font `lmex10' loaded for size
 (Font)              <10.95> on input line 2.
-)
+
 
 [1
 
 
-] (build/main.lof
+])
+
+[2] (build/main.lof
 Overfull \hbox (6.71423pt too wide) in paragraph at lines 2--2
  [][] [][]\OT1/lmr/m/n/10.95 Timeline zen-tra-ler Er-eig-nis-se rund um die Log4j-Schwachstellen (nach Unit42, 
  []
 
 )
 
-[2] (build/main.lot)
+[3] (build/main.lot)
 
-[3] (build/main.lol)
+[4] (build/main.lol)
 
-[4]
+[5
 
-LaTeX Warning: Hyper reference `acro:JVM' on page v undefined on input line 52.
+]
 
-
-LaTeX Warning: Hyper reference `acro:JVM' on page v undefined on input line 52.
-
-
-LaTeX Warning: Hyper reference `acro:CVSS' on page v undefined on input line 53.
+LaTeX Warning: Hyper reference `acro:API' on page vi undefined on input line 54.
 
 
-LaTeX Warning: Hyper reference `acro:CVSS' on page v undefined on input line 53.
+LaTeX Warning: Hyper reference `acro:API' on page vi undefined on input line 54.
 
 
-LaTeX Warning: Hyper reference `acro:CVE' on page v undefined on input line 54.
+LaTeX Warning: Hyper reference `acro:BSI' on page vi undefined on input line 55.
 
 
-LaTeX Warning: Hyper reference `acro:CVE' on page v undefined on input line 54.
+LaTeX Warning: Hyper reference `acro:BSI' on page vi undefined on input line 55.
 
 
-LaTeX Warning: Hyper reference `acro:RCE' on page v undefined on input line 55.
+LaTeX Warning: Hyper reference `acro:CISA' on page vi undefined on input line 56.
 
 
-LaTeX Warning: Hyper reference `acro:RCE' on page v undefined on input line 55.
+LaTeX Warning: Hyper reference `acro:CISA' on page vi undefined on input line 56.
 
 
-LaTeX Warning: Hyper reference `acro:DoS' on page v undefined on input line 56.
+LaTeX Warning: Hyper reference `acro:CVE' on page vi undefined on input line 57.
 
 
-LaTeX Warning: Hyper reference `acro:DoS' on page v undefined on input line 56.
+LaTeX Warning: Hyper reference `acro:CVE' on page vi undefined on input line 57.
 
 
-LaTeX Warning: Hyper reference `acro:JNDI' on page v undefined on input line 57.
+LaTeX Warning: Hyper reference `acro:CVSS' on page vi undefined on input line 58.
 
 
-LaTeX Warning: Hyper reference `acro:JNDI' on page v undefined on input line 57.
+LaTeX Warning: Hyper reference `acro:CVSS' on page vi undefined on input line 58.
 
 
-LaTeX Warning: Hyper reference `acro:LDAP' on page v undefined on input line 58.
+LaTeX Warning: Hyper reference `acro:DoS' on page vi undefined on input line 59.
 
 
-LaTeX Warning: Hyper reference `acro:LDAP' on page v undefined on input line 58.
+LaTeX Warning: Hyper reference `acro:DoS' on page vi undefined on input line 59.
 
 
-LaTeX Warning: Hyper reference `acro:XSS' on page v undefined on input line 59.
+LaTeX Warning: Hyper reference `acro:HTTP' on page vi undefined on input line 60.
 
 
-LaTeX Warning: Hyper reference `acro:XSS' on page v undefined on input line 59.
+LaTeX Warning: Hyper reference `acro:HTTP' on page vi undefined on input line 60.
 
 
-LaTeX Warning: Hyper reference `acro:BSI' on page v undefined on input line 60.
+LaTeX Warning: Hyper reference `acro:JNDI' on page vi undefined on input line 61.
 
 
-LaTeX Warning: Hyper reference `acro:BSI' on page v undefined on input line 60.
+LaTeX Warning: Hyper reference `acro:JNDI' on page vi undefined on input line 61.
 
 
-LaTeX Warning: Hyper reference `acro:CISA' on page v undefined on input line 61.
+LaTeX Warning: Hyper reference `acro:JVM' on page vi undefined on input line 62.
 
 
-LaTeX Warning: Hyper reference `acro:CISA' on page v undefined on input line 61.
+LaTeX Warning: Hyper reference `acro:JVM' on page vi undefined on input line 62.
+
+
+LaTeX Warning: Hyper reference `acro:LDAP' on page vi undefined on input line 63.
+
+
+LaTeX Warning: Hyper reference `acro:LDAP' on page vi undefined on input line 63.
+
+
+LaTeX Warning: Hyper reference `acro:MDC' on page vi undefined on input line 64.
+
+
+LaTeX Warning: Hyper reference `acro:MDC' on page vi undefined on input line 64.
+
+
+LaTeX Warning: Hyper reference `acro:RCE' on page vi undefined on input line 65.
+
+
+LaTeX Warning: Hyper reference `acro:RCE' on page vi undefined on input line 65.
+
+
+LaTeX Warning: Hyper reference `acro:RASP' on page vi undefined on input line 66.
+
+
+LaTeX Warning: Hyper reference `acro:RASP' on page vi undefined on input line 66.
+
+
+LaTeX Warning: Hyper reference `acro:WAF' on page vi undefined on input line 67.
+
+
+LaTeX Warning: Hyper reference `acro:WAF' on page vi undefined on input line 67.
+
+
+LaTeX Warning: Hyper reference `acro:XML' on page vi undefined on input line 68.
+
+
+LaTeX Warning: Hyper reference `acro:XML' on page vi undefined on input line 68.
+
+
+LaTeX Warning: Hyper reference `acro:XSS' on page vi undefined on input line 69.
+
+
+LaTeX Warning: Hyper reference `acro:XSS' on page vi undefined on input line 69.
 
 
 
-[5] (./sections/einleitung.tex
+[6] (./sections/einleitung.tex
 Kapitel 1.
 
 Overfull \hbox (7.38489pt too wide) in paragraph at lines 6--7
 \OT1/lmr/m/n/10.95 Die Apache-Log4j-Bibliothek ist ei-nes der am wei-tes-ten ver-brei-te-ten Logging-Frameworks
  []
 
-<figures/Log4j-Timeline-1.png, id=279, 1284.8pt x 722.7pt>
+<figures/Log4j-Timeline-1.png, id=494, 1284.8pt x 722.7pt>
 File: figures/Log4j-Timeline-1.png Graphic file (type png)
 <use figures/Log4j-Timeline-1.png>
 Package pdftex.def Info: figures/Log4j-Timeline-1.png  used on input line 18.
@@ -1340,7 +1396,7 @@ Overfull \hbox (21.67834pt too wide) in paragraph at lines 5--7
 \OT1/lmr/m/n/10.95 Es wird in Un-ter-neh-mens-soft-wa-re, We-ban-wen-dun-gen, Cloud-Diensten, Embedded-Systemen
  []
 
-<figures/Apache_Log4j_Logo.png, id=290, 479.391pt x 198.2607pt>
+<figures/Apache_Log4j_Logo.png, id=504, 479.391pt x 198.2607pt>
 File: figures/Apache_Log4j_Logo.png Graphic file (type png)
 <use figures/Apache_Log4j_Logo.png>
 Package pdftex.def Info: figures/Apache_Log4j_Logo.png  used on input line 10.
@@ -1355,81 +1411,522 @@ Overfull \hbox (9.72707pt too wide) in paragraph at lines 18--19
 \OT1/lmr/m/n/10.95 zwar auf Fle-xi-bi-lit[]at aus-ge-legt, bil-de-te je-doch den tech-ni-schen Kern der sp[]ateren Schwach-
  []
 
-) (./sections/cve_2021_44228.tex
+
+
+[3{c:/texlive/2025/texmf-dist/fonts/enc/dvips/lm/lm-rmtt.enc}])
+Overfull \hbox (28.0664pt too wide) in paragraph at lines 31--76
+[]\OT1/lmr/m/n/10.95 Im Kon-text von Java-Anwendungen wird LD-AP []ublicherweise []uber den LDAP-Dienstanbieter
+ []
+
+(./sections/cve_2021_44228/hauptdatei.tex
 Kapitel 3.
-<figures/Log4Shell_logo.png, id=302, 289.08pt x 129.6042pt>
+(./sections/cve_2021_44228/beschreibung.tex
+<figures/Log4Shell_logo.png, id=533, 289.08pt x 129.6042pt>
 File: figures/Log4Shell_logo.png Graphic file (type png)
 <use figures/Log4Shell_logo.png>
-Package pdftex.def Info: figures/Log4Shell_logo.png  used on input line 10.
+Package pdftex.def Info: figures/Log4Shell_logo.png  used on input line 7.
 (pdftex.def)             Requested size: 144.20251pt x 64.64966pt.
-
-
-[3{c:/texlive/2025/texmf-dist/fonts/enc/dvips/lm/lm-rmtt.enc} <./figures/Log4Shell_logo.png>]
-<figures/log4shell_attack_flow.pdf, id=314, 724.95844pt x 270.25969pt>
+<figures/log4shell_attack_flow.pdf, id=536, 724.95844pt x 270.25969pt>
 File: figures/log4shell_attack_flow.pdf Graphic file (type pdf)
 <use figures/log4shell_attack_flow.pdf>
-Package pdftex.def Info: figures/log4shell_attack_flow.pdf  used on input line 21.
+Package pdftex.def Info: figures/log4shell_attack_flow.pdf  used on input line 18.
 (pdftex.def)             Requested size: 391.39874pt x 145.9133pt.
 
 
+LaTeX Warning: `h' float specifier changed to `ht'.
+
+) (./sections/cve_2021_44228/ursache_funktionsweise.tex
+
 Package hyperref Warning: The anchor of a bookmark and its parent's must not
-(hyperref)                be the same. Added a new anchor on input line 30.
+(hyperref)                be the same. Added a new anchor on input line 3.
 
 
 
-[4 <./figures/log4shell_attack_flow.pdf>] (c:/texlive/2025/texmf-dist/tex/latex/listings/lstlang1.sty
+[4 <./figures/Log4Shell_logo.png>] (c:/texlive/2025/texmf-dist/tex/latex/listings/lstlang1.sty
 File: lstlang1.sty 2024/09/23 1.10c listings language file
 )
-Package hyperref Info: bookmark level for unknown lstlisting defaults to 0 on input line 40.
+Package hyperref Info: bookmark level for unknown lstlisting defaults to 0 on input line 13.
 LaTeX Font Info:    Font shape `OT1/lmtt/bx/n' in size <9> not available
-(Font)              Font shape `OT1/lmtt/b/n' tried instead on input line 41.
+(Font)              Font shape `OT1/lmtt/b/n' tried instead on input line 14.
 LaTeX Font Info:    External font `lmex10' loaded for size
-(Font)              <9> on input line 41.
+(Font)              <9> on input line 14.
 LaTeX Font Info:    External font `lmex10' loaded for size
-(Font)              <5> on input line 41.
-LaTeX Font Info:    Trying to load font information for TS1+lmtt on input line 64.
- (c:/texlive/2025/texmf-dist/tex/latex/lm/ts1lmtt.fd
+(Font)              <5> on input line 14.
+
+
+LaTeX Warning: Citation 'baeldung-jndi-overview' on page 5 undefined on input line 30.
+
+
+
+[5 <./figures/log4shell_attack_flow.pdf>]
+
+LaTeX Warning: Citation 'baeldung-jndi-overview' on page 6 undefined on input line 34.
+
+LaTeX Font Info:    Trying to load font information for TS1+lmtt on input line 36.
+(c:/texlive/2025/texmf-dist/tex/latex/lm/ts1lmtt.fd
 File: ts1lmtt.fd 2015/05/01 v1.6.1 Font defs for Latin Modern
 )
-LaTeX Font Info:    Trying to load font information for OMS+lmtt on input line 64.
-LaTeX Font Info:    No file OMSlmtt.fd. on input line 64.
+LaTeX Font Info:    Trying to load font information for OMS+lmtt on input line 36.
+LaTeX Font Info:    No file OMSlmtt.fd. on input line 36.
 
 
 LaTeX Font Warning: Font shape `OMS/lmtt/m/n' undefined
 (Font)              using `OMS/cmsy/m/n' instead
-(Font)              for symbol `textbraceleft' on input line 64.
+(Font)              for symbol `textbraceleft' on input line 36.
 
-<figures/JNDI-architecture.png, id=389, 682.55pt x 356.33125pt>
+<figures/JNDI-architecture.png, id=614, 682.55pt x 356.33125pt>
 File: figures/JNDI-architecture.png Graphic file (type png)
 <use figures/JNDI-architecture.png>
-Package pdftex.def Info: figures/JNDI-architecture.png  used on input line 68.
+Package pdftex.def Info: figures/JNDI-architecture.png  used on input line 40.
 (pdftex.def)             Requested size: 309.0pt x 161.31538pt.
 
-LaTeX Warning: `h' float specifier changed to `ht'.
 
-
-
-[5{c:/texlive/2025/texmf-dist/fonts/enc/dvips/lm/lm-ts1.enc}]
+[6{c:/texlive/2025/texmf-dist/fonts/enc/dvips/lm/lm-ts1.enc} <./figures/JNDI-architecture.png>]) (./sections/cve_2021_44228/angriffsszenario.tex
 
 Package hyperref Warning: The anchor of a bookmark and its parent's must not
-(hyperref)                be the same. Added a new anchor on input line 84.
+(hyperref)                be the same. Added a new anchor on input line 6.
 
+
+
+[7]
+Overfull \hbox (2.4129pt too wide) in paragraph at lines 41--42
+\OT1/lmr/m/it/10 Die nach-fol-gend be-schrie-be-nen An-griffs-tech-ni-ken wur-den in ei-ner iso-lier-ten Te-stum-ge-bung durch-
+ []
+
+
+Package hyperref Warning: The anchor of a bookmark and its parent's must not
+(hyperref)                be the same. Added a new anchor on input line 47.
+
+
+Overfull \hbox (10.27307pt too wide) in paragraph at lines 83--84
+\OT1/lmr/m/n/10.95 Spring Boot ver-wen-det stan-dardm[]a^^Yig Log-back als Logging-Framework, wes-halb zun[]achst
+ []
+
+
+Overfull \hbox (17.13531pt too wide) in paragraph at lines 83--84
+\OT1/lmtt/m/n/10.95 spring-boot-starter-logging \OT1/lmr/m/n/10.95 aus-ge-schlos-sen und durch \OT1/lmtt/m/n/10.95 spring-boot-starter-log4j2
+ []
+
+(c:/texlive/2025/texmf-dist/tex/latex/listings/lstlang1.sty
+File: lstlang1.sty 2024/09/23 1.10c listings language file
+) (c:/texlive/2025/texmf-dist/tex/latex/listings/lstmisc.sty
+File: lstmisc.sty 2024/09/23 1.10c (Carsten Heinz)
 )
+Overfull \hbox (2.45724pt too wide) in paragraph at lines 118--119
+\OT1/lmr/m/n/10.95 F[]ur die Ausf[]uhrung be-lie-bi-gen Co-des wird ei-ne spe-zi-ell pr[]aparierte Java-Klasse ben[]otigt.
+ []
+
+
+
+[8{c:/texlive/2025/texmf-dist/fonts/enc/dvips/lm/lm-mathsy.enc}] (c:/texlive/2025/texmf-dist/tex/latex/listings/lstlang1.sty
+File: lstlang1.sty 2024/09/23 1.10c listings language file
+) (c:/texlive/2025/texmf-dist/tex/latex/listings/lstlang1.sty
+File: lstlang1.sty 2024/09/23 1.10c listings language file
+)
+LaTeX Font Info:    External font `lmex10' loaded for size
+(Font)              <10> on input line 139.
+LaTeX Font Info:    External font `lmex10' loaded for size
+(Font)              <7> on input line 139.
+LaTeX Font Info:    Font shape `OT1/lmtt/bx/n' in size <10> not available
+(Font)              Font shape `OT1/lmtt/b/n' tried instead on input line 140.
+
+Overfull \hbox (11.703pt too wide) in paragraph at lines 167--168
+\OT1/lmr/m/n/10.95 ein-ge-setzt. \OT1/lmtt/m/n/10.95 marshalsec \OT1/lmr/m/n/10.95 ist ein Tool, das f[]ur die Si-cher-heits-for-schung und die Durchf[]uhrung
+ []
+
+
+
+[9{c:/texlive/2025/texmf-dist/fonts/enc/dvips/lm/lm-mathit.enc}]) (./sections/cve_2021_44228/auswirkungen.tex
+
+[10]
+
+Package hyperref Warning: The anchor of a bookmark and its parent's must not
+(hyperref)                be the same. Added a new anchor on input line 5.
+
+LaTeX Font Info:    Trying to load font information for TS1+lmr on input line 10.
+(c:/texlive/2025/texmf-dist/tex/latex/lm/ts1lmr.fd
+File: ts1lmr.fd 2015/05/01 v1.6.1 Font defs for Latin Modern
+)
+Overfull \hbox (74.76167pt too wide) in paragraph at lines 16--17
+[]\OT1/lmr/bx/n/10.95 Entwicklungs- und CI/CD-Pipelines: \OT1/lmr/m/n/10.95 Build-Systeme, Container-Orchestrierungsplattformen
+ []
+
+
+
+[11]
+
+Package hyperref Warning: The anchor of a bookmark and its parent's must not
+(hyperref)                be the same. Added a new anchor on input line 29.
+
+
+Overfull \hbox (26.87364pt too wide) in paragraph at lines 54--55
+[]\OT1/lmr/bx/n/10.95 Patch-Management-Kosten: \OT1/lmr/m/n/10.95 Un-ter-neh-men muss-ten um-fang-rei-che Notfall-Patching-
+ []
+
+
+
+[12]
+Overfull \hbox (19.6113pt too wide) in paragraph at lines 60--61
+\OT1/lmr/m/n/10.95 Versicherungsanspr[]uchen und hat-te nach-hal-ti-ge Aus-wir-kun-gen auf Pr[]amiengestaltung
+ []
+
+) (./sections/cve_2021_44228/gegenmassnahmen.tex
+
+Package hyperref Warning: The anchor of a bookmark and its parent's must not
+(hyperref)                be the same. Added a new anchor on input line 5.
+
+
+Overfull \hbox (64.62216pt too wide) in paragraph at lines 14--15
+[]\OT1/lmr/bx/n/10.95 JVM-System-Property: \OT1/lmr/m/n/10.95 Set-zen der Java-Eigenschaft \OT1/lmtt/m/n/10.95 -Dlog4j2.formatMsgNoLookups=true
+ []
+
+
+Overfull \hbox (118.17096pt too wide) in paragraph at lines 16--17
+[]\OT1/lmr/bx/n/10.95 Environment-Variable: \OT1/lmr/m/n/10.95 Al-ter-na-tiv konn-te die Um-ge-bungs-va-ria-ble \OT1/lmtt/m/n/10.95 LOG4J[]FORMAT[]MSG[]NO[]LOOKUPS=true
+ []
+
+
+Overfull \hbox (21.74239pt too wide) in paragraph at lines 23--24
+\OT1/lmr/m/n/10.95 Diese Me-tho-de war je-doch nur als Not-falll[]osung ge-dacht und er-setz-te kein vollst[]andiges
+ []
+
+
+
+[13]
+Overfull \hbox (5.40672pt too wide) in paragraph at lines 38--39
+[]\OT1/lmr/m/n/10.95 Allerdings er-wie-sen sich WAF-Regeln auf-grund der zahl-rei-chen Um-ge-hungsm[]oglichkeiten
+ []
+
+
+Package hyperref Warning: The anchor of a bookmark and its parent's must not
+(hyperref)                be the same. Added a new anchor on input line 42.
+
+
+Overfull \hbox (3.49097pt too wide) in paragraph at lines 44--45
+\OT1/lmr/m/n/10.95 Log4j-Version. Die Apa-che Soft-wa-re Foun-da-ti-on ver[]offentlichte meh-re-re Patch-Versionen
+ []
+
+
+Overfull \hbox (7.64507pt too wide) in paragraph at lines 49--50
+[]\OT1/lmr/bx/n/10.95 Log4j 2.16.0: \OT1/lmr/m/n/10.95 Ent-fern-te die Message-Lookup-Funktionalit[]at vollst[]andig und adres-
+ []
+
+
+
+[14]
+Overfull \hbox (4.21992pt too wide) in paragraph at lines 65--66
+\OT1/lmr/m/n/10.95 sightVM er-hiel-ten Up-da-tes, um Log4Shell-Schwachstellen []uber Netzwerk-Scanning
+ []
+
+
+Package hyperref Warning: The anchor of a bookmark and its parent's must not
+(hyperref)                be the same. Added a new anchor on input line 72.
+
+
+Overfull \hbox (18.73036pt too wide) in paragraph at lines 83--84
+[]\OT1/lmr/m/n/10.95 Diese Ma^^Y-nah-men ver-hin-der-ten, dass kom-pro-mit-tier-te Sys-te-me mit Angreifer-kontrollierten
+ []
+
+
+Package hyperref Warning: The anchor of a bookmark and its parent's must not
+(hyperref)                be the same. Added a new anchor on input line 98.
+
+
+Overfull \hbox (7.35344pt too wide) in paragraph at lines 104--105
+[]\OT1/lmr/m/n/10.95 Anomalie-Erkennung f[]ur aus-ge-hen-de Ver-bin-dun-gen zu un-be-kann-ten LDAP-Servern 
+ []
+
+
+
+[15]
+
+Package hyperref Warning: The anchor of a bookmark and its parent's must not
+(hyperref)                be the same. Added a new anchor on input line 122.
+
+
+Overfull \hbox (16.17874pt too wide) in paragraph at lines 130--131
+[]\OT1/lmr/bx/n/10.95 Continuous Se-cu-ri-ty Tes-ting: \OT1/lmr/m/n/10.95 Au-to-ma-ti-sier-te Si-cher-heits-tests in CI/CD-Pipelines 
+ []
+
+
+
+[16]
+Overfull \hbox (19.59616pt too wide) in paragraph at lines 157--158
+\OT1/lmr/m/n/10.95 Internationale Si-cher-heits-or-ga-ni-sa-tio-nen ver[]offentlichten um-fas-sen-de Guidance-Dokumente: 
+ []
+
+
+Overfull \hbox (11.86751pt too wide) in paragraph at lines 166--167
+[]\OT1/lmr/bx/n/10.95 ENISA (EU): \OT1/lmr/m/n/10.95 Ko-or-di-nier-te eu-rop[]aische Response-Bem[]uhungen und ver[]offentlichte
+ []
+
+) (./sections/cve_2021_44228/patch_historie.tex
+
+Package hyperref Warning: The anchor of a bookmark and its parent's must not
+(hyperref)                be the same. Added a new anchor on input line 5.
+
+
+Overfull \hbox (8.20226pt too wide) in paragraph at lines 13--14
+[]\OT1/lmr/m/n/10.95 Einf[]uhrung der System-Property \OT1/lmtt/m/n/10.95 log4j2.formatMsgNoLookups \OT1/lmr/m/n/10.95 zur ex-pli-zi-ten Kon-
+ []
+
+
+Overfull \hbox (31.44409pt too wide) in paragraph at lines 15--16
+[]\OT1/lmr/m/n/10.95 Entfernung der Un-terst[]utzung f[]ur re-mo-te JNDI-Ressourcen in der Default-Konfiguration 
+ []
+
+
+
+[17]
+Overfull \hbox (25.38835pt too wide) in paragraph at lines 27--28
+[]\OT1/lmr/m/n/10.95 Neue System-Property \OT1/lmtt/m/n/10.95 log4j2.enableJndi \OT1/lmr/m/n/10.95 zur ex-pli-zi-ten Ak-ti-vie-rung (stan-dardm[]a^^Yig
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 72--72
+[]|\OT1/lmr/bx/n/10 Betroffene Ver-sio-
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 74--74
+[]|\OT1/lmr/m/n/10 Unsichere JNDI-Lookups in
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 74--74
+\OT1/lmr/m/n/10 Message-Patterns mit au-to-ma-
+ []
+
+
+Underfull \hbox (badness 5771) in paragraph at lines 74--75
+[]|\OT1/lmr/m/n/10 Unvollst[]andiger Fix: JN-DI wei-
+ []
+
+
+Underfull \hbox (badness 1762) in paragraph at lines 74--75
+\OT1/lmr/m/n/10 ter-hin []uber Pattern-Layouts und
+ []
+
+LaTeX Font Info:    Trying to load font information for OMS+lmr on input line 76.
+(c:/texlive/2025/texmf-dist/tex/latex/lm/omslmr.fd
+File: omslmr.fd 2015/05/01 v1.6.1 Font defs for Latin Modern
+)
+LaTeX Font Info:    Font shape `OMS/lmr/m/n' in size <10> not available
+(Font)              Font shape `OMS/lmsy/m/n' tried instead on input line 76.
+
+Underfull \hbox (badness 10000) in paragraph at lines 76--77
+[]|\OT1/lmr/m/n/10 Spezifische Log-Pattern-Layouts
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 78--79
+[]|\OT1/lmr/m/n/10 RCE in nicht-default Kon-fi-
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 78--79
+\OT1/lmr/m/n/10 gu-ra-tio-nen; DoS in Default-
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 80--80
+[]|\OT1/lmr/m/n/10 Sehr ein-fach: Di-rek-te Payload-
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 80--81
+[]|\OT1/lmr/m/n/10 Komplex: Er-for-dert spe-zi-el-le
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 82--82
+[]|\OT1/lmr/m/n/10 Keine be-son-de-ren Vor-aus-set-zun-
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 82--82
+\OT1/lmr/m/n/10 gen; funk-tio-niert mit Default-
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 82--83
+[]|\OT1/lmr/m/n/10 Anf[]allige Pattern-Layouts (z.B.
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 84--84
+[]|\OT1/lmr/bx/n/10 Exploit-
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 84--84
+[]|\OT1/lmr/m/n/10 Niedrig: []Offentlich verf[]ugbare
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 86--86
+[]|\OT1/lmr/bx/n/10 Beobachtete Ex-
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 86--87
+[]|\OT1/lmr/m/n/10 Begrenzte ge-ziel-te An-grif-fe;
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 86--87
+\OT1/lmr/m/n/10 haupts[]achlich in spe-zi-fi-schen
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 90--90
+[]|\OT1/lmr/m/n/10 Deaktivierung Message-Lookups,
+ []
+
+
+Underfull \hbox (badness 1584) in paragraph at lines 90--91
+[]|\OT1/lmr/m/n/10 Vollst[]andige Ent-fer-nung Message-
+ []
+
+
+Underfull \hbox (badness 2753) in paragraph at lines 90--91
+\OT1/lmr/m/n/10 Lookup-Funktionalit[]at; JN-DI per
+ []
+
+
+Overfull \hbox (14.28712pt too wide) in paragraph at lines 92--92
+[]|\OT1/lmtt/m/n/10 -Dlog4j2.formatMsgNoLookups=true\OT1/lmr/m/n/10 ;
+ []
+
+
+Underfull \hbox (badness 4096) in paragraph at lines 94--94
+[]|\OT1/lmr/m/n/10 Unsichere Fea-tu-res soll-ten nicht
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 94--95
+[]|\OT1/lmr/m/n/10 Unvollst[]andige Pat-ches k[]onnen
+ []
+
+
+Overfull \hbox (24.56493pt too wide) in paragraph at lines 64--97
+ [][] 
+ []
+
+
+
+[18]
+
+Package hyperref Warning: The anchor of a bookmark and its parent's must not
+(hyperref)                be the same. Added a new anchor on input line 105.
+
+
+
+[19]
+
+Package hyperref Warning: The anchor of a bookmark and its parent's must not
+(hyperref)                be the same. Added a new anchor on input line 139.
+
+
+Overfull \hbox (52.95197pt too wide) in paragraph at lines 212--213
+ [][] 
+ []
+
+
+
+[20]
+
+[21]
+Overfull \hbox (0.47989pt too wide) in paragraph at lines 228--229
+\OT1/lmr/m/n/10.95 Pat-ches ver-deut-lich-te die Her-aus-for-de-run-gen bei der vollst[]andigen Be-he-bung kom-
+ []
+
+))
+Overfull \hbox (31.20135pt too wide) in paragraph at lines 261--78
+\OT1/lmr/m/n/10.95 schnel-ler Response-F[]ahigkeiten und der kon-ti-nu-ier-li-chen War-tung von Soft-wa-reabh[]angigkeiten
+ []
+
 Kapitel 4.
+(./sections/cve-2021-45046/hauptdatei.tex (./sections/cve-2021-45046/zusammenhang_und_analyse.tex
+Overfull \hbox (22.74464pt too wide) in paragraph at lines 3--4
+\OT1/lmr/m/n/10.95 Das grund-le-gen-de Pro-blem blieb be-ste-hen: Log4j un-terst[]utzt meh-re-re Lookup-Mechanismen,
+ []
 
 
-[6 <./figures/JNDI-architecture.png>]
+
+[22]
+Overfull \hbox (8.863pt too wide) in paragraph at lines 29--30
+[]\OT1/lmr/m/n/10.95 Mit der Pattern-Konfiguration \OT1/lmtt/m/n/10.95 "%d [User: \TS1/lmtt/m/n/10.95 $\OMS/lmtt/m/n/10.95 f\OT1/lmtt/m/n/10.95 ctx:userId\OMS/lmtt/m/n/10.95 g\OT1/lmtt/m/n/10.95 , Order: \TS1/lmtt/m/n/10.95 $\OMS/lmtt/m/n/10.95 f\OT1/lmtt/m/n/10.95 ctx:orderId\OMS/lmtt/m/n/10.95 g\OT1/lmtt/m/n/10.95 ]
+ []
+
+
+
+[23]) (./sections/cve-2021-45046/proof_of_concept.tex
+Overfull \hbox (1.45416pt too wide) in paragraph at lines 25--27
+\OT1/lmr/m/n/10.95 Ohne pas-sen-de Log-Konfiguration bleibt die Schwach-stel-le in-ak-tiv. Die Da-tei \OT1/lmtt/m/n/10.95 src/main/
+ []
+
+
+
+[24]) (./sections/cve-2021-45046/auswirkungen_und_mitigation.tex
+Overfull \hbox (3.18332pt too wide) in paragraph at lines 3--4
+\OT1/lmr/m/n/10.95 CVE-2021-45046 erm[]oglichte RCE un-ter spe-zi-fi-schen Be-din-gun-gen: An-wen-dun-gen muss-
+ []
+
+
+
+[25]))
+Overfull \hbox (2.36655pt too wide) in paragraph at lines 23--83
+[]\OT1/lmr/m/n/10.95 Die Schwach-stel-le zeig-te, dass Si-cher-heits-fi-xes in kom-ple-xen Sys-te-men schwer vollst[]andig
+ []
+
 Kapitel 5.
 Kapitel 6.
 
-LaTeX Warning: Citation 'durumeric:2013:inproceedings' on page 7 undefined on input line 103.
+LaTeX Warning: Citation 'durumeric:2013:inproceedings' on page 26 undefined on input line 100.
 
 Kapitel 7.
 
 
-[7{c:/texlive/2025/texmf-dist/fonts/enc/dvips/lm/lm-rmsc.enc}]
+[26]
+Overfull \hbox (0.40602pt too wide) in paragraph at lines 106--106
+[]\OT1/lmr/m/n/10.95 VMware Se-cu-ri-ty Re-spon-se Cen-ter. \OT1/lmr/m/it/10.95 In-ves-ti-ga-ting CVE-2021-44228 Log4Shell Vul-
+ []
 
-[8]
+
+Package biblatex Warning: No driver for 'rfc'.
+(biblatex)                Using fallback driver on input line 105.
+
+
+Overfull \hbox (5.5127pt too wide) in paragraph at lines 106--106
+\OT1/lmr/m/sc/10.95 url\OT1/lmr/m/n/10.95 : []$https : / / nvd . nist . gov / vuln / detail / CVE -[] 2021 -[] 44228$[] (be-sucht am 18. 12. 2024). 
+ []
+
+
+Overfull \hbox (2.15938pt too wide) in paragraph at lines 106--106
+[]\OT1/lmr/m/n/10.95 CrowdStrike. \OT1/lmr/m/it/10.95 Log4j2 Vul-ne-ra-bi-li-ty (CVE-2021-44228) Ex-plai-ned\OT1/lmr/m/n/10.95 . 2021. \OT1/lmr/m/sc/10.95 url\OT1/lmr/m/n/10.95 : []$https :
+ []
+
+
+
+[27{c:/texlive/2025/texmf-dist/fonts/enc/dvips/lm/lm-rmsc.enc}]
+Overfull \hbox (17.03947pt too wide) in paragraph at lines 106--106
+\OT1/lmr/m/n/10.95 apache -[] log4j -[] vulnerability -[] called -[] log4shell -[] being -[] acti . html$[] (be-sucht am 31. 12. 2025). 
+ []
+
+
+Overfull \hbox (5.5127pt too wide) in paragraph at lines 106--106
+\OT1/lmr/m/sc/10.95 url\OT1/lmr/m/n/10.95 : []$https : / / nvd . nist . gov / vuln / detail / CVE -[] 2021 -[] 45046$[] (be-sucht am 31. 12. 2025). 
+ []
+
+
+Overfull \hbox (5.5127pt too wide) in paragraph at lines 106--106
+\OT1/lmr/m/sc/10.95 url\OT1/lmr/m/n/10.95 : []$https : / / nvd . nist . gov / vuln / detail / CVE -[] 2021 -[] 45105$[] (be-sucht am 31. 12. 2025). 
+ []
+
+
+
+[28]
 \tf@toc=\write7
 \openout7 = `main.toc'.
 
@@ -1454,25 +1951,28 @@ LaTeX Font Warning: Some font shapes were not available, defaults substituted.
 
 LaTeX Warning: There were undefined references.
 
+
+LaTeX Warning: There were multiply-defined labels.
+
 Package rerunfilecheck Info: File `main.out' has not changed.
-(rerunfilecheck)             Checksum: 7A468C308338A6ACAE8BEF8FB7D1C384;6194.
+(rerunfilecheck)             Checksum: 3E1EC6FCFA603BF2D8EC32360C05E1E7;15533.
 Package logreq Info: Writing requests to 'main.run.xml'.
 \openout1 = `main.run.xml'.
 
  ) 
 Here is how much of TeX's memory you used:
- 38011 strings out of 469634
- 733454 string characters out of 5474444
- 1636194 words of memory out of 5000000
- 65764 multiletter control sequences out of 15000+600000
- 675921 words of font info for 86 fonts, out of 8000000 for 9000
+ 39034 strings out of 469634
+ 754758 string characters out of 5474444
+ 1731499 words of memory out of 5000000
+ 66509 multiletter control sequences out of 15000+600000
+ 696024 words of font info for 105 fonts, out of 8000000 for 9000
  40 hyphenation exceptions out of 8191
  89i,12n,94p,1303b,3158s stack positions out of 10000i,1000n,20000p,200000b,200000s
-<c:/texlive/2025/texmf-dist/fonts/type1/public/amsfonts/cm/cmsy10.pfb><c:/texlive/2025/texmf-dist/fonts/type1/public/amsfonts/latxfont/lcircle1.pfb><c:/texlive/2025/texmf-dist/fonts/type1/public/lm/lmbx10.pfb><c:/texlive/2025/texmf-dist/fonts/type1/public/lm/lmbx12.pfb><c:/texlive/2025/texmf-dist/fonts/type1/public/lm/lmcsc10.pfb><c:/texlive/2025/texmf-dist/fonts/type1/public/lm/lmr10.pfb><c:/texlive/2025/texmf-dist/fonts/type1/public/lm/lmr12.pfb><c:/texlive/2025/texmf-dist/fonts/type1/public/lm/lmr17.pfb><c:/texlive/2025/texmf-dist/fonts/type1/public/lm/lmri10.pfb><c:/texlive/2025/texmf-dist/fonts/type1/public/lm/lmtk10.pfb><c:/texlive/2025/texmf-dist/fonts/type1/public/lm/lmtt10.pfb><c:/texlive/2025/texmf-dist/fonts/type1/public/lm/lmtt9.pfb>
-Output written on build/main.pdf (14 pages, 708382 bytes).
+<c:/texlive/2025/texmf-dist/fonts/type1/public/amsfonts/cm/cmsy10.pfb><c:/texlive/2025/texmf-dist/fonts/type1/public/amsfonts/latxfont/lcircle1.pfb><c:/texlive/2025/texmf-dist/fonts/type1/public/lm/lmbx10.pfb><c:/texlive/2025/texmf-dist/fonts/type1/public/lm/lmbx12.pfb><c:/texlive/2025/texmf-dist/fonts/type1/public/lm/lmcsc10.pfb><c:/texlive/2025/texmf-dist/fonts/type1/public/lm/lmmi10.pfb><c:/texlive/2025/texmf-dist/fonts/type1/public/lm/lmmi9.pfb><c:/texlive/2025/texmf-dist/fonts/type1/public/lm/lmr10.pfb><c:/texlive/2025/texmf-dist/fonts/type1/public/lm/lmr12.pfb><c:/texlive/2025/texmf-dist/fonts/type1/public/lm/lmr7.pfb><c:/texlive/2025/texmf-dist/fonts/type1/public/lm/lmr9.pfb><c:/texlive/2025/texmf-dist/fonts/type1/public/lm/lmri10.pfb><c:/texlive/2025/texmf-dist/fonts/type1/public/lm/lmsy10.pfb><c:/texlive/2025/texmf-dist/fonts/type1/public/lm/lmsy9.pfb><c:/texlive/2025/texmf-dist/fonts/type1/public/lm/lmtk10.pfb><c:/texlive/2025/texmf-dist/fonts/type1/public/lm/lmtt10.pfb><c:/texlive/2025/texmf-dist/fonts/type1/public/lm/lmtt9.pfb>
+Output written on build/main.pdf (35 pages, 867764 bytes).
 PDF statistics:
- 522 PDF objects out of 1000 (max. 8388607)
- 421 compressed objects within 5 object streams
- 87 named destinations out of 1000 (max. 500000)
- 438 words of extra memory for PDF output out of 10000 (max. 10000000)
+ 1173 PDF objects out of 1200 (max. 8388607)
+ 1031 compressed objects within 11 object streams
+ 310 named destinations out of 1000 (max. 500000)
+ 763 words of extra memory for PDF output out of 10000 (max. 10000000)
 
