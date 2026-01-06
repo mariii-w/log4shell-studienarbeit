@@ -9,16 +9,22 @@
 \AC@reset@newl@bel
 \abx@aux@refcontext{none/global//global/global/global}
 \babel@aux{ngerman}{}
-\newacro{JVM}[\AC@hyperlink{JVM}{JVM}]{Java Virtual Machine}
-\newacro{CVSS}[\AC@hyperlink{CVSS}{CVSS}]{Common Vulnerability Scoring System}
-\newacro{CVE}[\AC@hyperlink{CVE}{CVE}]{Common Vulnerabilities and Exposures}
-\newacro{RCE}[\AC@hyperlink{RCE}{RCE}]{Remote Code Execution}
-\newacro{DoS}[\AC@hyperlink{DoS}{DoS}]{Denial of Service}
-\newacro{JNDI}[\AC@hyperlink{JNDI}{JNDI}]{Java Naming and Directory Interface}
-\newacro{LDAP}[\AC@hyperlink{LDAP}{LDAP}]{Lightweight Directory Access Protocol}
-\newacro{XSS}[\AC@hyperlink{XSS}{XSS}]{Cross-Site Scripting}
+\newacro{API}[\AC@hyperlink{API}{API}]{Application Programming Interface}
 \newacro{BSI}[\AC@hyperlink{BSI}{BSI}]{Bundesamt für Sicherheit in der Informationstechnik}
 \newacro{CISA}[\AC@hyperlink{CISA}{CISA}]{Cybersecurity and Infrastructure Security Agency}
+\newacro{CVE}[\AC@hyperlink{CVE}{CVE}]{Common Vulnerabilities and Exposures}
+\newacro{CVSS}[\AC@hyperlink{CVSS}{CVSS}]{Common Vulnerability Scoring System}
+\newacro{DoS}[\AC@hyperlink{DoS}{DoS}]{Denial of Service}
+\newacro{HTTP}[\AC@hyperlink{HTTP}{HTTP}]{Hypertext Transfer Protocol}
+\newacro{JNDI}[\AC@hyperlink{JNDI}{JNDI}]{Java Naming and Directory Interface}
+\newacro{JVM}[\AC@hyperlink{JVM}{JVM}]{Java Virtual Machine}
+\newacro{LDAP}[\AC@hyperlink{LDAP}{LDAP}]{Lightweight Directory Access Protocol}
+\newacro{MDC}[\AC@hyperlink{MDC}{MDC}]{Mapped Diagnostic Context}
+\newacro{RCE}[\AC@hyperlink{RCE}{RCE}]{Remote Code Execution}
+\newacro{RASP}[\AC@hyperlink{RASP}{RASP}]{Runtime Application Self-Protection}
+\newacro{WAF}[\AC@hyperlink{WAF}{WAF}]{Web Application Firewall}
+\newacro{XML}[\AC@hyperlink{XML}{XML}]{Extensible Markup Language}
+\newacro{XSS}[\AC@hyperlink{XSS}{XSS}]{Cross-Site Scripting}
 \abx@aux@cite{0}{lunasec-2021-log4shell}
 \abx@aux@segm{0}{0}{lunasec-2021-log4shell}
 \abx@aux@cite{0}{bsi-log4shell-warning}
@@ -153,27 +159,57 @@
 \@writefile{toc}{\contentsline {subsubsection}{Neue System-Property}{13}{section*.11}\protected@file@percent }
 \@writefile{toc}{\contentsline {subsubsection}{JNDI-Zugriffsbeschränkung}{13}{section*.11}\protected@file@percent }
 \@writefile{toc}{\contentsline {subsubsection}{Technische Implementierung}{13}{section*.11}\protected@file@percent }
-\abx@aux@cite{0}{durumeric:2013:inproceedings}
-\abx@aux@segm{0}{0}{durumeric:2013:inproceedings}
+\abx@aux@cite{0}{mend-log4j-45046}
+\abx@aux@segm{0}{0}{mend-log4j-45046}
+\abx@aux@cite{0}{mend-log4j-45046}
+\abx@aux@segm{0}{0}{mend-log4j-45046}
 \@writefile{toc}{\contentsline {subsection}{Limitationen des initialen Patches}{14}{section*.11}\protected@file@percent }
 \@writefile{toc}{\contentsline {chapter}{\chapternumberline {4}CVE-2021-45046}{14}{chapter.4}\protected@file@percent }
 \newlabel{sec:45046}{{4}{14}{CVE-2021-45046}{chapter.4}{}}
-\@writefile{toc}{\contentsline {section}{\numberline {4.1}Zusammenhang mit Log4Shell}{14}{section.4.1}\protected@file@percent }
-\@writefile{toc}{\contentsline {section}{\numberline {4.2}Technische Beschreibung}{14}{section.4.2}\protected@file@percent }
-\@writefile{toc}{\contentsline {section}{\numberline {4.3}Auswirkungen}{14}{section.4.3}\protected@file@percent }
-\@writefile{toc}{\contentsline {section}{\numberline {4.4}Fixes und Mitigation}{14}{section.4.4}\protected@file@percent }
-\@writefile{toc}{\contentsline {chapter}{\chapternumberline {5}CVE-2021-45105}{14}{chapter.5}\protected@file@percent }
-\newlabel{sec:45105}{{5}{14}{CVE-2021-45105}{chapter.5}{}}
-\@writefile{toc}{\contentsline {section}{\numberline {5.1}Zusammenhang mit Log4Shell}{14}{section.5.1}\protected@file@percent }
-\@writefile{toc}{\contentsline {section}{\numberline {5.2}Technische Beschreibung}{14}{section.5.2}\protected@file@percent }
-\@writefile{toc}{\contentsline {section}{\numberline {5.3}Auswirkungen}{14}{section.5.3}\protected@file@percent }
-\@writefile{toc}{\contentsline {section}{\numberline {5.4}Fixes und Mitigation}{14}{section.5.4}\protected@file@percent }
-\@writefile{toc}{\contentsline {chapter}{\chapternumberline {6}Verwandte Arbeiten}{14}{chapter.6}\protected@file@percent }
-\@writefile{toc}{\contentsline {chapter}{\chapternumberline {7}Fazit}{15}{chapter.7}\protected@file@percent }
-\@writefile{toc}{\contentsline {chapter}{Literatur}{15}{section*.13}\protected@file@percent }
-\memsetcounter{lastsheet}{23}
-\memsetcounter{lastpage}{16}
-\abx@aux@read@bbl@mdfivesum{1895D324A4EC74695049E334B74F8B0C}
+\@writefile{toc}{\contentsline {section}{\numberline {4.1}Zusammenhang mit Log4Shell und technische Analyse}{14}{section.4.1}\protected@file@percent }
+\@writefile{lol}{\contentsline {lstlisting}{\numberline {4.1}Normale Verwendung von Thread Context}{14}{lstlisting.4.1}\protected@file@percent }
+\abx@aux@cite{0}{mend-log4j-45046}
+\abx@aux@segm{0}{0}{mend-log4j-45046}
+\abx@aux@cite{0}{mend-log4j-45046}
+\abx@aux@segm{0}{0}{mend-log4j-45046}
+\abx@aux@cite{0}{mend-log4j-45046}
+\abx@aux@segm{0}{0}{mend-log4j-45046}
+\abx@aux@cite{0}{mend-log4j-45046}
+\abx@aux@segm{0}{0}{mend-log4j-45046}
+\@writefile{lot}{\contentsline {table}{\numberline {3}{\ignorespaces Vergleich CVE-2021-44228 und CVE-2021-45046}}{15}{table.4.3}\protected@file@percent }
+\newlabel{tab:cve-comparison}{{3}{15}{Vergleich CVE-2021-44228 und CVE-2021-45046}{table.4.3}{}}
+\@writefile{toc}{\contentsline {section}{\numberline {4.2}Proof-of-Concept und Exploit}{15}{section.4.2}\protected@file@percent }
+\abx@aux@cite{0}{mend-log4j-45046}
+\abx@aux@segm{0}{0}{mend-log4j-45046}
+\newlabel{lst:vuln-app-45046}{{4.2}{16}{Anwendung mit Thread Context Injection}{lstlisting.4.2}{}}
+\@writefile{lol}{\contentsline {lstlisting}{\numberline {4.2}Anwendung mit Thread Context Injection}{16}{lstlisting.4.2}\protected@file@percent }
+\newlabel{lst:log4j2-config-45046}{{4.3}{16}{log4j2.xml mit verwundbarem Pattern}{lstlisting.4.3}{}}
+\@writefile{lol}{\contentsline {lstlisting}{\numberline {4.3}log4j2.xml mit verwundbarem Pattern}{16}{lstlisting.4.3}\protected@file@percent }
+\abx@aux@cite{0}{mend-log4j-45046}
+\abx@aux@segm{0}{0}{mend-log4j-45046}
+\abx@aux@cite{0}{apache-cve-2021-45046}
+\abx@aux@segm{0}{0}{apache-cve-2021-45046}
+\abx@aux@cite{0}{apache-cve-2021-45046}
+\abx@aux@segm{0}{0}{apache-cve-2021-45046}
+\abx@aux@cite{0}{mend-log4j-45046}
+\abx@aux@segm{0}{0}{mend-log4j-45046}
+\abx@aux@cite{0}{mend-log4j-45046}
+\abx@aux@segm{0}{0}{mend-log4j-45046}
+\@writefile{toc}{\contentsline {section}{\numberline {4.3}Auswirkungen und Mitigationsstrategien}{17}{section.4.3}\protected@file@percent }
+\@writefile{toc}{\contentsline {chapter}{\chapternumberline {5}CVE-2021-45105}{17}{chapter.5}\protected@file@percent }
+\newlabel{sec:45105}{{5}{17}{CVE-2021-45105}{chapter.5}{}}
+\@writefile{toc}{\contentsline {section}{\numberline {5.1}Zusammenhang mit Log4Shell}{17}{section.5.1}\protected@file@percent }
+\@writefile{toc}{\contentsline {section}{\numberline {5.2}Technische Beschreibung}{17}{section.5.2}\protected@file@percent }
+\@writefile{toc}{\contentsline {section}{\numberline {5.3}Auswirkungen}{17}{section.5.3}\protected@file@percent }
+\abx@aux@cite{0}{durumeric:2013:inproceedings}
+\abx@aux@segm{0}{0}{durumeric:2013:inproceedings}
+\@writefile{toc}{\contentsline {section}{\numberline {5.4}Fixes und Mitigation}{18}{section.5.4}\protected@file@percent }
+\@writefile{toc}{\contentsline {chapter}{\chapternumberline {6}Verwandte Arbeiten}{18}{chapter.6}\protected@file@percent }
+\@writefile{toc}{\contentsline {chapter}{\chapternumberline {7}Fazit}{18}{chapter.7}\protected@file@percent }
+\@writefile{toc}{\contentsline {chapter}{Literatur}{18}{section*.23}\protected@file@percent }
+\memsetcounter{lastsheet}{26}
+\memsetcounter{lastpage}{19}
+\abx@aux@read@bbl@mdfivesum{DBAF0E80FFBB2B2B58FCD5392175FB9C}
 \abx@aux@defaultrefcontext{0}{lunasec-2021-log4shell}{none/global//global/global/global}
 \abx@aux@defaultrefcontext{0}{bsi-log4shell-warning}{none/global//global/global/global}
 \abx@aux@defaultrefcontext{0}{unit42-log4j-timeline}{none/global//global/global/global}
@@ -193,4 +229,6 @@
 \abx@aux@defaultrefcontext{0}{cisa-log4shell-guidance}{none/global//global/global/global}
 \abx@aux@defaultrefcontext{0}{cloudflare-log4j-analysis}{none/global//global/global/global}
 \abx@aux@defaultrefcontext{0}{rapid7-log4shell}{none/global//global/global/global}
-\gdef \@abspage@last{23}
+\abx@aux@defaultrefcontext{0}{mend-log4j-45046}{none/global//global/global/global}
+\abx@aux@defaultrefcontext{0}{apache-cve-2021-45046}{none/global//global/global/global}
+\gdef \@abspage@last{26}
