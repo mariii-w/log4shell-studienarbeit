@@ -1,0 +1,24 @@
+// Nur lokales Java-Protokoll ist erlaubt
+private static final String ALLOWED_PROTOCOLS = "java";
+
+public synchronized <T> T lookup(final String name) {
+    try {
+        URI uri = new URI(name);
+        String scheme = uri.getScheme();
+        
+        // Protokoll-Validierung
+        if (scheme != null && !isAllowedProtocol(scheme)) {
+            LOGGER.warn("Log4j JNDI does not allow protocol {}", scheme);
+            return null;
+        }
+        
+        return (T) this.context.lookup(name);
+    } catch (Exception e) {
+        LOGGER.warn("Error looking up JNDI resource", e);
+        return null;
+    }
+}
+
+private boolean isAllowedProtocol(String protocol) {
+    return ALLOWED_PROTOCOLS.equalsIgnoreCase(protocol);
+}

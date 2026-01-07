@@ -58,8 +58,14 @@
 \definecolor{TolDarkPink}{HTML}{882255}
 \definecolor{TolLightPurple}{HTML}{AA4499}
 
+%% NEW: Listing background color
+\definecolor{codegray}{RGB}{245,245,245}
+\definecolor{codegreen}{RGB}{0,128,0}
+\definecolor{codepurple}{RGB}{153,0,153}
+\definecolor{backcolour}{RGB}{248,248,248}
+
 %% Fonts for listings
-\newcommand{\UMono}{\ttfamily\footnotesize}
+\newcommand{\UMono}{\ttfamily\small}
 
 %% Page layout
 \setlrmarginsandblock{2.5cm}{4cm}{*}
@@ -87,12 +93,15 @@
 \makeatother
 
 
-%% Listings setup
+%% Listings setup - IMPROVED VERSION
 \lstset{
   basicstyle       = \UMono,
+  backgroundcolor  = \color{backcolour},     % Gray background instead of frame
   keywordstyle     = \bfseries\color{TolDarkBlue},
   stringstyle      = \color{TolDarkGreen},
-  commentstyle     = \color{grey},
+  commentstyle     = \itshape\color{grey},   % Italic comments
+  numberstyle      = \tiny\color{gray},
+  identifierstyle  = \color{black},
   emph             = {square},
   emphstyle        = \color{TolDarkBlue}\texttt,
   emph             = {[2]root,base},
@@ -100,14 +109,31 @@
   showstringspaces = false,
   columns          = flexible,
   tabsize          = 2,
-  frameround       = ftff,
-  frame            = single,
+  frame            = none,                    
+  numbers          = left,                    
   numberblanklines = false,
   stepnumber       = 1,
   numbersep        = 10pt,
   xleftmargin      = 15pt,
+  xrightmargin     = 5pt,
+  framexleftmargin = 10pt,
   captionpos       = b,
-  breaklines       = true,            
-  breakatwhitespace= false,             
-  postbreak        = \mbox{\textcolor{red}{$\hookrightarrow$}\space} 
+  breaklines       = true,                    
+  breakatwhitespace= true,                    
+  postbreak        = \mbox{\textcolor{TolDarkRed}{$\hookrightarrow$}\space}, 
+  keepspaces       = true,                    
+  belowcaptionskip = 1\baselineskip
+}
+
+%% Java-specific keywords
+\lstdefinelanguage{Java}{
+  keywords={abstract,assert,boolean,break,byte,case,catch,char,class,const,continue,
+            default,do,double,else,enum,extends,final,finally,float,for,goto,if,
+            implements,import,instanceof,int,interface,long,native,new,package,private,
+            protected,public,return,short,static,strictfp,super,switch,synchronized,
+            this,throw,throws,transient,try,void,volatile,while,String,true,false,null},
+  morecomment=[l]{//},
+  morecomment=[s]{/*}{*/},
+  morestring=[b]",
+  sensitive=true
 }

@@ -20,15 +20,44 @@ JNDI-Lookups wurden auf lokale Java-Objekte beschränkt. Der Zugriff auf remote 
 
 \subsubsection{Technische Implementierung}
 
-Die Patch-Implementierung erfolgte durch:
-\begin{itemize}
-    \item Modifikation der \texttt{MessagePatternConverter}-Klasse zur Unterdrückung von Lookup-Auswertungen
-    \item Einschränkung erlaubter JNDI-Protokolle in der \texttt{JndiManager}-Klasse
-    \item Hinzufügen von Validierungslogik für JNDI-URLs
-\end{itemize}
+Die Patch-Implementierung erfolgte durch gezielte Änderungen in mehreren Kernklassen des Log4j-Frameworks. Die folgenden Code-Beispiele zeigen die konzeptionelle Funktionsweise der wichtigsten Änderungen. Zur besseren Verständlichkeit wurden die Implementierungsdetails vereinfacht dargestellt; die vollständige Implementierung ist im offiziellen Apache Log4j Git-Repository dokumentiert \cite{apache-log4j-github}.
+
+\paragraph{Deaktivierung der Lookup-Auswertung in Message Patterns}
+
+In der Klasse \texttt{MessagePatternConverter} wurde die automatische Lookup-Auswertung unterbunden. Listing~\ref{lst:patch-message-lookup} zeigt die zentrale Änderung:
+
+\lstinputlisting[
+    language=Java,
+    caption={Änderung in MessagePatternConverter (Log4j 2.15.0)},
+    label={lst:patch-message-lookup},
+    breaklines=true,
+    breakatwhitespace=true,
+    float=htbp
+]{listings/patch_message_lookup.tex}
+
+Die Prüfung \texttt{isFormatMsgNoLookups()} verhindert die Weiterleitung an den \texttt{StrSubstitutor}, der für die Auflösung von Lookup-Patterns zuständig ist. Dadurch wird eine Eingabe wie \texttt{\$\{jndi:ldap://attacker.com/x\}} als reiner Text behandelt und nicht ausgewertet.
+
+\paragraph{Einschränkung erlaubter JNDI-Protokolle}
+
+In der Klasse \texttt{JndiManager} wurde die Validierung der JNDI-URLs verschärft. Listing~\ref{lst:patch-jndi-restriction} zeigt die implementierte Protokoll-Whitelist:
+
+\lstinputlisting[
+    language=Java,
+    caption={JNDI-Protokoll-Validierung in JndiManager (Log4j 2.15.0)},
+    label={lst:patch-jndi-restriction},
+    breaklines=true,
+    breakatwhitespace=true,
+    float=htbp
+]{listings/patch_jndi_restriction.tex}
+
+Durch die explizite Whitelist wird der Zugriff auf externe Ressourcen über \texttt{ldap://}, \texttt{rmi://} oder \texttt{dns://} blockiert. Selbst wenn ein Lookup ausgewertet würde, scheitert die Verbindung zu Angreifer-kontrollierten Servern.
+
+\paragraph{Auswirkung auf die Beispielanwendung}
+
+Die in Listing~\ref{lst:vuln-app-real} gezeigte Anwendung würde nach einem Update der Log4j-Abhängigkeit von Version 2.14.1 auf 2.15.0 nicht mehr verwundbar sein. Der in Listing~\ref{lst:exploit-execution} demonstrierte Angriff würde fehlschlagen, da die JNDI-Lookup-Auswertung standardmäßig deaktiviert ist und LDAP-Protokolle blockiert werden.
 
 \subsection{Limitationen des initialen Patches}
 
-Version 2.15.0 beseitigte den primären Angriffsvektor von CVE-2021-44228 (direkte Message-Lookups). Der Patch erwies sich jedoch als unvollständig, da die Lookup-Auswertung nur für die Log-Nachrichten selbst, nicht aber für die Konfiguration (z.B. \texttt{Pattern-Layouts} oder \texttt{Thread-Context-Map}) unterbunden wurde.
+Version 2.15.0 beseitigte den primären Angriffsvektor von CVE-2021-44228 (direkte Message-Lookups). Der Patch erwies sich jedoch als unvollständig, da die Lookup-Auswertung nur für die Log-Nachrichten selbst, nicht aber für die Konfiguration (z.B. Pattern-Layouts oder Thread-Context-Map) unterbunden wurde.
 
-Diese verbleibende Schwachstelle in der Verarbeitung nicht-direkter Eingaben führte zur Identifikation von \textbf{CVE-2021-45046}. Eine technische Analyse und die Funktionsweise dieses Angriffsvektors werden in \textbf{Kapitel 4} behandelt.
+Diese verbleibende Schwachstelle in der Verarbeitung nicht-direkter Eingaben führte zur Identifikation von CVE-2021-45046. Eine technische Analyse und die Funktionsweise dieses Angriffsvektors werden in Kapitel~4 behandelt.

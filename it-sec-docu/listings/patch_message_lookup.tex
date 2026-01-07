@@ -1,0 +1,16 @@
+// Log4j 2.14.1 (verwundbar)
+public String format(final LogEvent event) {
+    final String msg = event.getMessage().getFormattedMessage();
+    // Lookup-Auswertung erfolgt IMMER
+    return config.getStrSubstitutor().replace(event, msg);
+}
+
+// Log4j 2.15.0 (gepatcht)
+public String format(final LogEvent event) {
+    final String msg = event.getMessage().getFormattedMessage();
+    // Pruefung, ob Lookups deaktiviert sind
+    if (config.isFormatMsgNoLookups()) {
+        return msg; // Keine Auswertung -> sicher
+    }
+    return config.getStrSubstitutor().replace(event, msg);
+}
