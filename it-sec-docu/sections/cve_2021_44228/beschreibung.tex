@@ -1,5 +1,5 @@
 \section{Beschreibung der Schwachstelle}
-Ein Sicherheitsproblem mit der Bezeichnung CVE-2021-44228, oft Log4Shell genannt, trifft Apache Log4j 2.x, ein Framework für Logging in Java. Unter gewissen Umständen lässt es entfernte Ausführung von Code zu. Was besonders alarmiert: Schon das Aufzeichnen manipulierter Texteingaben reicht aus, um den Fehler nutzbar zu machen. Dabei spielt es keine Rolle, ob jemand vorher angemeldet war oder nicht \cite{nvd-cve-2021-44228}.
+CVE-2021-44228, oft Log4Shell genannt, ist ein Sicherheitsproblem in Apache Log4j 2.x, das alle Versionen von 2.0-beta9 bis 2.14.1 betrifft. Unter gewissen Umständen lässt es entfernte Ausführung von Code zu. Was besonders alarmiert: Schon das Aufzeichnen manipulierter Texteingaben reicht aus, um den Fehler nutzbar zu machen. Dabei spielt es keine Rolle, ob jemand vorher angemeldet war oder nicht \cite{nvd-cve-2021-44228}.
 
 \begin{figure}[h]
 \centering
@@ -10,7 +10,7 @@ Ein Sicherheitsproblem mit der Bezeichnung CVE-2021-44228, oft Log4Shell genannt
 
 Obwohl Log4j oft im Hintergrund läuft, steckt es in zahlreichen serverbasierten Programmen. Dort verarbeitet das Framework regelmäßig Daten, die Nutzer eingeben, manchmal auch ohne direkte Absicht. Über Wege wie Header bei Webanfragen, Teile der Adresse oder Felder in Onlineformularen gelangen solche Inhalte hinein. Sobald das Framework diese Einträge aufzeichnet, spielen bestimmte Platzhalter eine Rolle. Ihre interne Verarbeitung öffnet unter Umständen Türen zu fremden Servern, was die Grundlage für Angriffe bildet.
 
-Aufgrund der weiten Verbreitung von Log4j sorgte die Schwachstelle für Probleme bei vielen Firmenanwendungen, Online-Diensten und wichtigen technischen Systemen. Schon kurz nach der Meldung über die Lücke stellte sich heraus: Unzählige Programme ließen sich angreifen. Sogar Monate danach blieben zahlreiche Installationen unsicher. Deshalb warnten staatliche Sicherheitsbehörden vor erheblichen Risiken \cite{bsi-log4shell-warning}.
+Die Schwachstelle wurde am 9. Dezember 2021 öffentlich bekannt und erhielt den maximalen CVSS-Score von 10.0. Aufgrund der weiten Verbreitung von Log4j sorgte sie für Probleme bei vielen Firmenanwendungen, Online-Diensten und wichtigen technischen Systemen. Schon kurz nach der Meldung über die Lücke stellte sich heraus: Unzählige Programme ließen sich angreifen. Sogar Monate danach blieben zahlreiche Installationen unsicher. Deshalb warnten staatliche Sicherheitsbehörden vor erheblichen Risiken \cite{bsi-log4shell-warning}.
 
 \begin{figure}[h]
 \centering

@@ -2,11 +2,11 @@
 \label{sec:background}
 
 \section{Apache Log4j}
-Eines der meistgenutzten Logging-Frameworks im Java-Umfeld ist Apache Log4j und es hat sich stillschweigend zum Standard entwickelt. Obwohl die erste Version lange verbreitet war, kam 2012 eine komplette Überarbeitung: Log4j 2 wurde neu geschrieben. Inzwischen steckt es oft unter der Haube von Firmenanwendungen, Webdiensten oder Programmen aus der Cloud. Auch viele quelloffene Projekte bauen darauf auf. Ab Version 2.13.0 arbeitet das Framework nur noch mit Java 8 oder neuer zusammen.
+Apache Log4j ist eines der am weitesten verbreiteten Logging-Frameworks im Java-Ökosystem. Die zweite Generation, Log4j 2, wurde 2012 als vollständige Neuentwicklung veröffentlicht und findet sich in Unternehmensanwendungen, Webservern und Cloud-Infrastrukturen wieder. Ab Version 2.13.0 setzt das Framework mindestens Java 8 voraus.
 
-Ab Version 2.0 bis hin zu 2.15.0 enthält das Paket log4j-core eine kritische Lücke: JNDI-Aufrufe laufen dort mit unzureichendem Schutz ab \cite{apache-log4j-security}. Weil diese Bibliothek oft still und heimlich in großen Technologien steckt, etwa bei Spring Boot, Apache Struts oder Elasticsearch, wurde sie schnell zum Risiko. Viele Infrastrukturen nutzen sie indirekt über andere Komponenten, sodass selbst Experten die Bedrohung lange nicht bemerkten.
+Die zentrale Funktionalität von Log4j besteht darin, Laufzeitinformationen strukturiert zu protokollieren. Dabei unterstützt das Framework dynamische Platzhalter, sogenannte Lookups, die zur Laufzeit ausgewertet werden. Diese Lookups folgen der Syntax \texttt{\$\{...\}} und ermöglichen den Zugriff auf Systemparameter (\texttt{\$\{sys:...\}}), Umgebungsvariablen (\texttt{\$\{env:...\}}) sowie externe Ressourcen über JNDI (\texttt{\$\{jndi:...\}}).
 
-Obwohl dynamische Ausdrücke und automatische Abfragen in Logmeldungen Flexibilität boten, standen sie im Widerspruch zu etablierten Sicherheitsleitlinien, laut denen Protokollausgaben niemals ungeprüfte Eingaben von Nutzern analysieren dürfen.
+Die Versionen 2.0-beta9 bis 2.14.1 sind anfällig für die Ausführung beliebigen Codes aufgrund ungeprüfter JNDI-Lookups. Die transitive Einbindung von Log4j über Frameworks wie Spring Boot, Apache Struts oder Elasticsearch führte dazu, dass viele Betreiber nicht bemerkten, dass ihre Systeme betroffen waren \cite{apache-log4j-security}.
 
 \begin{figure}[h]
 \centering
@@ -17,15 +17,14 @@ Obwohl dynamische Ausdrücke und automatische Abfragen in Logmeldungen Flexibili
 
 \section{Java Naming and Directory Interface}
 
-Das Java Naming and Directory Interface (JNDI) wurde im Jahr 1997 eingeführt und ist Bestandteil der Java Platform, Standard Edition. Diese Schnittstelle ermöglicht es Anwendungen, über symbolische Namen auf externe Ressourcen zuzugreifen, ohne deren technische Umsetzung oder physischen Speicherort kennen zu müssen. Der Zugriff erfolgt dabei indirekt über einen Namensdienst.
+Das Java Naming and Directory Interface (JNDI) wurde 1997 als Teil der Java Enterprise Edition eingeführt. JNDI bietet eine Abstraktionsschicht für Verzeichnis- und Namensdienste mit einer einheitlichen API. Java-Anwendungen können damit Ressourcen wie Datenbankverbindungen, EJB-Objekte oder Konfigurationsdaten über logische Namen abrufen, ohne die Implementierungsdetails der Ressource kennen zu müssen.
 
-Zentrales Element von JNDI ist der sogenannte \emph{Context}, der als Namensraum für Bezeichner dient. Anwendungen können darin gespeicherte Objekte anhand ihres Namens abrufen. Auf diese Weise wird eine enge Kopplung an feste Konfigurationen oder konkrete Technologien vermieden.
-
-JNDI ist unabhängig von einem bestimmten Protokoll konzipiert, da unterschiedliche Dienstanbieter eingebunden werden können. In der Praxis kommt es häufig in Enterprise-Anwendungen zum Einsatz, wenn der Zugriff auf gemeinsam genutzte Ressourcen erforderlich ist. Anstatt direkter Abhängigkeiten erfolgt der Zugriff über externe Dienste, etwa zur Bereitstellung von Datenbankverbindungen oder verteilten Funktionalitäten. Unterstützt werden unter anderem Standards wie LDAP für Verzeichnisdienste, RMI für entfernte Methodenaufrufe, DNS zur Namensauflösung sowie CORBA zur Kommunikation zwischen heterogenen Systemen.
+JNDI unterstützt mehrere Protokolle: LDAP für Verzeichnisdienste, RMI (Remote Method Invocation) für entfernte Objektaufrufe, DNS für Namensauflösung und CORBA für verteilte Anwendungen. In Unternehmensanwendungen wird JNDI hauptsächlich genutzt, um zentral verwaltete Ressourcen bereitzustellen.
 
 \section{Lightweight Directory Access Protocol}
-LDAP ist ein in RFC 4511 beschriebenes Protokoll der Anwendungsschicht. Es dient dem Zugriff auf sowie der Pflege von Verzeichnisdiensten innerhalb von IP-basierten Netzen \cite{rfc4511}. Die Datenspeicherung in LDAP-Systemen erfolgt hierarchisch strukturiert, wobei jeder Eintrag durch einen sogenannten Distinguished Name eindeutig gekennzeichnet wird.
 
-In vielen Unternehmen dient LDAP zur Zentralisierung von Benutzerdaten und Zugriffsrechten \cite{redhatLDAP}. Auf Port 389 arbeitet das Protokoll normalerweise ohne Verschlüsselung, während Port 636 für sichere LDAPS-Verbindungen reserviert ist. Das Protokoll kann auf zwei Arten genutzt werden: Eine Variante ermöglicht gezielte Abfragen, etwa über \texttt{ldap://127.0.0.1:1389/o=JavaObject}, um Attribute eines Java-Objekts zu ermitteln. Alternativ liefert der Lookup-Ansatz wie bei \texttt{ldap://127.0.0.1:1389/JavaObject} direkt ein spezifisches Objekt zurück.
+Das Lightweight Directory Access Protocol (LDAP), definiert in RFC 4511, ist ein Standardprotokoll für den Zugriff auf Verzeichnisdienste und wird zur zentralen Verwaltung von Benutzerkonten und Zugriffsrechten genutzt \cite{rfc4511,redhat-ldap}.
 
-Im Kontext von Java-Anwendungen wird LDAP üblicherweise über JNDI genutzt. Wenn eine Sicherheitslücke wie CVE-2021-44228 ins Spiel kommt, setzen Angreifer gezielt manipulierte Lookup-Zeichenketten ein. Solche Zeichenketten verweisen auf externe LDAP-Instanzen unter ihrer Kontrolle. Von dort liefern die Server Referenzen, die das Nachladen fremder Klassen ermöglichen. Dadurch kann Code auf der betroffenen JVM ohne Zustimmung ausgeführt werden \cite{vmwareLog4Shell}.
+Bei CVE-2021-44228 missbrauchen Angreifer LDAP als Transportprotokoll. Sie manipulieren JNDI-Lookups gezielt und verweisen diese auf externe, unter ihrer Kontrolle stehende LDAP-Server. Diese Server liefern gezielt manipulierte Antworten, sodass die Java Virtual Machine Code von einer vom Angreifer bestimmten URL herunterlädt und ausführt \cite{vmware-log4j}.
+
+Log4j-Implementierungen, die auf älteren Java-Versionen laufen -- vor Java 8u191 und Java 11.0.1 -- sind besonders anfällig für diese Art von Angriffen, da sie das Laden von Klassen über Remote-URLs standardmäßig erlauben. Oracle führte die Einstellung \texttt{com.sun.jndi.ldap.object.trustURLCodebase=false} erst mit diesen Versionen als Standardverhalten ein. Ältere Systeme sind daher leichte Beute für JNDI-basierte Angriffe.

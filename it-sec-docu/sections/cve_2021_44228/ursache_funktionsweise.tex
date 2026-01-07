@@ -2,13 +2,11 @@
 
 \subsection{Lookup-Mechanismus in Apache Log4j}
 
-Apache Log4j ermöglicht es, Log-Nachrichten zur Laufzeit mit dynamischen Inhalten anzureichern. Hierfür verwendet das Framework sogenannte Lookups, die als Platzhalter in geschweiften Klammern notiert werden und beim Schreiben des Log-Eintrags automatisch ausgewertet werden. Zu den unterstützten Lookups zählen unter anderem Systemparameter, Umgebungsvariablen sowie JNDI-Ausdrücke \cite{apache-log4j-security}.
+Apache Log4j ermöglicht es, Log-Nachrichten zur Laufzeit mit dynamischen Inhalten anzureichern. Hierfür verwendet das Framework sogenannte Lookups, die als Platzhalter mit der Syntax \texttt{\$\{...\}} notiert werden und beim Schreiben des Log-Eintrags automatisch ausgewertet werden. Zu den unterstützten Lookups zählen unter anderem Systemparameter (\texttt{\$\{sys:...\}}), Umgebungsvariablen (\texttt{\$\{env:...\}}) sowie JNDI-Ausdrücke (\texttt{\$\{jndi:...\}}) \cite{apache-log4j-security}.
 
-Diese Verarbeitung erfolgt vollständig automatisch. Jeder an den Logger übergebene String wird unabhängig von seiner Herkunft auf Lookup-Muster untersucht. Auch Zeichenketten, die direkt aus externer Benutzereingabe stammen, werden ohne weitere Prüfung interpretiert. Die Lookup-Auswertung ist dabei standardmäßig aktiviert und muss nicht explizit konfiguriert werden \cite{apache-log4j-security}.
+Diese Verarbeitung erfolgt vollständig automatisch -- jeder an den Logger übergebene String wird unabhängig von seiner Herkunft auf Lookup-Muster untersucht. Die Lookup-Auswertung ist standardmäßig aktiviert \cite{apache-log4j-security}.
 
 Im in Listing \ref{lst:log4j-basic} dargestellten Beispiel erwartet der Entwickler, dass der übergebene Benutzername unverändert protokolliert wird. Tatsächlich analysiert Log4j den String jedoch vor der Ausgabe. Enthält dieser ein gültiges Lookup-Muster, wird es unmittelbar aufgelöst und ersetzt.
-
-Diese Designentscheidung ist sicherheitskritisch, da Angreifer häufig Einfluss auf protokollierte Inhalte nehmen können, etwa über HTTP-Header, URL-Parameter oder Formulareingaben. Durch das Einschleusen speziell präparierter Lookup-Ausdrücke wird das Logging-Framework dazu gebracht, Funktionalität auszuführen, obwohl lediglich eine Protokollierung vorgesehen war. Damit wird Logging von einer passiven Beobachtungsfunktion zu einem aktiven Verarbeitungsschritt.
 
 \lstinputlisting[
     language=Java,
@@ -19,16 +17,9 @@ Diese Designentscheidung ist sicherheitskritisch, da Angreifer häufig Einfluss 
     float=htbp
 ]{listings/log4j_basic.tex}
 
-
 \subsection{Missbrauch des JNDI-Lookups}
 
-Besonders kritisch ist die Integration von JNDI in den Lookup-Mechanismus von Log4j. Wird ein Ausdruck der Form \texttt{\$\{jndi:ldap://...\}} verarbeitet, leitet Log4j diesen automatisch an die JNDI-API der JVM weiter. Die Anwendung selbst initiiert diesen Zugriff nicht explizit, sondern wird allein durch das Loggen des Strings dazu veranlasst.
-
-Die JNDI-Komponente interpretiert die angegebene URL, bestimmt das zugrunde liegende Protokoll und stellt eine Netzwerkverbindung zum referenzierten Server her. Dieser Server kann unter der Kontrolle eines Angreifers stehen. Die empfangene Antwort wird anschließend von der JVM verarbeitet, ohne dass zusätzliche Sicherheitsprüfungen durch die Anwendung erfolgen.
-
-Das eigentliche Risiko entsteht dadurch, dass bestimmte JNDI-Implementierungen die Rückgabe von Klassenreferenzen erlauben. Die JVM folgt diesen Referenzen und lädt die entsprechenden Klassen dynamisch nach. Bereits beim Laden oder Instanziieren kann dabei beliebiger Code ausgeführt werden.
-
-Log4j fungiert in diesem Szenario als unbeabsichtigter Vermittler zwischen externer Eingabe und der JNDI-Infrastruktur der JVM. Die Kombination aus automatischer Lookup-Auswertung und der Fähigkeit zum Remote Class Loading ermöglicht eine vollständige Umgehung der Anwendungslogik.
+Die Architektur von JNDI trennt zwischen der API, mit der Entwickler interagieren, und dem Service Provider Interface (SPI), das verschiedene Backend-Implementierungen einbindet. Ähnlich einem Plugin-Manager aktiviert das SPI je nach Bedarf verschiedene Module. JNDI wird normalerweise in verteilten Java-Anwendungen verwendet: Anwendung A kann Objekte verarbeiten und an einer entfernten Location ablegen, während Anwendung B diese per JNDI-Lookup abruft und nutzt.
 
 \begin{figure}[h]
 \centering
@@ -37,12 +28,22 @@ Log4j fungiert in diesem Szenario als unbeabsichtigter Vermittler zwischen exter
 \label{fig:jndi-arch}
 \end{figure}
 
+JNDI unterstützt verschiedene Protokolle für unterschiedliche Anwendungsfälle:
+
+\begin{itemize}
+    \item \textbf{LDAP} (\texttt{ldap://}) -- Zugriff auf Verzeichnisdienste, am häufigsten in Log4Shell-Exploits verwendet
+    \item \textbf{RMI} (\texttt{rmi://}) -- Remote Method Invocation für entfernte Objektaufrufe
+    \item \textbf{DNS} (\texttt{dns://}) -- Namensauflösung und DNS-basierte Exfiltration
+    \item \textbf{CORBA} (\texttt{iiop://}) -- Interoperabilität mit CORBA-Objekten
+\end{itemize}
+
+Wird ein Ausdruck der Form \texttt{\$\{jndi:ldap://...\}} protokolliert, leitet Log4j diesen automatisch an die JNDI-API der JVM weiter. Die JNDI-Komponente interpretiert die URL, bestimmt das Protokoll und stellt eine Netzwerkverbindung zum referenzierten Server her. Dieser Server kann unter der Kontrolle eines Angreifers stehen.
+
+Das Risiko entsteht dadurch, dass JNDI-Implementierungen die Rückgabe von Klassenreferenzen erlauben. Diese Flexibilität macht JNDI mächtig, birgt aber auch Gefahren: Lädt eine Anwendung über JNDI eine externe Ressource, kann diese beliebigen Code enthalten. Die JVM folgt diesen Referenzen und lädt die entsprechenden Klassen dynamisch nach. Bereits beim Laden oder Instanziieren kann dabei beliebiger Code ausgeführt werden.
+
 \subsection{Ablauf der Angriffskette}
 
 Wird eine manipulierte Zeichenkette mit einer JNDI-Referenz protokolliert, greift die Schwachstelle unmittelbar. Beim Aufruf von \texttt{logger.info(...)} erkennt Log4j das Lookup-Muster und übergibt die extrahierte JNDI-URL an die JNDI-API.
 
-Daraufhin baut die JVM selbstständig eine Verbindung zu dem in der URL angegebenen Server auf. Der Angreifer liefert eine präparierte Antwort, die eine Referenz auf eine externe Java-Klasse enthält. Diese Klasse wird von der JVM geladen und ausgeführt, ohne dass die Anwendung diesen Vorgang kontrolliert oder überhaupt wahrnimmt \cite{unit42-log4j-timeline}.
+Daraufhin baut die JVM selbstständig eine Verbindung zu dem in der URL angegebenen Server auf. Der Angreifer liefert eine präparierte Antwort, die eine Referenz auf eine externe Java-Klasse enthält. Diese Klasse wird von der JVM geladen und ausgeführt \cite{unit42-log4j-timeline}.
 
-Aus Sicht des Anwendungscodes bleibt der Angriff unsichtbar. Es existiert keine klassische Schwachstelle wie fehlerhafte Zugriffskontrollen oder unsichere Deserialisierung. Die Verwundbarkeit entsteht ausschließlich durch das Zusammenspiel zweier für sich genommen legitimer Funktionen: der automatischen Verarbeitung von Log-Nachrichten in Log4j und der dynamischen Klassenauflösung innerhalb von JNDI.
-
-Diese Kopplung führte zu einer hochkritischen Angriffskette, die mit minimalem Aufwand ausnutzbar war und weitreichende Auswirkungen auf das gesamte Java-Ökosystem hatte.
