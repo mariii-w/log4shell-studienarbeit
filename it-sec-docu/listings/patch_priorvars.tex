@@ -1,0 +1,15 @@
+// found variable end marker
+if (nestedVarCount == 0) {
+    String varNameExpr = new String(chars, startPos + startMatchLen, 
+                                    pos - startPos - startMatchLen);
+    if (substitutionInVariablesEnabled) {
+        // initialize priorVariables if they're not already set
+        if (priorVariables == null) {
+            priorVariables = new ArrayList<>();
+        }
+        final StringBuilder bufName = new StringBuilder(varNameExpr);
+        substitute(event, bufName, 0, bufName.length(), priorVariables);
+        varNameExpr = bufName.toString();
+    }
+    pos += endMatchLen;
+    final int endPos = pos;

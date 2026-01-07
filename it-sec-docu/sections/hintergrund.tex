@@ -6,7 +6,7 @@ Eines der meistgenutzten Logging-Frameworks im Java-Umfeld ist Apache Log4j und 
 
 Ab Version 2.0 bis hin zu 2.15.0 enthält das Paket log4j-core eine kritische Lücke: JNDI-Aufrufe laufen dort mit unzureichendem Schutz ab \cite{apache-log4j-security}. Weil diese Bibliothek oft still und heimlich in großen Technologien steckt, etwa bei Spring Boot, Apache Struts oder Elasticsearch, wurde sie schnell zum Risiko. Viele Infrastrukturen nutzen sie indirekt über andere Komponenten, sodass selbst Experten die Bedrohung lange nicht bemerkten.
 
-Obwohl dynamische Ausdrücke und automatische Abfragen in Logmeldungen Flexibilität boten, standen sie im Widerspruch zu etablierten Sicherheitsleitlinien, laut denen Protokollausgaben niemals ungeprüfte Eingaben von Nutzern analysieren dürfen \cite{cert-log-sanitization}.
+Obwohl dynamische Ausdrücke und automatische Abfragen in Logmeldungen Flexibilität boten, standen sie im Widerspruch zu etablierten Sicherheitsleitlinien, laut denen Protokollausgaben niemals ungeprüfte Eingaben von Nutzern analysieren dürfen.
 
 \begin{figure}[h]
 \centering

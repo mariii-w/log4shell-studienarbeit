@@ -8,7 +8,7 @@ Ein Sicherheitsproblem mit der Bezeichnung CVE-2021-44228, oft Log4Shell genannt
 \label{fig:log4shell-logo}
 \end{figure}
 
-Obwohl Log4j oft im Hintergrund läuft, steckt es in zahlreichen serverbasierten Programmen. Dort verarbeitet das Framework regelmäßig Daten, die Nutzer eingeben, manchmal auch ohne direkte Absicht. Über Wege wie Header bei Webanfragen, Teile der Adresse oder Felder in Onlineformularen gelangen solche Inhalte hinein. Sobald das Framework diese Einträge aufzeichnet, spielen bestimmte Platzhalter eine Rolle. Ihre interne Verarbeitung öffnet unter Umständen Türen zu fremden Servern, was die Grundlage für Angriffe bildet \cite{lunasec-2021-log4shell}.
+Obwohl Log4j oft im Hintergrund läuft, steckt es in zahlreichen serverbasierten Programmen. Dort verarbeitet das Framework regelmäßig Daten, die Nutzer eingeben, manchmal auch ohne direkte Absicht. Über Wege wie Header bei Webanfragen, Teile der Adresse oder Felder in Onlineformularen gelangen solche Inhalte hinein. Sobald das Framework diese Einträge aufzeichnet, spielen bestimmte Platzhalter eine Rolle. Ihre interne Verarbeitung öffnet unter Umständen Türen zu fremden Servern, was die Grundlage für Angriffe bildet.
 
 Aufgrund der weiten Verbreitung von Log4j sorgte die Schwachstelle für Probleme bei vielen Firmenanwendungen, Online-Diensten und wichtigen technischen Systemen. Schon kurz nach der Meldung über die Lücke stellte sich heraus: Unzählige Programme ließen sich angreifen. Sogar Monate danach blieben zahlreiche Installationen unsicher. Deshalb warnten staatliche Sicherheitsbehörden vor erheblichen Risiken \cite{bsi-log4shell-warning}.
 

@@ -96,7 +96,7 @@ Die vollständige Exploit-Kette erfordert die parallele Ausführung mehrerer Kom
 ]{../listings/exploit_execution.tex}
 
 
-Die Anwendung muss mit einer älteren Java 8 Version (z. B. JDK 8u181 oder früher) ausgeführt werden. Neuere Java-Versionen unterbinden standardmäßig das Nachladen von Remote-Klassen über JNDI-Referenzen, weshalb diese ältere Version für den gezeigten Exploit notwendig ist.
+Die Anwendung muss mit einer älteren Java 8 Version (z. B. JDK 8u181 oder früher) ausgeführt werden. Neuere Java-Versionen unterbinden standardmäßig das Nachladen von Remote-Klassen über JNDI-Referenzen, weshalb diese ältere Version für den gezeigten Exploit notwendig ist \cite{horizon3-log4shell-java-constraint}.
 
 Der HTTP-Server stellt die kompilierte Exploit-Klasse unter
 \nolinkurl{http://127.0.0.1:8000/Exploit.class}

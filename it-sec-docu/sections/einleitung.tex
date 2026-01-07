@@ -9,9 +9,9 @@ Im Dezember 2021 wurde CVE-2021-44228, bekannt als Log4Shell, eine kritische Sic
 
 \section{Motivation und Relevanz}
 
-Log4Shell gehört zu den gravierendsten Sicherheitslücken der letzten Zeit. Ein Wert von 10,0 im CVSS bedeutet: leicht ausnutzbar, enormes Schadenspotenzial. Betroffen waren weltweit zahlreiche Anwendungen, darunter Unternehmenssysteme, Cloud-Plattformen und Komponenten der kritischen Infrastruktur. Die nationalen Sicherheitsbehörden bewerteten die Schwachstelle als äußerst kritisch und gaben kurzfristig Handlungsempfehlungen zur Reduzierung des Risikos heraus \cite{bsi-log4shell-warning}.
+Log4Shell gehört zu den gravierendsten Sicherheitslücken der letzten Zeit. Mit einem CVSS-Wert von 10,0 wurde die Schwachstelle als besonders leicht ausnutzbar und mit erheblichem Schadenspotenzial eingestuft \cite{nvd-cve-2021-44228}. Weltweit waren zahlreiche Anwendungen betroffen, darunter Unternehmenssysteme, Cloud-Plattformen und Komponenten der kritischen Infrastruktur. Nationale Sicherheitsbehörden bewerteten die Schwachstelle als äußerst kritisch und veröffentlichten kurzfristig Handlungsempfehlungen zur Reduzierung des Risikos \cite{bsi-log4shell-warning}.
 
-Für Forschung und Praxis ist es von großer Bedeutung, diese Schwachstelle zu verstehen. Der Vorfall macht deutlich, wie Designentscheidungen in gängigen Bibliotheken systemische Risiken für das gesamte Software-Ökosystem hervorrufen können. Die vorliegende Untersuchung befasst sich daher mit den technischen Ursachen der Schwachstelle sowie deren praktischer Ausnutzbarkeit.
+Für Forschung und Praxis ist es von großer Bedeutung, diese Schwachstelle zu verstehen. Der Vorfall verdeutlicht, wie Designentscheidungen in weit verbreiteten Bibliotheken systemische Risiken für das gesamte Software-Ökosystem hervorrufen können \cite{cloudflare-log4j-analysis}. Die vorliegende Untersuchung befasst sich daher mit den technischen Ursachen der Schwachstelle sowie deren praktischer Ausnutzbarkeit.
 
 \begin{figure}[htb]
 \centering
