@@ -29,4 +29,6 @@ Die Patch-Implementierung erfolgte durch:
 
 \subsection{Limitationen des initialen Patches}
 
-Version 2.15.0 beseitigte den primären Angriffsvektor von CVE-2021-44228, erwies sich jedoch als unvollständig. In spezifischen Konfigurationen mit Pattern-Layouts oder bei Verwendung der Thread-Context-Map blieben JNDI-Lookups unter bestimmten Bedingungen möglich. Diese Schwäche führte zur Identifikation von CVE-2021-45046, die in einem separaten Kapitel behandelt wird.
+Version 2.15.0 beseitigte den primären Angriffsvektor von CVE-2021-44228 (direkte Message-Lookups). Der Patch erwies sich jedoch als unvollständig, da die Lookup-Auswertung nur für die Log-Nachrichten selbst, nicht aber für die Konfiguration (z.B. \texttt{Pattern-Layouts} oder \texttt{Thread-Context-Map}) unterbunden wurde.
+
+Diese verbleibende Schwachstelle in der Verarbeitung nicht-direkter Eingaben führte zur Identifikation von \textbf{CVE-2021-45046}. Eine technische Analyse und die Funktionsweise dieses Angriffsvektors werden in \textbf{Kapitel 4} behandelt.
