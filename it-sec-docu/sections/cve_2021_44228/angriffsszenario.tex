@@ -55,7 +55,7 @@ Die in Listing \ref{lst:vuln-app-real} dargestellte Spring Boot-Anwendung implem
     label={lst:vuln-app-real},
     breaklines=true,
     breakatwhitespace=true
-]{../listings/vuln_app.tex}
+]{listings/vuln_app.tex}
 
 
 Die Maven-Konfiguration in Listing \ref{lst:pom-xml} zeigt die bewusste Einbindung von Log4j 2.14.1. Spring Boot verwendet standardmäßig Logback als Logging-Framework, weshalb zunächst \texttt{spring-boot-starter-logging} ausgeschlossen und durch \texttt{spring-boot-starter-log4j2} ersetzt werden muss. Die explizite Deklaration der Log4j-Abhängigkeiten in Version 2.14.1 überschreibt die von Spring Boot verwalteten Versionen.
@@ -66,7 +66,7 @@ Die Maven-Konfiguration in Listing \ref{lst:pom-xml} zeigt die bewusste Einbindu
     label={lst:pom-xml},
     breaklines=true,
     breakatwhitespace=true
-]{../listings/pom_xml.tex}
+]{listings/pom_xml.tex}
 
 
 \subsubsection{Exploit-Klasse}
@@ -79,7 +79,7 @@ Für die Ausführung beliebigen Codes wird eine speziell präparierte Java-Klass
     label={lst:exploit-class-real},
     breaklines=true,
     breakatwhitespace=true
-]{../listings/exploit_class.tex}
+]{listings/exploit_class.tex}
 
 
 \subsubsection{Angriffsdurchführung}
@@ -93,7 +93,7 @@ Die vollständige Exploit-Kette erfordert die parallele Ausführung mehrerer Kom
     breaklines=true,
     breakatwhitespace=true,
     basicstyle=\small\ttfamily
-]{../listings/exploit_execution.tex}
+]{listings/exploit_execution.tex}
 
 
 Die Anwendung muss mit einer älteren Java 8 Version (z. B. JDK 8u181 oder früher) ausgeführt werden. Neuere Java-Versionen unterbinden standardmäßig das Nachladen von Remote-Klassen über JNDI-Referenzen, weshalb diese ältere Version für den gezeigten Exploit notwendig ist \cite{horizon3-log4shell-java-constraint}.

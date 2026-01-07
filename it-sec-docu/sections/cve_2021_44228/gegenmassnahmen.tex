@@ -9,8 +9,8 @@ Für CVE-2021-44228 in Log4j-Versionen 2.0-beta9 bis 2.14.1 wurden mehrschichtig
 Die schnellste temporäre Absicherung bestand in der Deaktivierung der JNDI-Lookup-Funktionalität \cite{microsoft-log4shell-mitigation}:
 
 \begin{itemize}
-    \item \textbf{Versionen 2.10--2.14.1:} Setzen der JVM-Property \texttt{-Dlog4j2.formatMsgNoLookups=true} oder der Umgebungsvariable \texttt{LOG4J\_FORMAT\_MSG\_NO\_LOOKUPS=true}
-    \item \textbf{Versionen 2.0--2.10:} Entfernen der Klasse \texttt{JndiLookup.class} aus \texttt{log4j-core-*.jar} mittels \texttt{zip -q -d log4j-core-*.jar org/apache/logging/log4j/core/lookup/JndiLookup.class} \cite{cisa-log4shell-guidance}
+    \item \textbf{Versionen 2.10--2.14.1:} Setzen der JVM-Property \texttt{\path{Dlog4j2.formatMsgNoLookups=true}} oder der Umgebungsvariable \texttt{LOG4J\_FORMAT\_MSG\_NO\_LOOKUPS=true}
+    \item \textbf{Versionen 2.0--2.10:} Entfernen der Klasse \texttt{JndiLookup.class} aus\linebreak \texttt{log4j-core-*.jar} mittels \texttt{zip -q -d log4j-core-*.jar} \texttt{\path{org/apache/logging/log4j/core/lookup/JndiLookup.class}} \cite{cisa-log4shell-guidance}
 \end{itemize}
 
 \textbf{Limitation:} Für Versionen vor 2.10 war ein sofortiges Update zwingend erforderlich, da Workarounds keinen vollständigen Schutz boten.
